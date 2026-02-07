@@ -1,0 +1,11 @@
+typer==0.9.0
+transformers
+torch
+black
+isort
+unify
+scikit-learn
+accelerate
+loguru
+pydantic-settings==2.1.0
+pydantic==2.5.3
