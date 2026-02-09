@@ -1,0 +1,1633 @@
+================================================================================
+СВОДНЫЙ ОТЧЕТ ПО СЕМАНТИЧЕСКИМ ПЕРЕХОДАМ
+(Modern Classifier: F1=0.82, ROC-AUC=0.90)
+================================================================================
+
+Всего пар проанализировано: 1653
+
+Распределение по категориям:
+--------------------------------------------------------------------------------
+  отличный            :  1610 ( 97.4%)
+  плохой              :     4 (  0.2%)
+  сомнительный        :     6 (  0.4%)
+  хороший             :    33 (  2.0%)
+
+================================================================================
+ЛУЧШИЕ ПЕРЕХОДЫ (score >= 0.8)
+================================================================================
+
+1.0000  haşarat               worm → insect
+1.0000  yay                   bow (weapon) → spring (mechanical device)
+1.0000  göz                   eye → bud (on a twig)
+1.0000  arı                   bee → hornet
+1.0000  taş                   stone (piece of rock) → testicle
+1.0000  tomurcuk              bud (on a twig) → bud (of a flower)
+1.0000  badem                 almond (fruit) → tonsil
+1.0000  kuyruk                tail → scorpion
+1.0000  kol                   arm → neck (of a musical instrument)
+1.0000  köpek                 dog → shark
+1.0000  iğne                  needle → stinger (of an insect)
+1.0000  kuyruk                tail → sacrum (bone)
+1.0000  iç-                   to drink → to smoke (tobacco)
+1.0000  yumurta               egg → ovary
+1.0000  taban                 foot → sole (of shoe)
+1.0000  tırnak                nail (body part) → hoof
+1.0000  düğme                 button (on a dress) → nipple (of breast)
+1.0000  tutmak                to hold (in hands) → to arrest
+1.0000  kurbağa               frog → Ranunculus (plant)
+1.0000  çap-                  to ride fast (on the horse) → to attack
+1.0000  baş                   head → head (nail)
+1.0000  taban                 foot → bottom
+0.9999  kuyruk                tail → comet
+0.9999  tırnak                nail (body part) → claw
+0.9999  hilb                  nail (body part) → claw
+0.9999  muh                   brain (cerebrum) → bone marrow
+0.9999  keman                 bow (weapon) → violine
+0.9999  gör-                  to see → to understand
+0.9999  düğme                 button (on a dress) → bud (of a flower)
+0.9999  yeşil                 green → unripe (fruit)
+0.9999  kulak                 ear → gills
+0.9999  tatlı                 sweet (taste) → tasty
+0.9999  ibre                  needle → sting of an insect
+0.9999  çiçek                 flower → smallpox
+0.9999  inek                  cow → fool
+0.9999  yaprak                leaf → sheet of paper
+0.9999  ot                    grass → poison
+0.9999  pençe                 paw (of an animal) → sole (of shoe)
+0.9999  yıldız                star → dahlia (flower)
+0.9999  kız                   girl → daughter
+0.9999  cam                   glass (material) → window
+0.9999  dil                   tongue (body part) → clitoris
+0.9999  aslan                 lion (Panthera leo) → motherwort
+0.9999  yel                   wind → rheumatism
+0.9999  yutmak                to swallow → to win (in a game)
+0.9999  ilkbahar              spring (season) → daisy (Bellis)
+0.9999  kurt                  worm → wolf
+0.9999  sadefe                shell (of mollusc) → auricle
+0.9999  kuş                   bird → (euphemistic) penis (mainly childish or humorous)
+0.9999  at-                   to throw → to shoot
+0.9999  ay                    moon → month
+0.9999  mah                   moon → month
+0.9999  kız                   girl → queen (playing card)
+0.9999  kol                   arm → branch (of a river)
+0.9999  göz                   eye → evil eye
+0.9999  mantar                mushroom → snout (of a pig)
+0.9999  dil                   tongue (body part) → key (of a door)
+0.9999  bebek                 baby → pupil (of an eye)
+0.9999  karı                  woman → wife
+0.9999  ibre                  needle (sewing) → needle, a measurement indicator
+0.9999  kandil                lamp → drunk
+0.9999  su                    water → chickenpox
+0.9999  it                    dog → sty (on the eye)
+0.9999  gövde                 trunk (of a tree) → torso
+0.9999  yüksek                high (size) → loud
+0.9999  at                    horse → knight (chess)
+0.9999  göz                   eye → eye glasses
+0.9999  göz                   eye → spy
+0.9999  kalkmak               to go up → to stand up
+0.9999  kök                   root (of a plant) → root of tooth
+0.9999  ham                   raw → unripe (fruit)
+0.9999  sırt                  back (body part) → mountain ridge
+0.9999  salyangoz             snail → cochlea
+0.9999  aslan                 lion → man of courage
+0.9999  yıldız                star → starfish
+0.9999  soğan                 onion → bulb (of plant)
+0.9999  açıl-                 to open → to amuse
+0.9999  tutmak                to hold (in hands) → to have opinion
+0.9999  taban                 foot → floor
+0.9999  dem                   blood → menstruation
+0.9999  tatlı                 sweet (taste) → pleasant
+0.9999  tatlı                 sweet (taste) → pleasant
+0.9999  majmun                monkey → bear
+0.9999  taş                   stone (piece of rock) → playing piece (in checkers or domino)
+0.9999  ördek                 duck → bedpan
+0.9999  sapan                 sling (weapon) → slingshot
+0.9999  el                    hand → move (in card games)
+0.9999  yürek                 heart → brave
+0.9999  tutmak                to hold (in hands) → to use
+0.9999  bur-                  to rotate (tr.) → to ache (of internal organs)
+0.9999  baş                   head → mountain top
+0.9999  örümcek               spider → Lanius (bird)
+0.9999  doyur-                to feed → to bribe
+0.9999  at-                   to throw → to lie
+0.9999  yemek                 to eat → to corrode
+0.9999  topuk                 heel (of a foot) → heel (of a shoe)
+0.9999  ökçe                  heel (of a foot) → heel (of a shoe)
+0.9999  ay                    moon → ocean sunfish (Mola mola)
+0.9998  yansı                 reflection (in the mirror, water) → reflex (biology)
+0.9998  meme                  female breast → udder
+0.9998  tabıl                 drum → tympanum (of ear)
+0.9998  lisan                 tongue (body part) → language
+0.9998  kafes                 cage → chest (body part)
+0.9998  kama                  wedge → knife
+0.9998  mert                  man (male) → brave person
+0.9998  oynamak               to play (intr.) → to play joke (at someone)
+0.9998  erkek                 man → male (animal)
+0.9998  tatlı                 sweet → sweet water
+0.9998  mürekkep              ink → cuttlefish
+0.9998  değmek                to touch → to like
+0.9998  inek                  cow → whore, bitch (argo)
+0.9998  kol                   arm → sleeve
+0.9998  sak                   shin → stem (of a plant)
+0.9998  it                    dog → bad person
+0.9998  köpek                 dog → bad person
+0.9998  haşep                 trunk (of a tree) → wood, timber
+0.9998  ciğer                 lung → liver
+0.9998  kök                   root (of a plant) → origin
+0.9998  yay                   bow (weapon) → Sagittarius
+0.9998  hizber                lion (Panthera leo) → brave person
+0.9998  haydar                lion (Panthera leo) → brave person
+0.9998  diş                   tooth → clove (of an orange or galic)
+0.9998  bâm                   roof → eyelid
+0.9998  yürümek               to go, walk → to die
+0.9998  sinir                 nerve → to be nervous
+0.9998  kıç                   backside → buttock
+0.9998  tavşan                blood → purple
+0.9998  cilt                  skin (of an animal) → volume (of books)
+0.9998  oynamak               to play (intr.) → to dance
+0.9998  gelin                 bride → ladybird
+0.9998  tavşan                hare (Lepus) → clover
+0.9998  güveç                 pot → skull
+0.9998  terlemek              to sweat → to get tired
+0.9998  namlu                 blade (of a sword etc.) → barrel (of a gun)
+0.9998  yatak                 bed → bearing (mechanical device)
+0.9998  kök                   root (of a plant) → root (of a word)
+0.9998  sırt                  back (body part) → top, upper part
+0.9998  düğme                 button → button (switch)
+0.9998  su                    water → sap (of a plant)
+0.9998  damar                 blood vessel → trait
+0.9998  gagalaş-              to peck each other (of birds) → to kiss each other
+0.9998  gör-                  to see → sister-in-law
+0.9998  yol                   road → to send
+0.9998  kalk-                 to stand up → to wake up (intr.)
+0.9998  mağben                armpit → groin
+0.9998  göz                   eye → look (n.)
+0.9998  kuşkanadı             wing → diphtheria
+0.9998  es-                   to blow (about wind) → to have strange ideas
+0.9998  yüksek                high (location) → high (size), tall
+0.9998  kırlangıç             swallow (bird) → Trigla hirundo (fish of Triglidae family, sea robin)
+0.9998  gir-                  to enter → to become infected
+0.9998  koş-                  to run → to use
+0.9998  köprü                 bridge → bridge (of musical imstrument)
+0.9998  hun                   blood → murder
+0.9998  kanat                 wing → leaf (of door, window)
+0.9998  çöp                   straw → (argo) penis
+0.9998  sıkmak                to squeeze → to shoot
+0.9998  kulak                 ear → earwig (Forficula auricularia)
+0.9998  deve                  camel → mantis
+0.9998  taban                 foot → foalfoot (Tussilago farfara)
+0.9998  eşek                  donkey → codfish
+0.9998  kır-                  to break (intr.) → lover (of a married woman)
+0.9998  uğur                  luck → ladybird
+0.9998  su                    water → juice
+0.9998  baş                   head → corn head
+0.9998  kelebek               butterfly → butterfly stroke
+0.9998  göm-                  to hide (tr.) → to bury
+0.9998  ede                   uncle (father's brother) → father
+0.9998  güneş                 sun → ocean sunfish (Mola mola)
+0.9998  gül-                  to laugh → to smile
+0.9998  tohum                 grain, seed → sperm
+0.9998  hab                   dream (in a sleep) → death (metaphorical)
+0.9998  yengeç                crab → Cancer (constellation)
+0.9997  deve                  camel → ostrich
+0.9997  nine                  grandmother → old woman
+0.9997  kurbağacık            little frog → tumor located  under the tongue
+0.9997  baş                   head → beginning
+0.9997  açmak                 to open (tr.) → to switch on
+0.9997  tırnak                nail (body part) → quotation mark
+0.9997  toz                   dust → powder
+0.9997  aç-                   to open → to begin
+0.9997  kurbağa               frog → diver
+0.9997  koyun                 sheep → fool
+0.9997  su                    water → broth
+0.9997  parlamak              to shine, glitter → to get angry
+0.9997  evtar                 tendons → strings (of a musical instrument)
+0.9997  kanat                 wing → flank (military)
+0.9997  kelle                 head → ear, spike (of a grain plant)
+0.9997  oynamak               to play (intr.) → to deceive
+0.9997  bul-                  to find → to think
+0.9997  eriş-                 to reach → to ripen
+0.9997  kalp                  heart → heart, soul (fig.)
+0.9997  sebük                 light (of weight) → quick
+0.9997  fare                  mouse → computer mouse
+0.9997  patlamak              to burst → to get angry
+0.9997  bak-                  to look, to watch → to test
+0.9997  har                   donkey → bridge (of musical imstrument)
+0.9997  dil                   tongue (body part) → captive
+0.9997  kırıl-                to break (intr.) → to get tired
+0.9997  kırıl-                to break (intr.) → to get tired
+0.9997  taş                   stone (piece of rock) → cruel, severe, heartless
+0.9997  kalk-                 to stand up → to go away
+0.9997  süt                   milk → milt
+0.9997  taş                   stone (piece of rock) → kerosene
+0.9997  kalk-                 to stand up → to revolt, rebel
+0.9997  mantar                mushroom → cork
+0.9997  kurbağa               frog → breaststroke
+0.9997  kavis                 arc → bow (weapon)
+0.9997  kurşun                lead → bullet
+0.9997  kepçe                 ladle → auricle
+0.9997  hatap                 firewood → fool
+0.9997  kalk-                 to stand up → to disappear
+0.9997  iris                  iris (anatomy) → blueflag (Iris)
+0.9997  oğlak                 baby goat → Capricorn
+0.9997  kulak                 ear → tuning peg
+0.9997  gün                   sun → day
+0.9997  git-                  to leave → to die
+0.9997  sarı                  yellow → wasp
+0.9997  gör-                  to see → matchmaker
+0.9997  ak                    white → white of an eye
+0.9997  köprü                 bridge → clavicle
+0.9997  boğaz                 throat → food
+0.9997  kayna-                to boil (intr.) → to weld
+0.9997  göt                   bottom → buttock
+0.9997  karga                 crow → jackdaw (Corvus monedula)
+0.9997  sarı                  yellow → blonde
+0.9997  ibre                  needle → needle of a conifer tree
+0.9997  yürek                 heart → seat of emotions
+0.9997  ede                   father → elder sister
+0.9997  delir-                to be mad → to get angry
+0.9997  yılan                 snake → eel (Anguilla anguilla)
+0.9996  sakil                 heavy (of weight) → boring
+0.9996  kol                   arm → branch, twig
+0.9996  kol                   arm → flank (military)
+0.9996  sıçan                 mouse → rat
+0.9996  sığır                 bull → motherwort
+0.9996  yer                   earth, soil → truffle  (Tuber)
+0.9996  yemek                 to eat → to destroy, annihilate
+0.9996  kızıl                 red → scarlet fever
+0.9996  keçi                  goat → champignon (Agaricus)
+0.9996  tatmak                to taste (tr.) → to have experience
+0.9996  kök                   root (of a plant) → root (arithmetic)
+0.9996  ateş                  fire → fever
+0.9996  ateş                  fire → fever
+0.9996  çan                   bell → bellflower
+0.9996  semer                 saddle → buttocks
+0.9996  kaz                   goose → fool
+0.9996  pişirmek              to cook (prepare food) → to learn well
+0.9996  tavlamak              to heat up → to deceive
+0.9996  tavlamak              to heat up → to deceive
+0.9996  ser                   head → chief, boss
+0.9996  baş                   head → chief, boss
+0.9996  kupa                  cup → hearts (in cards)
+0.9996  bul-                  to find → to turn (of age)
+0.9996  dayı                  uncle (mother's brother) → police officer (argo)
+0.9996  is                    soot → smut (plant disease)
+0.9996  taş                   stone (piece of rock) → Boletus edulis
+0.9996  hafif                 light (of weight) → easy
+0.9996  ısır-                 to bite → nettle (Urtica)
+0.9996  diken                 thorn → ruff (fish)
+0.9996  hıyar                 cucumber (Cucumis sativus) → fool
+0.9996  parmak                finger → spoke of wheel
+0.9996  havsala               stomach → pelvis
+0.9996  salata                salad → cucumber
+0.9996  gölge                 shadow → protection
+0.9996  teker                 circle → wheel
+0.9996  meyve                 fruit → result
+0.9996  ak                    white → leukoma
+0.9996  boynuz                horn → cuckold
+0.9996  liken                 lichen → lichen (medicine)
+0.9996  teke                  goat → capricorn beetle (lit. horned goat)
+0.9996  tavşan                hare (Lepus) → pacemaker (running)
+0.9996  koç                   ram → Aries
+0.9996  örselemek             to crumple → to make someone weak
+0.9996  sedef                 pearl → psoriasis
+0.9996  zağ                   crow (Corvus соrone) → rook (Corvus frugilegus)
+0.9996  iç-                   to drink → to consume alcoholic beverages
+0.9996  kamış                 reed → penis
+0.9996  gör-                  to see/to look at → to have opinion
+0.9996  saksı                 flower pot → head (argo)
+0.9996  söylemek              to say → to sing
+0.9996  gazanfer              big lion → brave person
+0.9996  kaltak                saddle → whore
+0.9996  köpürmek              to foam → to get angry
+0.9996  tekne                 trough → boat (to go out in the sea)
+0.9995  inan-                 to believe in → to trust
+0.9995  horoz                 rooster → cock (of a gun)
+0.9995  gel-                  to approach, come near → to experience an orgasm
+0.9995  kızıl                 red → communist
+0.9995  hayvan                animal → rude, impolite person (rude)
+0.9995  gör-                  to see → fortune-teller
+0.9995  şirin                 sweet (taste) → dear, darling, lovely
+0.9995  eşek                  donkey → fool
+0.9995  har                   donkey → fool
+0.9995  tereyağ               butter → fool
+0.9995  perçinlemek           to rivet → to fuck someone
+0.9995  gök                   sky → blue
+0.9995  yatak                 bed → river-bed
+0.9995  hava                  air, weather → wind
+0.9995  kampana               bell → testicle (argo)
+0.9995  kuyruk                tail → horsetail, equisetum
+0.9995  taşak                 testicle → brave
+0.9995  dimağ                 brain (cerebrum) → mind (n.)
+0.9995  kemir-                to gnaw → to cause moral suffering
+0.9995  şeker                 sugar → dear, darling
+0.9995  parmak                finger → an old Turkish length unit, ≈ 3 cm
+0.9995  dil                   tongue (body part) → speech
+0.9995  ot                    grass → narcotic
+0.9995  öküz                  bull → hornbill (Bucerotidae)
+0.9995  çık-                  to go out → to have relationships (romantic or sexual)
+0.9995  kaldır-               to raise, lift (tr.) → to bury
+0.9995  göz                   eye → opening, hole
+0.9995  kaç-                  to run → shy
+0.9995  sevmek                to love → to make love, copulate
+0.9995  öksülemek             to light, to kindle (the fire) → to provoke
+0.9995  sinek                 fly (n.) → fly agaric (Amanita)
+0.9995  kekremsi              tart (taste) → gloomy
+0.9995  dokun-                to touch → to harm, to damage
+0.9995  sarsmak               to shake → to astonish
+0.9995  kaldır-               to raise, lift (tr.) → to vomit
+0.9995  keskin                sharp → strong (of liquid or smell)
+0.9995  hararet               heat (n.) → thirst
+0.9995  işle-                 to work → to plough
+0.9995  at                    horse → seahorse (Hippocampus)
+0.9995  gör-                  to see/to look at → to have experience
+0.9995  sındırmak             to break (tr.) → to defeat, win
+0.9994  sağ                   alive → healthy
+0.9994  kolla-                to watch → to wait
+0.9994  saman                 straw → Milky Way
+0.9994  doğ-                  to be born → to rise (of Moon, Sun)
+0.9994  it                    dog → dog-rose
+0.9994  gir-                  to enter → to turn (of age)
+0.9994  fil                   elephant → bishop (chess)
+0.9994  boru                  tube → trumpet
+0.9994  sıçan                 mouse → arsenic
+0.9994  küçük                 little, small → child
+0.9994  satmak                to sell → to betray
+0.9994  kemirmek              to gnaw → rodent
+0.9994  levz                  almond (Amugdalus communis) → tonsil
+0.9994  yıldız                star → firefly (Lampyris)
+0.9994  kaypa-                to slide → to move away
+0.9994  acı                   bitter → pain
+0.9994  çekirdek              seed, stone (of a fruit) → nucleus (in physics)
+0.9994  uzun                  long (size) → far away
+0.9994  mantar                mushroom → lie (n.), untruth
+0.9994  gulâm                 boy → slave
+0.9994  tuvalet               toilet → dress (feminine)
+0.9994  ev                    house, home → to marry
+0.9994  küçük                 little, small → little finger
+0.9994  yay                   bow (weapon) → bow, fiddlestick
+0.9994  uyumak                to fall asleep → to grow numb
+0.9994  tutuşmak              to grasp each other → to catch fire
+0.9994  bul-                  to find → to discover, to invent
+0.9994  horoz                 rooster → bully
+0.9994  kalem                 pen (for writing) → chisel
+0.9994  hadeb                 tall person → fool
+0.9994  al-                   to take → to buy
+0.9993  tel                   thread → string (of a musical instrument)
+0.9993  dinle-                to hear / to listen → to rest
+0.9993  ince                  thin (of an object) → lesbian
+0.9993  vurmak (+Dat., Acc.)  to strike, hit → to kill
+0.9993  dur-                  to stand still → to suit
+0.9993  çark                  wheel → the celestial sphere, sky
+0.9993  hava                  air → weather
+0.9993  yutmak                to swallow → to restrain, control one’s feelings
+0.9993  işleme-               to work → to pass (of time)
+0.9993  işleme-               to work → to pass (of time)
+0.9993  dil                   tongue (body part) → spit of land (strip of land protruding into the sea)
+0.9993  kuzu                  lamb → champignon (Agaricus campester)
+0.9993  kanat                 wing → fin
+0.9993  ağır                  heavy → slow
+0.9993  tırtıl                caterpillar → caterpillar track
+0.9993  bağa                  frog → tortoise, turtle
+0.9993  armut                 pear (fruit) → idiot, dupe (argot)
+0.9993  oynamak               to play (intr.) → to play (theater, movie)
+0.9993  teyze                 aunt (mother's sister) → term of address to a woman
+0.9993  gün                   day → today
+0.9993  sokak                 street → whore
+0.9993  katır                 mule → stubborn person
+0.9993  delv                  bucket → Aquarius (constellation)
+0.9993  kova                  bucket → Aquarius (constellation)
+0.9993  göbek                 navel → generation (step in a family tree)
+0.9993  top                   ball → canon
+0.9993  kes-                  to cut → to stop
+0.9993  terlemek              to sweat → to sprout (of moustaches, beard)
+0.9993  ok                    arrow → porcupine
+0.9993  aç-                   to open → to find out, to discover
+0.9993  düş-                  to fall → to fall (snow, rain)
+0.9993  kafa                  head → mind (n.)
+0.9993  baş                   head → capital city
+0.9993  yılan                 snake → Ophiuchus (Constellation)
+0.9993  er                    man → husband (colloquial)
+0.9993  patlıcan              eggplant (Solanum melongena) → tomato (Solanum lycopersicum)
+0.9993  ruhsar(e)             face → cheek
+0.9993  kır-                  to break (tr.) → to destroy, kill
+0.9993  cenge                 spark → firefly
+0.9993  vermek                to give → to give in marriage
+0.9992  uyanık                awake → smart, intelligent
+0.9992  kızgın                hot → angry
+0.9992  uzamak                to be long (of size) → to continue for long time
+0.9992  gelin                 bride → daughter-in-law
+0.9992  kabak                 pumpkin → vegetable marrow
+0.9992  halâvetli             sweet (taste) → pleasant, agreeble, pretty
+0.9992  pervane               moth, night butterfly → propeller (of boat engine)
+0.9992  kırıl-                to be broken, to break (intr.) → to flirt
+0.9992  kapıl-                to be catched, grasped → to fall in love
+0.9992  kör                   blind → dim (of light)
+0.9992  tel                   hair (single hair) → thread, fiber
+0.9992  tel                   hair (single hair) → thread, fiber
+0.9992  boğaz                 throat, gorge → neck (vessel)
+0.9992  beyin                 brain → intelligence, mind
+0.9992  davul                 drum → buttock (argo)
+0.9992  yatmak                to lie (posture) → to be imprisoned
+0.9992  sert                  hard → strong (taste)
+0.9992  sıçan                 mouse → mole (Talpa Europaea)
+0.9992  ıspanak               spinach (Spinacia oleracea) → fool
+0.9992  dayı                  uncle (mother's brother) → <term of address to a man>
+0.9992  kuvvet                strength → power (mathematics)
+0.9992  sağ                   healthy → right (vs. left)
+0.9992  kuyruk                tail → queue
+0.9992  gün                   the Sun → South
+0.9992  tavşan                hare (Lepus) → coward
+0.9992  yol                   road → stripe
+0.9992  ısır-                 to bite → to scold, slander, criticize
+0.9992  ömür                  life → pleasure
+0.9992  ölçmek                to measure → to think
+0.9992  ötmek                 to sing (of birds) → to chat, to have idle talk
+0.9991  kara                  black → sad
+0.9991  göy-                  to burn (intr.) → ripen (of fruits)
+0.9991  lağım                 mine (underground tunnel) → mine (explosive device)
+0.9991  göz                   eye → spring, fountain
+0.9991  ede                   father → elder brother
+0.9991  yılan                 snake → treacherous, wicked
+0.9991  ince                  thin (of an object) → palatal (sound)
+0.9991  yıldız                star → firefly
+0.9991  perde                 curtain → cataract (of the eye)
+0.9991  kör                   blind → blunt
+0.9991  bak-                  to look, to watch → to depend
+0.9991  istim                 steam, vapour → alcoholic drink
+0.9991  köstebek              mole (Talpa) → spy
+0.9991  kuvvet                strength → army
+0.9991  öldürmek              to kill → to waste
+0.9991  kat                   layer → time (instanse)
+0.9991  atmak                 to throw → to burst, to crack
+0.9991  tarak                 comb → gills
+0.9991  bağlan-               to be tied → to depend
+0.9991  okumak                to read → to learn, study
+0.9991  makas                 scissors → claw (of a crustacean)
+0.9991  ağır                  heavy → unpleasant
+0.9990  göy-                  to burn (intr.) → grieving, suffering
+0.9990  hane                  room → house
+0.9990  yıldız                star → celebrity
+0.9990  kır-                  to break (tr.) → to offend (tr.)
+0.9990  kara                  black → land (vs. sea)
+0.9990  kafes                 cage → prison (argo)
+0.9990  torba                 sack, bag → scrotum
+0.9990  yüzük                 finger-ring → ring finger
+0.9990  boğaz                 throat → eater
+0.9990  adam                  man → person
+0.9990  harcama-              to spend (money) → to kill (argo)
+0.9990  yol                   road → Milky Way
+0.9990  yol                   road → Milky Way
+0.9990  duy-                  to feel → to hear / to listen
+0.9990  silmek                to wipe → to destroy, delete
+0.9990  işleme-               to work → to mock (at)
+0.9990  düšün-                to think → to grieve, to sorrow
+0.9990  sol                   left → left (political)
+0.9990  ayak                  foot, leg → length unit
+0.9990  keleş                 bald → fool
+0.9990  gir-                  to enter → to begin (intr)
+0.9990  horoz                 rooster → chanterelle
+0.9990  kurşun                lead → pencil
+0.9990  nemek                 salty → tasty
+0.9989  hava                  air → environment
+0.9989  kazık                 stake, pole or post → tetanus (disease)
+0.9989  fıkırda-              to boil (intr.) → to giggle, to laugh
+0.9989  tütmek                to emit smoke → tobacco (Nicotiana tabacum)
+0.9989  üye                   body part → member
+0.9989  demir                 iron → anchor
+0.9989  kırmak                to break (tr.) → hybrid
+0.9989  ağır                  heavy → expensive, valuable
+0.9989  tanımak               to know (someone) → to respect, recognize, obey
+0.9989  şalgam                turnip → fool
+0.9989  ışıla-                to shine, glitter → to dawn (dialectal)
+0.9989  bul-                  to find → to reach, to arrive
+0.9989  kalkan                shield → thyroid gland
+0.9989  hava                  air, weather → blue
+0.9989  kavun                 melon → water melon
+0.9989  dudak ısırmak         to bite one's lip → to be surprised
+0.9989  kara                  black → slanderer
+0.9989  iste-                 to search, to look for → to want
+0.9989  dinel-                to stand up → to appear, emerge
+0.9989  iğne                  needle → sarcasm, barbed remark
+0.9989  tulumcuk              sack, bag → cochlea
+0.9989  ata                   father → grandfather
+0.9989  dokun-                to touch → to evoke (a feeling), to excite, to offend
+0.9988  övütmek               to grind → to talk a lot, to talk nonsense
+0.9988  dayı                  uncle (mother's brother) → patron, protector
+0.9988  kızıl                 red → very
+0.9988  tepelemek             to beat → to defeat, win
+0.9988  in-                   to go down → to strike, hit
+0.9988  kamus                 ocean → dictionary
+0.9988  ağız                  mouth → blade (knife); start (road)
+0.9988  kâse                  cup → buttock (argo)
+0.9988  şimşek                lightning → meteorite
+0.9988  omuz                  shoulder → luff (of a ship)
+0.9988  pire                  flea → plantain (Plantago)
+0.9988  pis                   dirty → lusty
+0.9988  oturmak               to sit → to inhabit, live
+0.9988  koyu                  thick → dark, rich (colour)
+0.9988  kiriş                 bow string → tendon
+0.9988  oğlan                 boy → servant
+0.9988  soymak                to undress (tr.) → to rob
+0.9988  kanat                 wing → outbuilding
+0.9988  habip                 friend → beloved
+0.9988  yer                   ground, surface of Earth → floor (vs. ceiling)
+0.9988  yer                   ground, surface of Earth → floor (vs. ceiling)
+0.9988  düş-                  to fall → to fall out (rain, snow)
+0.9988  gönç                  happy → rich
+0.9988  badem                 almond → bullet (argot)
+0.9988  tartmak               to weigh (tr.) → to think, consider
+0.9988  sinek                 fly (n.) → clubs (in cards)
+0.9988  ana                   mother → continent
+0.9988  tutmak                to hold (in hands) → to adhere, support
+0.9988  kızıl                 red → (dialect) gold
+0.9988  hava                  weather, air → mood
+0.9988  kurt                  wolf → puffball (lycoperdon)
+0.9987  semer                 saddle → anticline (geological term)
+0.9987  demek                 to say → to mean
+0.9987  eğri                  curved → wrong
+0.9987  koy-                  to put → to give name to someone
+0.9987  ukde                  knot → nerve node, ganglion
+0.9987  çekmek                to pull, to draw → to endure
+0.9987  kaknem                lean → ugly, unpleasant
+0.9987  kahve                 coffee → breakfast
+0.9987  kaç                   to run → to abduct, to steal (bride)
+0.9987  çiçek                 flower → cunning fox, dodger (colloq.)
+0.9987  haşla-                to scald  with boiling water → to sting (of insects)
+0.9987  dinel-                to stand up → to oppose, to be stubborn, to contradict
+0.9987  dön-                  to turn, rotate (intr.) → to become
+0.9987  ince                  thin (of an object) → keen (of senses, mind)
+0.9987  rüya                  dream (during sleep) → daydream (n.)
+0.9987  düş                   dream (during sleep) → daydream (n.)
+0.9987  dil                   tongue (body part) → plaice (fish). Platessa platessa
+0.9987  ateş                  fire → shooting (of weapons)
+0.9987  balık                 fish → osprey (Pandion haliaёtus)
+0.9987  kör                   blind → caecum (blind gut)
+0.9987  sulamak               to water, to give water → to water (plants)
+0.9986  kapı                  door → place of employment, job
+0.9986  isim                  name → noun (grammar)
+0.9986  yılan                 snake → erysipelas
+0.9986  karıncalan-           to move (of  many ants) → to grow numb
+0.9986  gelin                 bride → weasel (Mustella nivalis)
+0.9986  izlemek               to follow → to watch, look after
+0.9986  hâd                   sharp → acute (disease, condition)
+0.9986  omurga                spine, backbone → keel
+0.9986  yay                   arc → bow
+0.9986  öldürmek              to kill → to exhaust
+0.9986  sönmek                to extinguish → to calm down
+0.9986  akap                  heel → rear
+0.9986  ağır                  heavy → important, solemn
+0.9986  kaç-                  to run, run away → to disappear
+0.9986  ön                    front part → future
+0.9986  su                    water → vain, in vain
+0.9986  üzğü                  stairs → stirrup
+0.9986  iste-                 to want → to need
+0.9986  av                    hunt and fishing → game
+0.9985  fitil                 wick → drunk (argo)
+0.9985  kalın                 thick → rich
+0.9985  ayı                   bear (Ursus) → Little Dipper (Ursa Minor)
+0.9985  kaybet-               to lose (an object) → to be defeated
+0.9985  peygamber             prophet → mantis
+0.9985  yutmak                to swallow → to learn smth thoroughly and completely
+0.9985  çift                  couple → to copulate
+0.9985  oynamak               to play (intr.) → joint, articulation (of bones)
+0.9985  geri                  back → again
+0.9985  yakın                 near → similar
+0.9985  tığlamak              to stab, pierce (with a sharp pointed object like a needle) → to feel acute pain (of a wound)
+0.9985  koca                  big → great
+0.9985  kütük                 trunk (of a tree), log, stub → barrel (of a gun)
+0.9985  göç-                  to nomadize → to die
+0.9985  kaş                   eyebrow → front part
+0.9985  kahve                 coffee → brown
+0.9984  lezzetli              tasty (not necessarily sweet!) → pleasant
+0.9984  vurmak                to strike, hit → to wound (tr.)
+0.9984  yan                   flank (body part) → flank (military)
+0.9984  keçe                  felt → to grow numb
+0.9984  müntin                stinky → infectious
+0.9984  kaba                  big → rude, impolite
+0.9984  sıçmak                to defecate → to spoil
+0.9984  dalak                 spleen → honeycomb
+0.9984  küçük                 little, small → younger
+0.9984  tıraş etmek           to shave → to deceive (argo)g
+0.9984  dalgalan-             to wave (of water, hair) → to worry, be agitated
+0.9984  et-                   to do → to cost
+0.9984  yol                   road → Milky Way (lit. straw way)
+0.9984  çarpmak               to beat, hit → to strike (of lightning)
+0.9984  tedfin etmek          to dig and place into the ground → to bury
+0.9984  ödemek                to pay → award
+0.9984  şah                   monarch → king (chess)
+0.9984  lehimlemek            to solder → to copulate
+0.9984  işle-                 to work → to abscess, to fester (of wound)
+0.9984  koku                  smell (n.) → perfume, scent
+0.9984  saye                  shadow → protection, patronage
+0.9984  yılan                 snake → Salvia pratensis
+0.9984  yağmur                rain → many, multiple
+0.9984  nefes                 breathing → incantation, spell (to spell in case of disease)
+0.9983  oğul                  son → jack (playing card)
+0.9983  şemsiye               umbrella → umbel
+0.9983  yer                   ground, surface of Earth → Earth (planet)
+0.9983  bak-                  look → wait (for)
+0.9983  kara                  black → bad
+0.9983  teke                  goat → shrimp, prawn (lit. sea goat)
+0.9983  boyun                 neck → passover, saddle
+0.9983  sofra                 dinner table → meal
+0.9983  baba                  father → ancestors (lit. our fathers)
+0.9983  kaldır-               to raise, lift (tr.) → to awaken, wake up
+0.9983  eflâk                 sky → destiny
+0.9983  kestane               chestnut → prostate
+0.9983  yüzmek                to swim → fin
+0.9983  başak                 ear, spike (of a grain plant) → arrowhead
+0.9983  koy-                  to put → to evoke (a feeling)
+0.9983  niş                   thorn → sting (n.)
+0.9983  düşmek                to fall down → to become cheap
+0.9983  sokur                 one-eyed → mole (Talpa)
+0.9982  çiğne-                to chew → to ignore, to neglect
+0.9982  kulak                 ear → handle, gripe
+0.9982  gül-                  to laugh → to mock (at)
+0.9982  örs                   anvil (of a blacksmith) → anvil bone
+0.9982  şapka                 hat → mushroom cap
+0.9982  yakmak                to burn (tr.) → to destroy; to hurt; to offend; to cause pain
+0.9982  oturmak               to sit → to fit, suit
+0.9981  fırtına               storm → petrel (Procellaria)
+0.9981  kaç-                  to run, to run away → to get into
+0.9981  bitmek                to grow, to sprout → plant (biol.)
+0.9981  gel-                  to come → bride
+0.9981  kepek                 dandruff → bran
+0.9981  irtihal etmek         to relocate to a new place → to die
+0.9981  aydın                 light, clear → knowledgeable, intelligent
+0.9981  nazmetmek             to bring to order → to write poems
+0.9981  kon-                  to go down → to remain, stay
+0.9981  yağ                   fat (n.), oil → catfish
+0.9981  oynaşmak              to play with each other → to flirt, to be in relationships
+0.9981  yanmak                to burn (intr.) → to destroy, annihilate
+0.9981  odun                  wood, log → blockhead
+0.9981  kahraman              hero → protagonist
+0.9981  kamçı                 whip → flagellum
+0.9981  yakalanmak            to be caught, arrested → to fall ill
+0.9981  eşek                  donkey → leapfrog
+0.9980  keskin                sharp → homosexual
+0.9980  dünya                 world → people (pl.), everyone
+0.9980  ekşi                  sour → sad
+0.9980  tartmak               to pull and to push → to weigh (tr.)
+0.9980  kaldır-               to raise, lift (tr.) → to move away
+0.9980  yaka                  edge, side → collar
+0.9980  duman                 mist, fog → smoke
+0.9980  pire                  flea → suspicious
+0.9980  yakın                 near → soon
+0.9980  dirsek                elbow → bend (of a river or a road)
+0.9980  tabiat                nature → human temper, character
+0.9980  çek-                  to pull, to draw → to grind
+0.9980  şeftali               peach → kiss
+0.9980  gagala-               to peck (of a bird) → to scold, reprimand, criticise
+0.9980  ince                  thin (of an object) → tuberculosis (lit. thin disease)
+0.9980  hayvani               animal (adj.) → stupid
+0.9980  tilki                 fox (Vulpes vulpes) → cunning person
+0.9980  kop-                  to tear apart → to cut off relationships
+0.9980  hanek                 palate → conversation (dialectal)
+0.9980  gör-                  to see/to look at → mirror (dialectal)
+0.9980  kaldır-               to raise, lift (tr.) → to steal (argo)
+0.9980  bulaş-                to get dirty, soiled → to become infected
+0.9980  karış-                to mix, stir → to confuse (with)
+0.9980  gömlek                shirt → generation
+0.9979  başak                 ear, spike (of a grain plant) → Virgo
+0.9979  açıl-                 to open → to make big expenses, to spend much money
+0.9979  hafif                 light (of weight) → thoughtless, easygoing, lightheaded
+0.9979  öğrenmek              to get accustomed → to learn, study
+0.9979  kamçı                 whip → flagellate (eukaryotic )
+0.9979  leğen                 big basin, bowl → pelvis
+0.9979  koy-                  to put → to set
+0.9979  mercimek              lentil → lens
+0.9979  burun                 nose → cape, mountain brow
+0.9979  keskin                sharp → steep
+0.9979  dudak                 lip → edge, border
+0.9979  göster-               to show, indicate → to teach
+0.9979  kop-                  to tear off, peel off → to ache
+0.9979  domuz                 pig (Sus scrofa) → bad person
+0.9979  akap                  heel → heel
+0.9979  yıldız                star → (nautical) North; North wind
+0.9978  atmak                 to throw → waste, trash
+0.9978  kadit                 skeleton → lean, thin man
+0.9978  kurt                  wolf → experienced person, expert,
+0.9978  hüsün                 beauty → kindness
+0.9978  kuşak                 belt → generation
+0.9978  omuz                  shoulder → partner (in crime), pal, companion (in something bad)
+0.9978  şemsiye               umbrella → parachute
+0.9978  vurmak                to strike, hit → to tell lies (slang)
+0.9978  gel-                  to come → to begin
+0.9978  verem                 tuberculosis → tumor
+0.9978  makam                 place → authorities
+0.9978  tırtıl                caterpillar → catkin
+0.9978  et                    meat → fruit pulp
+0.9978  lahim                 meat → fruit pulp
+0.9978  dala-                 to bite, insert teeth (of predators) → to burn (tr.)
+0.9978  kaldır-               to raise, lift (tr.) → to endure, tolerate
+0.9978  kalafatla-            to calk, caulk → to scold
+0.9977  dawar                 cattle → possessions
+0.9977  baba                  father → founder
+0.9977  vurmak                to strike, hit → to sound
+0.9977  söz                   word → rumour
+0.9977  kadem                 step → unit of length (39 cm)
+0.9977  emmi                  uncle (father's brother) → term of address to a man
+0.9977  ortanca               middle → middle finger
+0.9977  derin                 deep → earnest, serious
+0.9977  ırk                   blood vessel → race, ethnos
+0.9977  ukde                  knot → obstacle
+0.9977  zaman                 time → tense (grammar)
+0.9977  keis                  glass, bowl → flower cup
+0.9977  heba                  dust → in vain
+0.9977  fırtına               storm → scandal
+0.9977  izlemek               to follow → to act according to
+0.9977  göster-               to show, to point → index finger
+0.9977  katı                  hard, solid → very (obsolete)
+0.9977  göbek                 navel, belly button → big belly, tummy
+0.9977  deri                  skin (of a person or an animal) → film, rind (of a fruit)
+0.9977  turna                 crane (Grus) → Ranunculus
+0.9977  kuzu                  lamb → milk-tooth, deciduous tooth
+0.9977  tarih                 date → history
+0.9976  meme                  female breast → earlobe, earlap
+0.9976  git-                  to go, walk → to suffice, be enough
+0.9976  haşarat               worm, insect → bad person
+0.9976  haşarat               worm, insect → bad person
+0.9976  kaş                   eyebrow → (dialectal) cliff
+0.9976  bırak-                to throw, to lay, to put → to grow
+0.9976  eşek                  donkey → wood-louse
+0.9976  in-                   to go down → to stay (at a hotel, town)
+0.9976  kır-                  to break (tr.) → to fold (cloth, material)
+0.9976  götür-                to take away, carry away → to endure
+0.9976  baş                   head → a measurement unit for spherical object
+0.9976  buğday                wheat → buckwheat
+0.9976  yarak                 (archaic) weapon → (vulgar) penis
+0.9975  arık                  lean → barren, infertile
+0.9975  bakmak                to see/to look at → to care for, look after
+0.9975  üst                   top, upper part → chief, boss
+0.9975  kova                  bucket → homosexual
+0.9975  sığır                 bull → common starling (Sturnus vulgaris)
+0.9975  havagazı              gas → nonsense
+0.9975  elma                  apple → Jerusalem artichoke
+0.9975  boğuntu               suffocation → boring
+0.9975  veter                 string (of a musical instrument) → bow-string
+0.9975  iste-                 to want → to ask, inquire
+0.9974  uç                    edge, border → blade
+0.9974  yumurta               egg → spawn, roe
+0.9974  yağ                   butter → vegetable oil
+0.9974  mal                   cattle → property, possessions
+0.9974  süt                   milk → milky juice of the plant; latex
+0.9974  kırnak                female slave → beautiful girl
+0.9974  keyif                 health → joy, pleasure
+0.9974  patlamak              to burst → to begin (intr.), to start unexpectedly
+0.9974  karış-                to mix, stir → to flow into (of a river)
+0.9974  sallanmak             to sway → to walk, wander
+0.9974  çene                  jaw → chatterbox, babbler
+0.9974  gebeş                 short and fat person → stupid
+0.9974  mide                  stomach → aesthetic perception
+0.9974  kayna-                to boil (intr.) → to end, finish (argo)
+0.9974  ocak                  fireplace → garden bed
+0.9974  kes-                  to cut → to chat, chatter, talk (slang)
+0.9974  arpa                  barley → sty
+0.9973  tarla                 field → Eurasian skylark
+0.9973  uzay                  space → space, universe
+0.9973  çiz-                  to scratch → to draw, to draw a line
+0.9973  göçken                hare (Lepus) → ermine; stoat (Mustela erminea)
+0.9973  koy-                  to put → to leave
+0.9972  üst                   top, upper part → clothes
+0.9972  su                    water → approximately
+0.9972  ayak                  foot, leg → step
+0.9972  ayak                  foot, leg → step
+0.9972  samur                 sable → otter (Lutra lutra)
+0.9972  selam                 peace → greeting
+0.9972  acı                   bitter → sad
+0.9972  cıvık                 sticky → annoying
+0.9972  yapışkan              sticky → annoying
+0.9972  gel-                  to come → to pretend (to be)
+0.9971  göt                   buttock, anus → courage
+0.9971  kırıl-                to break (intr.) → to come to end, to cease
+0.9971  duman                 smoke → hashish (argo)
+0.9971  ok                    arrow → pointer (on a dial)
+0.9971  kancık                bitch → bad woman, whore
+0.9971  deniz                 sea → many, much, a lot of
+0.9971  kavurdak              meat dish → mess
+0.9970  uyanmak               to wake up (intr.) → to appear again (after pause)
+0.9970  yüksek                high (location), high (size) → of high rank
+0.9970  Tatar                 Tatar (ethnic group) → mosquito (Phlebotomus)
+0.9970  ince                  thin (of an object) → to investigate/examine
+0.9970  tutmak                to hold (in hands) → to keep, preserve, retain
+0.9970  düş-                  to fall down → to suit, to fit (in size, color etc)
+0.9970  mantar                mushroom → lie, deception, invention
+0.9969  çetin                 hard (for cleaving) → stubborn, persistent (person)
+0.9969  keçi                  she-goat → stubborn person
+0.9969  minare                minaret of the mosque → tall person
+0.9969  şaşmak                to be confused → to be surprised
+0.9969  hazmet-               to digest (food) → to endure, to tolerate (e.g. the offence),
+0.9969  aydın                 light, clear → clear (speech, handwriting)
+0.9969  dal                   branch, twig → department, branch (e.g. of science)
+0.9969  selim                 healthy → intact
+0.9969  sağlam                healthy → intact
+0.9969  açık                  light, clear → open
+0.9969  doğ-                  to be born → to appear, emerge
+0.9969  ince                  thin (of an object) → high-pitched
+0.9968  haşla-                to scald with boiling water → to scold someone
+0.9968  fels                  scale, squama → money
+0.9968  gel-                  to come → to seem
+0.9968  dalga                 wave → fraud, cheat (argo)
+0.9968  yön                   direction → chief, boss
+0.9968  bur-                  to rotate (tr.) → to castrate, geld
+0.9968  aygır                 stallion → hippopotamus
+0.9968  taşı-                 to carry → to move, change residence
+0.9968  gocun-                to itch → to worry, be agitated
+0.9967  kolla-                to wait (for an opportunity) → to care for, look after
+0.9967  kiriş                 tendon, sinew → string (of a musical instrument)
+0.9967  meydan                square (in a town) → opportunity
+0.9967  zaviye                corner → angle
+0.9967  köşe                  corner → angle
+0.9967  çetin                 hard (for sowing) → hard, difficult, challenging
+0.9967  kabadayı              brave → best
+0.9967  bul-                  to reach, to arrive → to turn (of age)
+0.9967  tepe                  crown of the head → hill
+0.9967  ayak                  foot, leg → tributary (river), gout
+0.9966  arış                  shaft → cubit (=length unit)
+0.9966  çek-                  to pull, to draw, to drag → to be similar
+0.9966  sallamak              to sway, to wave, to swing → to masturbate
+0.9966  sağmak                to milk → to extort money from smb (argo)
+0.9966  ek-                   to sow → to drop, to lose (argo)
+0.9966  çık-                  to go out → to dislocate (of a joint)
+0.9966  kıtır                 popcorn → lies, nonsense (argo)
+0.9966  tüylenmek             to grow down feathers or hair → to become rich
+0.9966  kıs-                  to squeeze → to diminish
+0.9965  kuru                  dry → empty
+0.9965  kalın                 thick → dense, thick
+0.9965  soymak                to skin, flay → to rob
+0.9965  ağı                   poison → hemlock (plant) (lit. poisonous weed)
+0.9965  kaldır-               to raise, lift (tr.) → to abduct, to steal (girl)
+0.9965  sebük                 light (of weight) → frivolous, non serious
+0.9965  kayna-                to boil (intr.) → to be abundant with
+0.9965  kürek                 spade, shovel → oar
+0.9965  itik                  sharp → rude, impolite, offending
+0.9964  karın                 belly, stomach → mind (n.)
+0.9964  kes-                  to cut → to block, to hinder
+0.9964  baba                  father → sheikh (title of the head of the Dervish community)
+0.9964  eri-                  to melt, to thaw → to feel shy, embarrassed
+0.9964  eğri                  curved → dishonest
+0.9964  ivicaç                curved → dishonest
+0.9964  yabani                wild, untamed → timid, shy
+0.9964  kargı                 spear → reed
+0.9964  mektep                school → brothel
+0.9964  oğul                  son → fetus
+0.9964  mağrip                sunset → West
+0.9964  muş                   corner (dial.) → jaw (dial.)
+0.9964  oğul                  son → bee swarm
+0.9964  koç                   ram → battering ram (lit. Ram's head)
+0.9964  nine                  grandmother → <term of address to an old woman>
+0.9964  öpüşmek               to kiss each other → to collide, run into (e.g. of cars)
+0.9963  zıl                   shadow (astronomy) → protection, patronage
+0.9963  güzel                 beautiful → good
+0.9963  bulanmak              to become muddy → to feel nausea
+0.9963  ifrit                 evil spirit → bad person, monster
+0.9962  uyumak                to sleep → to be inactive, motionless
+0.9962  tek                   one, single → odd (of numbers)
+0.9962  ifrağ etmek           to cast (e.g. metal) → to defecate, to urinate
+0.9962  örtmek                to cover → to conceal, hide
+0.9962  saban                 plough, ard → vomer (bone)
+0.9961  düş-                  to fall → to indulge in smth
+0.9961  göçken                hare (Lepus) → marten
+0.9961  yüz                   face → surface
+0.9961  pabuç                 shoe → foot (of a hill or a column)
+0.9961  vurmak                to strike, hit → to copulate
+0.9961  pusat                 instrument, tool → weapon, armour
+0.9961  er                    man → soldier, private
+0.9961  koy-                  to put → to appoint (to a position)
+0.9960  tane                  grain, seed → rash, eruption
+0.9960  zıkkım                poison → oleander (Nerium oleander)
+0.9960  hanım                 lady, madam (respectful addess to a woman) → ladybird
+0.9960  cesim                 big, huge → important
+0.9960  ağı                   poison → oleander
+0.9960  bas-                  to step on, to stand on → to attack (unexpectedly, by surprise)
+0.9960  kağıt                 paper → document (n.)
+0.9959  kapak                 cover, lid → cover (of a book)
+0.9959  tavşan                hare (Lepus) → Cyclamen
+0.9959  geç-                  to go through → to be in use (e.g. of money)
+0.9959  haşla-                to scald → to incur losses
+0.9959  sert                  hard, solid → severe, harsh
+0.9959  pek                   hard, solid → severe, harsh
+0.9959  adsız                 nameless → ring finger
+0.9959  veter                 bow-string → tendon
+0.9959  kısa                  short → short, brief
+0.9958  karip                 located nearby → relative (n.)
+0.9958  son                   end → placenta
+0.9958  turna                 crane (Grus) → a  predatory fish (Esox lucius) that lives in freshwater
+0.9958  çıkmak                to go out → to follow logically
+0.9958  çek-                  to pull, to draw → to beat, to hit
+0.9958  dürüşt                hard, solid → rude
+0.9958  örmek                 to braid, plait, weave → spider
+0.9958  çevir-                to spin, to turn, to roll → to give orders, to rule
+0.9958  papaz                 clergyman, priest → king (a playing card)
+0.9958  kap-                  to grasp, seize → to learn fast
+0.9957  kelle                 head → classifier for spherical objects
+0.9957  ağız                  mouth → idiom, dialect, argot
+0.9957  alakarga              jay → chatterbox
+0.9957  mağmum                dark (of weather) → gloomy, depressed
+0.9957  üzer (+Possessive affixes)  top, upper surface → clothes
+0.9956  katı                  hard, solid → severe
+0.9956  düş-                  to fall → to descend dramatically
+0.9956  lezzet                taste; sweetness → pleasure
+0.9956  adut                  shoulder (upper part of the arm up to the elbow) → support
+0.9956  pazar                 Sunday → Monday
+0.9956  testere               handsaw → sawfish (Pristis)
+0.9955  kabak                 vegetable marrow → bald
+0.9955  kök                   root (of a plant) → basis, foundation
+0.9955  yeni                  new → recently
+0.9955  almak                 to take → to occupy, conquest (territory)
+0.9955  turna                 crane (Grus) → ibis (Threskiornithidae)
+0.9955  büyük                 big, large → elder
+0.9955  abla                  elder sister → term of address to a woman older than you
+0.9955  aşağı                 bottom → common, coarse, bad
+0.9955  darı                  millet → (colloquial) maize
+0.9955  kamçıla-              to whip → to increase effect of something
+0.9954  kancık                female dog, bitch → whore
+0.9954  bıyıklı               moustached → barbel
+0.9954  kurt                  wolf → cunning fox, dodger
+0.9954  dinsiz                atheist → cruel
+0.9954  dağar                 clay pot with a wide opening → head (colloquial)
+0.9954  kaç-                  to run away, to run → to resemble, be alike
+0.9954  gel-                  to come → to be located
+0.9954  vahşi                 wild, untamed → shy
+0.9953  çek-                  to pull, to draw, to drag → to interpret
+0.9953  dızlak                naked, bare → bald
+0.9953  cavlak                naked, bare → bald
+0.9953  zaptetmek             to capture, restrain, hold down → to understand
+0.9953  yüz                   face → front part of the building
+0.9953  delik                 opening, hole → prison (argo)
+0.9953  kuşak                 belt → rainbow (lit. sky belt)
+0.9953  hamuşı                silence → death
+0.9953  güvey                 bridegroom → son-in-law
+0.9952  yüksek                high (location), high (size) → expensive
+0.9952  tembel                lazy person → sloth (South American mammal)
+0.9952  soğuk                 cold → hostile
+0.9951  ara-                  to search, to look for → to make a telephone call
+0.9951  alın                  forehead → front, front part
+0.9951  hava                  air, weather → in vain
+0.9950  biçimsiz              shapeless, amorphous → ugly
+0.9950  uyanık                awake → vigilant
+0.9950  hafif                 light (of weight) → small amount, a bit
+0.9950  boru                  tube, pipe → very bad
+0.9949  yan                   flank (body part) → side (n.)
+0.9949  izlemek               to go after smb. → to imitate
+0.9949  oynamak               to play (intr.) → to move slightly  (intr.), to wiggle, to sway, to fluctuate
+0.9949  emmek                 to suck → lamprey (Petromyzontidae)
+0.9949  parlamak              to shine, glitter → light, bright, clear
+0.9949  kavi                  firm, solid → reliable, trustworthy
+0.9949  veter                 bow-string → chord (geometry)
+0.9948  pazar                 market → Sunday
+0.9948  bacak                 foot, leg → knave, jack
+0.9947  öd                    bile, gall → to fear, be afraid
+0.9947  oğul                  son → womb, uterus
+0.9947  kamyon                truck, lorry → whore
+0.9947  et-                   to do → to be, exist
+0.9947  toprak                earth, soil → country, land
+0.9946  günü                  jealousy → envy
+0.9945  çal-                  to beat, to hit, to knock → to make a sound
+0.9945  dünen                 yesterday → recently
+0.9944  karınca               ant → rust stains (on metal)
+0.9944  körüklemek            to blow up the fire with bellows → to provoke
+0.9944  açık                  open → frank, sincere
+0.9943  çiğit                 grain, seed (cotton, punpkin, melon etc) → freckle
+0.9943  kızgın                hot → being in the state of estrus
+0.9943  kırk                  forty → myriapod
+0.9943  dağarcık              leather bag → (coll.) head
+0.9943  hab                   dream (during sleep) → fraud, cheat
+0.9943  doğru                 straight → honest, just
+0.9942  yürümek               to go, walk → to be in use, to be valid
+0.9942  ru                    face (poetic) → surface
+0.9942  hamur                 dough → essence
+0.9942  kudurmak              to be infected with rabies → to get angry
+0.9942  ukde                  knot → relation, connection
+0.9942  saklamak              to protect → to keep, preserve, retain
+0.9941  olgun                 ripen → mature
+0.9941  giydir-               to dress someone (tr.) → to offend (tr.)
+0.9941  eski                  old (vs. new) → previous
+0.9941  umumi                 common, shared → whore
+0.9940  pis                   dirt, dirty → bad
+0.9940  Mısır                 Egypt → turkey
+0.9940  Mısır                 Egypt → turkey
+0.9940  mana                  meaning, sense → dream (during sleep)
+0.9939  dövmek                to beat, hit → to felt
+0.9939  ince                  thin (of an object) → front vowels (linguistics)
+0.9939  ıslat-                to wet, moisten, soak → to beat someone (argo)
+0.9939  kuzu                  lamb → meekness, gentleness, submissiveness
+0.9939  halt                  mixture → nonsense
+0.9938  pervane               moth; night butterfly → Ocean sunfish (Mola Mola) (lit. moth fish)
+0.9938  saha                  field → area (of knowledge/activity)
+0.9938  alan                  field → area (of knowledge/activity)
+0.9938  çek-                  to pull, to draw, to drag → to draw a line
+0.9937  kıskanç               jealous → envious
+0.9937  hasut                 jealous → envious
+0.9937  zıyk                  narrow, close → gloomy, depression
+0.9936  turna                 crane (Grus) → geranium (Geranium Robertianum)
+0.9936  şakrak                noise → common bullfinch
+0.9936  gücük                 short (size); tailless → February (lit. short month)
+0.9936  yüksek                high (location), high (size) → high-pitched
+0.9936  çiğ                   raw → yokelish (person); rude, impudent (actions)
+0.9936  muşmula               medlar (Mespilus germanica) → old man
+0.9936  gene                  again → but, however
+0.9935  olmak                 to be, exist → to become
+0.9935  sada                  voice → sound
+0.9935  ses                   voice → sound
+0.9935  ses                   voice → sound
+0.9935  sada                  voice → sound
+0.9935  kalın                 thick → back vowels (linguistics)
+0.9934  titremek              to tremble, shiver → to fear, be afraid
+0.9934  dök-                  to pour (liquid or grains) → to break out of rash on skin
+0.9934  oklukirpi             porcupine (Hystrix) → hedgehog (Еrinaceus)
+0.9934  tarak                 comb → scallop (Pecten iacolaens)
+0.9933  sıra                  line → queue
+0.9933  imale etmek           to bend, bow (tr.) → to persuade into, incline (someone) to do smth.
+0.9932  sağlam                firm, durable → healthy
+0.9932  göt                   buttocks, anus → fool, idiot
+0.9932  inci                  pearl → lily-of-the-valley (Convallaria majalis)
+0.9931  tane                  grain, seed → one piece (at counting)
+0.9931  sık                   frequent, often → thick (of a growth, hair)
+0.9931  kır-                  to break (tr.) → to run away, to move away (secretly) (argo)
+0.9930  tat                   taste (n.) → pleasure, enjoyment
+0.9930  dur-                  to stand still → state, situation
+0.9930  gürültü               noise → quarrel
+0.9929  haşiş                 old dry weed → hashish
+0.9928  çek-                  to pull, to draw, to drag → to last
+0.9928  müslüman              believer → honest, just
+0.9928  üzengi                stirrup → stapes
+0.9928  çep                   left → off-pitch (note), false
+0.9928  soymak                to undress (tr.) → to skin, flay
+0.9928  karış-                to mix, stir → to involve
+0.9927  kapa-                 to shut, to close → to switch off
+0.9926  kof                   empty, hollow → nonsense, meaningless
+0.9926  kabak                 vegetable marrow, pumpkin → fool
+0.9926  gavvas                diver → hard-working, laborious
+0.9925  çek-                  to pull, to draw, to drag → to shrink
+0.9925  cidal                 battle → dispute, discussion
+0.9924  hasta                 ill, sick → fan (sport)
+0.9924  cevher                mineral, gem → great potential
+0.9924  güzellik              beauty → kindness, softness, tenderness
+0.9924  in-                   to descend → to get off (a tram etc)
+0.9923  kalın                 thick → bass, low-pitched voice
+0.9923  gönç                  rich → thick of folliage of a tree
+0.9923  lep                   lip → edge, border, (river)bank
+0.9922  at-                   to throw, to cast → to come, to begin
+0.9921  sarı                  yellow → Oriolus oriolus
+0.9921  sarı                  yellow → Oriolus oriolus
+0.9921  seçmek                to choose → to differ, make distinction
+0.9921  kalkan                shield → plaice, Scophthalmus (fish)
+0.9921  çek-                  to pull, to draw, to drag → to drink alcohol (argot)
+0.9921  doğru                 straight → correct (adj.)
+0.9920  daz                   bald → unforested, treeless place
+0.9920  tel                   thread → wire (n.)
+0.9920  zayıf                 weak, feeble → thin
+0.9920  ince                  thin (of an object) → fine, small
+0.9919  gerdan                neck; double chin → back of the head (of an animal corpse)
+0.9919  nakil                 transportation → translation
+0.9919  eşele-                to dig, grub, scratch → to investigate
+0.9918  kalem                 pen (for writing) → kind, sort, type
+0.9918  sıkmak                to press → to demand, to require
+0.9918  dem                   breathing → instant, moment
+0.9918  nefes                 breathing → instant, moment
+0.9917  düş-                  to fall down → to meet accidentally, to come upon smth (e.g. book)
+0.9917  teneffüs              breathing → school break between classes
+0.9917  kuru                  dry → lean
+0.9917  kol                   arm → handle, gripe, lever
+0.9917  sıkı                  narrow, close → hardship, difficulties
+0.9917  iri                   big, huge → rude, impolite
+0.9916  ufak                  little, small → unimportant, slight
+0.9916  orta                  middle, central → middle finger
+0.9916  ışık                  light (n.) → state, situation
+0.9916  çuval                 sack, bag → clumsy, awkward, laggard (person)
+0.9915  alevlen-              to catch fire, to ignite → to get agitated, irritated
+0.9915  kadırga               galley → cachalot, whale
+0.9915  gelin                 bride → field poppy (Papaver rhoeas); wild tulip
+0.9914  Hint                  India → guinea pig (Cavia porcellus)
+0.9913  demir                 iron → fetters, shackles for the hands or legs
+0.9913  kes-                  to cut → to set, appoint, assign
+0.9913  saymak                to calculate, count → to have opinion
+0.9913  ana                   mother → main, basic, principal
+0.9913  keçi                  she-goat → homosexual
+0.9912  çek-                  to draw, to pull → to attract, to captivate
+0.9912  çırala-               to light, to kindle (the fire) → to provoke, to to encourage the quarrel
+0.9912  peri                  (evil) spirit, fairy → epilepsy (lit. disease of peri)
+0.9912  uyanık                awake → active, agile
+0.9912  karasevda             melancholy, depression → love
+0.9911  nemle                 ant → goosebumps
+0.9911  bitir-                to finish, to terminate, to complete → to finish off
+0.9911  lahin                 melody, tune → dialect
+0.9911  bat-                  to plunge, to sink → to go under (sun, stars)
+0.9910  helak                 death, peril → tiredness, fatigue
+0.9910  hava                  air, weather → melody, tune
+0.9909  harşef                fish scale → artichoke
+0.9909  yol                   road → manner, way, method
+0.9909  yol                   road → manner, way, method
+0.9909  nazar                 look, gaze → evil eye
+0.9908  temiz                 clean (adj.) → descent, innocent
+0.9908  hassas                sensitive, accurate (instrument) → sensitive, touchy, resentful
+0.9908  cıbır                 poor → poor, miserable
+0.9908  okumak                to sing; to chant, recite → to read
+0.9908  hatun                 woman, madam, lady → wife (colloquial)
+0.9907  kapak                 cover, lid → knee-cap
+0.9907  baba                  father → leader of illegal arms trade, drug dealers, etc.
+0.9907  batın                 stomach, belly, womb → generation
+0.9907  gör-                  to see/to look at → (postposition) according to
+0.9907  koyu                  dense, thick (substance) → very
+0.9907  çapa                  hoe → anchor
+0.9906  köşe                  angle → diagonal
+0.9906  sinüs                 cavity, hollow → sinus (math.)
+0.9906  perdahlamak           to polish, to make shine → to boast (argo)
+0.9905  bıldırcın             common quail → corn crake
+0.9905  ünlemek               to shout, call, proclaim → to sing
+0.9905  pak                   clean (adj.) → honest, descent, innocent
+0.9904  saat                  watch, clock → meter (device)
+0.9902  titrek                trembling → aspen
+0.9902  budala                fool → fanatic
+0.9902  kapalı                closed → cloudy
+0.9901  alçak                 low → mean, despicable
+0.9901  tepe                  top of the head → hill mound; hillock
+0.9901  havra                 synagogue → noisy place
+0.9901  yol                   road → comrade, companion, friend, fellow
+0.9901  uyku                  state of sleeping, sleep → pancreas
+0.9901  vasat                 middle, centre → waist
+0.9900  iyi                   good → healthy
+0.9899  rişte                 thread → relation, connection
+0.9899  abi                   elder brother → term of address to an older man
+0.9899  salla-                to shake, to swing, to rock, to wobble → to slap in the face (argot)
+0.9898  çoban                 herder, shepherd → Venus
+0.9898  oynamak               to play (intr.) → to neglect, not to take seriously
+0.9898  öksürük               cough → foalfoot (Tussilago farfara)
+0.9896  yapmak                to do, act → to be
+0.9896  vurmak                to strike, hit, beat → to drink (slang)
+0.9896  haşla-                to scald with boiling water → to burn (of frost)
+0.9896  ün                    sound, voice → fame, reputation
+0.9895  koltuk                armpit → outskirts, periphery
+0.9894  hararet               heat → passion, hot-temper, affectionate
+0.9894  gılâf                 sheath; casing, cover → vagina
+0.9894  cephe                 forehead (obs.) → forefront (milit,)
+0.9893  dişi                  female animal → opening, hole; loop, eye, ring etc.
+0.9893  pamuk                 cotton → asbestos
+0.9893  tutmak                to grasp, seize, catch, hold in hands → to start (of a pain)
+0.9892  renk                  colour → turn, course
+0.9892  uzak                  far away → unlikely
+0.9891  yaman                 bad → brave
+0.9891  alev                  flame → firebug, Pyrrhocoris apterus
+0.9890  şehadet               testimony; (Islam) shahada → index finger
+0.9890  tutmak                to grasp, seize → epilepsy
+0.9889  kokmak                to smell, have a smell → to have a bad smell; stink, reek
+0.9889  dinle-                listen to, hear → obey
+0.9889  otobüs                bus → whore
+0.9889  karanlık              darkness → unclear
+0.9888  tirendaz              archer → expert, master
+0.9887  galeyan               boiling → state of rage
+0.9887  tülemek               to shed feathers → to lose wealth, to go bankrupt
+0.9887  habis                 evil (adj.) → malignant (of tumor)
+0.9886  ön                    in front of → before
+0.9885  sokmak                to jab, to stab → to bite (wasp, snake, ect)
+0.9883  kuş burnu             beak; bird's nose → dog-rose
+0.9882  kısım                 part → destiny; fortune, luck
+0.9881  sürmek                to drive, force to move on → to drive (the car)
+0.9881  sulp                  spine, backbone → offspring, generation
+0.9880  sıra                  line, row → opportunity
+0.9879  sada                  sound → echo
+0.9879  andır-                to remind → to resemble smn
+0.9879  sağ                   correct → right (side)
+0.9878  çiroz                 mackerel (Scomber scombrus) → lean; a very thin person
+0.9877  ocak                  fireplace, stove → home, family
+0.9877  çiğne-                to chew → to trample, to suppress, to defy, to infringe
+0.9877  delice                mad → wild, untamed (about plants or animals)
+0.9877  millet                people, nation → people (pl.)
+0.9876  düdük                 flute, pipe, small horn, whistle flute → fool (argo)
+0.9876  yavaş                 quiet (vs. loud) → slow (adj.)
+0.9875  kaşalot               cachalot, sperm whale → fool (argo)
+0.9875  rast                  correct, right → right (vs. left)
+0.9875  rast                  correct, right → right (vs. left)
+0.9873  vahşi                 predator (animal) → uncivilized, uncultured; (metaphor) rude, disrespectful, unfit
+0.9872  oynamak               to play (intr.) → frivolous, flirty, light-headed, non-serious
+0.9872  burk-                 to turn, to twist, to roll → to dislocate
+0.9872  adam                  person, man → servant
+0.9871  kalay                 tin (n.) → curse, bad langauge
+0.9871  sihir                 magic, spell → charm, loveliness
+0.9870  söz                   word → promise (n.)
+0.9870  ağartı                whiteness → dairy (dialect)
+0.9870  piyade                soldier, (old) pedestrian → pawn
+0.9869  göy-                  to burn (tr.) → suntanned
+0.9868  mikrop                germ → bad person, evil person, bastard
+0.9868  kayna-                to boil (intr.) → to ferment, yeast, to be in the process of fermenting
+0.9867  tırıl                 naked, bare → lacking money, poor
+0.9867  kal-                  to remain, stay → to stop doing smth.
+0.9867  tutmak                to grasp, seize → seizure (of a disease)
+0.9866  kaldır-               to raise, lift (tr.) → to abolish, cancel
+0.9866  perçinlemek           to rivet → to strengthen, to fasten, to affirm
+0.9866  çil keklik            partridge → willow ptarmigan
+0.9866  efe                   elder brother (dialectal form) → brave person
+0.9863  baba                  father → pillar, rack (beam of roof rafters), bitt (one of paired vertical wooden or metal posts mounted either aboard a ship or on a wharf, pier or quay), earthen pillar (left to calculate the cubic capacity of excavated soil)
+0.9862  paçoz                 grey mullet (mugil cephalus) → whore, prostitute, slut
+0.9861  akrep                 scorpion → hour hand
+0.9861  şebeke                net, mesh → retina
+0.9861  vurmak                to strike, hit, beat → to pretend
+0.9861  yara                  wound (n.) → opening, hole
+0.9860  iple-                 to fasten, to rope → to respect, to pay attention
+0.9859  burç                  fortress → constellation, zodiac
+0.9858  kayna-                to boil (intr.) → excitement, uproar, agitation
+0.9857  Hindi                 person from India → turkey (Meleagris gallopavo)
+0.9856  yüksük                tailor's thimble → flower cup
+0.9855  hava                  air, weather → light-headed, frivolous
+0.9855  cezmet-               to chop off, to clip → to take the final decision
+0.9853  karşı                 opposite → against
+0.9853  okka                  meaure of weight (1.283 kg) → important
+0.9852  kıvır-                to curl, wind, bend, fold → to deceive, tell lies
+0.9852  temiz                 clean (adj.) → pure
+0.9852  temiz                 clean (adj.) → pure
+0.9851  seretan               type, genus of the family Cancridae → Cancer (constellation)
+0.9851  Mısır                 Egypt → guinea fowl
+0.9849  isim                  fame → name
+0.9849  vezir                 vizier → queen (chess)
+0.9848  izin                  permission → vacation
+0.9848  timsah                crocodile → Egyptian plover (Pluvianus aegyptius)
+0.9848  hadim                 eunuch → servant
+0.9846  kırk                  forty → to do the same thing many times
+0.9846  parlak                glittering, shining → excellent
+0.9845  yüklü                 with load, with cargo → pregnant
+0.9844  hatır                 memory → respect (n.)
+0.9844  ham                   raw → impossible, non realistic, unfeasible
+0.9844  sandalye              seat, chair → post of employment
+0.9842  leke                  spot, stain → disgrace
+0.9842  olmak                 to be, exist → may, to be possible
+0.9842  ak-                   to flow, to leak, to ooze → to fall (stars)
+0.9842  gel-                  to come → to fit, suit
+0.9840  yolmak                to pluck (bird), to pluck hairs, to pinch out hairs → to steal (everything)
+0.9840  sedef                 pearl → rue ( Ruta graveolens)
+0.9840  garip                 stranger, foreign → strange
+0.9840  kıymetli              expensive → important
+0.9839  vadi                  valley → manner, way, method
+0.9839  feyezan               flood, overflow (of the river) → abundance
+0.9838  vurmak                to beat, hit → stress, accent (linguistics)
+0.9838  dök-                  to pour → to fail a group of persons on exam
+0.9836  sehhar                witcher, magician → charming
+0.9835  kes-                  to cut → definite, certain, accurate, precise
+0.9835  göbek                 navel, belly button → centre
+0.9834  illet                 disease, illness → cause, reason
+0.9834  hücre                 room, chamber, cell → cell (in biology)
+0.9834  vezin                 weight → rhythm, meter
+0.9834  vezin                 weight → rhythm, meter
+0.9832  vurmak                to strike, hit, beat → to multiply
+0.9831  taşmak                to overflow → to lose one's patience, to get angry, to be overhelmed with feelings
+0.9831  şans                  happiness, luck → opportunity
+0.9831  cereyan               current → current
+0.9830  ezgi                  melody, tune → manner, way
+0.9829  karpuz                water-melon (Cucurbita citrullus) → spherical object
+0.9827  kaypak                slippery → unreliable
+0.9827  çimdikle-             to pinch, to nip off → to jeer, to snipe
+0.9825  hörgüç                hump (of camel) → hummock, hillock, knoll
+0.9825  bozmak                to spoil, to damage, to break → to defeat
+0.9824  kırp-                 to shear; shorten, cut → to blink eyes
+0.9823  yağlamak              to smear with fat, butter → to flatter
+0.9823  gergedan              rhinoceros → narwhal (Monodon monoceros);
+0.9823  mülâyim               soft (adj.) → tender, mild, soft-tempered
+0.9820  refik                 companion, partner, fellow → husband
+0.9817  mayıs                 May → cockchafer
+0.9815  giran                 hard, difficult → expensive
+0.9814  çorba                 soup, broth → mess, confusion
+0.9814  kaza                  accident → destiny
+0.9812  garip                 stranger, foreign → miserable, unhappy
+0.9811  hane                  house → part
+0.9810  frenk                 foreigner, european person → syphilis
+0.9809  lübbi                 in the form of a heart → essential, main
+0.9807  kaypak                slippery → stolen
+0.9806  sağlam                healthy → certainly, for sure
+0.9806  ökse                  glue used to catch birds → seductive woman
+0.9804  parlak                shining, glittering, bright → famous
+0.9804  kirlet-               to soil, make dirty → to disgrace, dishonor
+0.9804  kirlet-               to soil, make dirty → to disgrace, dishonor
+0.9802  yedi                  seven → Big Dipper (Ursa Major)
+0.9801  rihlet                relocation, moving to another place → death
+0.9801  öğrenmek              to find out, to learn something from somebody → to learn, study
+0.9800  tecrübe               test, experiment → experience
+0.9800  tekne                 wooden trough → basin (geographical depression ), syncline
+0.9798  hınzır                pig, swine, wild boar → bad person
+0.9798  ses                   voice → vowel
+0.9798  merkez                middle, centre → institution
+0.9797  ak                    albumen, white of an egg → white of an eye
+0.9796  dürt-                 to prick slightly with a sharp object → to stimulate, push, induce
+0.9796  çek-                  to pull, to draw, to drag → to build, to construct (a wall)
+0.9793  çek-                  to pull, to draw, to drag → to distil
+0.9792  katlan-               to bend, bow (intr.) → to endure, obey, reconcile, put up
+0.9791  unut-                 to forget → forget-me-not ( Myosotis palustris)
+0.9790  acemi                 novice → stranger
+0.9790  yaban                 desert (n.) → stranger, foreign
+0.9790  nâf                   navel (obsolete) → middle, centre
+0.9788  çak-                  to hammer in, to nail down → to get ginny (argot)
+0.9788  damla                 drop (n.) → small amount
+0.9787  dar                   narrow, close → difficult, restricted, in hard circumstances
+0.9787  temriye               rock moss, lichen → pimple, blister, lichen
+0.9786  darbe                 blow → coup d'état, putsch
+0.9785  çal-                  to beat, to hit, to knock → to steal, to snatch
+0.9785  havsala               stomach; pelvis → wit, smart
+0.9781  güz                   autumn, fall → shadow side
+0.9780  sürmek                to drive, force to move on → to plough
+0.9780  kefal                 Mugil cephalus → cigarette butt (argo)
+0.9780  ses                   voice → consonant
+0.9780  muhabbet              chatter, idle talk → parrot
+0.9780  çalkan-               to run high, to be rough, to surge (sea) → to get into a tizzy
+0.9779  geda                  poor; beggar → greedy
+0.9778  vecih                 face, image → surface
+0.9778  sormak                to ask, inquire → responsibility
+0.9777  masa                  table → a department in a state institution
+0.9776  zımbalamak            to drill, to make holes, to perforate → to copulate (argo)
+0.9773  kapat-                to shut, to close → mistress, paramour
+0.9772  yangın                big fire, conflagration → fever
+0.9772  cırboğa               a species of hairy-footed jerboa → starveling (child)
+0.9771  sert                  hard, solid, firm → difficult, harsh, severe (of nature objects or circumstances)
+0.9771  yol                   road, way → law, rule, regulations
+0.9769  altın                 gold → Old Russian currency unit (3 copecks)
+0.9764  kibrit                sulfur → matches
+0.9762  etek                  hem (of a skirt); skirt → soft palate
+0.9760  karışıklık            mixture → revolution, rebellion
+0.9756  çire                  brave, courageous → dexterous, skilful
+0.9754  görmek                see → visit
+0.9752  saymak                to calculate, count → computer
+0.9751  kilit                 lock (n.) → keystone
+0.9748  mail                  inclined, oblique → similar
+0.9747  tarik                 way, path → manner, way, method
+0.9746  hap                   pill, tablet → a dose of opium (argo)
+0.9745  oğul                  son → melissa (lat. Melissa)
+0.9744  ayıp                  shame, disgrace → genitalia
+0.9741  od                    (archaic) fire → focus (geometry, optics)
+0.9735  toparlanmak           to gather, collect → to gain self-control, mentally focus, concentrate
+0.9735  Kıptı                 Copt → gypsy (colloquial)
+0.9733  sade                  simple → only
+0.9728  göt                   buttocks, anus → gay (functioning as a passive partner)
+0.9728  ucube                 wonder, rarity, strange thing → monster (abnormal creature)
+0.9726  mübarek               saint; blessed → strange
+0.9726  sada                  voice, sound → vowel
+0.9726  ün                    voice, sound → vowel
+0.9719  tutmak                to grasp, seize → to suffice, be enough
+0.9719  muarrâ                naked, bare → pure, purified, clean
+0.9719  muhtî                 wrong, mistaken → sinful
+0.9715  tahta                 board, plank → bream (Abramis) (lit. board fish)
+0.9714  soymak                to skin (an animal); to peel off (the film of the fruit) → to undress (tr.)
+0.9712  kenar                 coast → edge, border
+0.9710  çarpmak               to strike, bump, pound → to multiply
+0.9707  çok                   a lot of → very
+0.9704  kıran                 edge, coast → mountain ridge, edge
+0.9703  perva                 fear → respect, esteem
+0.9703  çanak                 bowl, earthenware pot, a container used to hold, mix or present food → flower cup
+0.9702  cömert                generous with money → fertile (soil)
+0.9699  muhadder              closed, covered → honourable, decent, honest (of women in Ottoman times)
+0.9695  çılgın                insane → very
+0.9695  emniyet               trust, confidence → safety
+0.9693  dede                  grandfather → word of address to old men in casual speech
+0.9692  niyaz                 request → prayer
+0.9692  manevi                spiritual, nonmaterial → adopted (child)
+0.9689  rakam                 figure, number → quantity
+0.9688  çırp-                 to beat, to hit, to clap → to cut off
+0.9688  sail                  the one who ask questions → beggar
+0.9686  fıtık                 rupture, hernia → herniaria glabra
+0.9685  satmak                to sell → to pretend to be somebody, to pretend to have some quality
+0.9685  çürük                 rotten → unreliable, unfounded, fragile
+0.9683  yapmak                to do, act → to make, create
+0.9680  çek-                  to pull, to draw, to drag → to spread, to smear
+0.9678  bir                   one → the same
+0.9676  uşak                  teenager, guy → servant
+0.9674  muarrâ                naked, bare → deprived of, lacking
+0.9673  cuma                  Friday → Saturday
+0.9673  izmarit               sea bream (Spicara smaris) → cigarette butt, stub of the cigarette
+0.9673  kâfir                 non-muslim → rascal, scoundrel
+0.9673  illet                 disease, illness → custom, habit
+0.9672  üfürük                puff, exhaled breath → incantation, spell (for healing)
+0.9671  usta                  lord, master → expert
+0.9670  saat                  hour → watch, clock
+0.9668  akap                  heel → end, result, outcome
+0.9667  gâvur                 Christian, non-muslim → cruel, merciless
+0.9664  fakir                 miserable, unhappy → poor, needy
+0.9660  ense                  nape, back part of the neck or head → behind
+0.9657  hamil                 having a burden, carrying → pregnancy
+0.9656  çağır-                to call, to invite → to call, to name
+0.9655  yumuşak               soft (adj.) → tender (adj.)
+0.9655  hışır                 hard rind of unripe melon or watermelon → inexperienced young man (argo)
+0.9655  öküz                  bull, ox → dim-witted and clumsy person
+0.9653  Mısır                 Egypt → corn, maize
+0.9650  galiz                 thick, dense → vulgar, indecent, obscene
+0.9645  mücerret              naked, bare → unmarried, single, bachelor
+0.9641  kontes                countess → teacher (school argo)
+0.9639  lâzımlık              necessity, necessary → toilet
+0.9637  üç                    three → red clover (Trifolium arvense)
+0.9636  yer                   ground, surface of Earth, earth (vs. sky) → place
+0.9634  mizan                 scales, weighing machine → Libra
+0.9634  tartı                 scales, weighing machine → Libra
+0.9628  kredi                 trust, respect → credit (financial)
+0.9624  tespih                prayer beads → wood-louse (Oniscus murarius)
+0.9622  sahip                 owner → having a certain quality
+0.9622  sahip                 owner → having a certain quality
+0.9621  güven                 trust, confidence → safety, security
+0.9621  kotes                 coop, a small building for housing poultry → prison (argo)
+0.9620  iyi                   good → kind, good-hearted
+0.9616  aramak                seek, look for → examine, investigate
+0.9613  budala                dolt, booby → crazy about smth
+0.9605  neşe                  joy, good spirits, happiness → slightly drunk
+0.9599  hamyâze               yawning → hostile, cold attitude
+0.9599  eşik                  threshold → river rapids
+0.9597  kov-                  to drive, to force to move on → to fire (from job)
+0.9597  zamir                 essence, core → pronoun
+0.9594  yalnız                by oneself, alone → only
+0.9586  çamurla-              to make dirty with mud → to blur, to besmear (smn)
+0.9585  vurmak                to strike, hit, beat → to penetrate, get into
+0.9583  kol                   arm → department, part, segment
+0.9580  özge                  stranger, foreign → other
+0.9578  olmak                 to be, exist → to be situated
+0.9578  düz                   smooth, even, flat → straight
+0.9577  çel-                  to cut sidewise → to talk out of, to reject
+0.9571  çal-                  to beat, to hit, to knock → to resemble smn
+0.9569  rahmet                mercy, compassion, benediction → rain
+0.9568  yaman                 bad, evil → very, of high degree
+0.9565  bok                   (vulgar) shit → filth, rubbish
+0.9560  talih                 destiny, fatum → happiness, luck
+0.9556  çök-                  to settle, to sediment, to subside → to grow old, weak
+0.9551  destek                a long heavy piece of wood or metal used in building houses, bridges etc → support (n.)
+0.9549  çakal                 jackal → dodger, cunning fox, coon
+0.9549  etek                  hem (of a skirt); skirt → mountain slope
+0.9547  dede                  grandfather → each of the ancestors, starting from the grandfather, backwards.
+0.9541  zehirli               poisonous → sarcastic, caustic, malicious
+0.9540  söz                   word → contract, treaty
+0.9533  yeraltı               underground → underground, clandestine
+0.9530  bak-                  look → take care of, look after, tend
+0.9530  nurani                light, bright, glittering → respected, venerable
+0.9529  hasta                 ill, unhealthy → not having money (argo)
+0.9528  kapa-                 to shut, to close → to stop doing smth.
+0.9527  sıklet                weight; heavy (of weight); → sadness, melancholy; boredom
+0.9521  hali                  empty, hollow → deprived of, lacking, without
+0.9521  farmason              Freemason → cruel person
+0.9519  ruh                   soul, spirit → essence, spirit (of a volatile substance); extract, concentrated solution.
+0.9518  çök-                  to settle, to sediment, to subside → to come (night, silence)
+0.9516  hurma                 date (Phoenix dactylifera) → handsome young man, nice fellow, lovely person
+0.9513  göç-                  to nomadize → to fall down, to be destroyed, to collapse
+0.9511  vurmak                to strike, hit, beat → to prick, pierce, stick into
+0.9507  çık-                  to go out, to move out, to leave → to appear
+0.9505  tutmak                to grasp, seize, catch, hold in hands → to be married, to have a wife
+0.9503  ruşen                 light, bright, gleaming → obvious, clear
+0.9493  Çingene çorbası       Gypsy soup → disorder, mess
+0.9484  kat-                  to add → to drive, to force to move on
+0.9483  kâmil                 entire, whole → hashish, opium
+0.9479  kazık                 strong wooden or iron shaft, pointed at one end, driven into the ground for support, for tying a tether to or as a marker; a stake, pole or post → Pole Star
+0.9475  tat                   stranger (mainly a nickname for Iranians and Arabs) → Tat
+0.9468  çatlak                broken, cracked; crack, split → mad
+0.9463  efrenci               european → hospital for sexually transmitted diseases
+0.9463  çalık                 crooked, wry, curved; lop-sided → mad
+0.9453  çıtak                 stranger, foreign → lier, boaster, sly (dialectal)
+0.9452  vurmak                to strike, hit, beat → to go in a certain direction
+0.9449  iskele                pier, landing stage, small harbour → kingfisher
+0.9447  işâ                   evening dusk, twilight → dinner, evening meal
+0.9446  yer                   place, location → instead of
+0.9444  çirkef                dirt, scum, slops → turd, shit (person)
+0.9440  vergi                 gift, donation → talent
+0.9437  gergin                tensed, strained, pulled → tense, stressful
+0.9435  soru                  question → problem, difficulty, issue
+0.9431  gır                   chatter, idle talk (argo) → false, wrong  (argo)
+0.9425  dolap                 cupboard, closet → trap, snare (n.)
+0.9416  ocak                  stove, oven, fireplace, chimney → January
+0.9414  tekerlenmek           to roll; to tumble; to fly head over heels; to turn over; → to die (rude, argo)
+0.9413  güç                   strong; force, power, energy → difficult
+0.9412  http://www.nisanyansozluk.com/?k=t%C3%BCmen&x=0&y=0  ten thousand → a large number or quantity
+0.9410  ciddi                 serious, thoughful → important
+0.9410  muğlak                closed → vague, ambigous
+0.9399  son                   end, last → after
+0.9395  fahiş                 excessive, extra → whore
+0.9394  haramzade             bastard, child born not in a marriage → bad person
+0.9392  değer                 price, value → honour, respect
+0.9388  nâkes                 bad (ethically), vile, mean → greedy
+0.9382  hürmetli              respected, important → big (colloquial)
+0.9382  deli                  mad → intensive, active, fast
+0.9381  uyuz                  scab → field scabious (Knautia arvensis)
+0.9374  nişan                 sign, designation → shooting target
+0.9372  kaç                   how many? → when
+0.9372  kapan                 trap, snare (n.) → trick, trap, deceit
+0.9365  perdahçı              burnisher → boaster, annoying chatterbox
+0.9362  sayvan                tent, baldachin → umbel
+0.9361  pek                   hard, solid, firm → very, rather
+0.9353  sapmak                to lose one's way, to go in wrong direction → to make a mistake, be wrong
+0.9351  temel                 foundation, basement → main
+0.9334  tutmak                to grasp, catch, hold in hands → to be catched by passion,  be madly in love; passion, desire
+0.9334  yaldızlı              gilded → fake, false
+0.9323  Allah                 God → first component of comounds, intensifies the meaning of the second component
+0.9319  ak-                   to flow, to leak, to ooze → to creep, to slither (e.g. snake)
+0.9315  cıvı-                 to become sticky, viscous → to get boring, obtrusive, impudent
+0.9307  karışıklık            mixture → worriness, agitation; mess, confusion
+0.9288  muhabbet kuşu         friendship, love → Budgerigar (Melopsittacus undulatus)
+0.9288  cerap                 [кожаная] сумка → ball sack (anat.)
+0.9285  terbiye               education → reins
+0.9279  veter                 bow-string → hypotenuse
+0.9267  müthiş                fearful, dreadful → very
+0.9267  bit-                  to terminate, to run out → to be mad about smn
+0.9263  borç                  debt → duty, responsibility
+0.9262  leş                   animal carcass, carrion → (figuratively, derogatory) an unlikable or obnoxious person
+0.9254  uskumru               mackerel, scomber → gigolo (argo)
+0.9249  öbür                  other → next
+0.9246  sefer                 road, travel, route → time (instance)
+0.9245  tomalan               boil, abscess, swelling → truffle
+0.9239  güt-                  to drive, to force to move on → to lead; to govern, control, rule
+0.9228  uyuz                  lousy, scabby → bad, low-quality
+0.9211  iskelet               skeleton → basis, scheme, carcass, framework
+0.9204  büyük                 big, large, massive → great, mighty, important
+0.9200  kokmuş                stinky, with a bad smell, rotten → lazy
+0.9195  yüksük                tailor's thimble → foxglove (Digitalis purpurea)
+0.9190  vecih                 face, image → manner, way, method
+0.9183  cife                  corpse, carrion → filth, muck, nasty
+0.9177  hortum                trunk, proboscis (of elephant) → tornado, whirlwind
+0.9171  çukur                 pit, cave, hole, hollow → dimple (on chin, lip or cheek)
+0.9164  kavra-                seize, grasp → understand, comprehend
+0.9162  orta                  middle, centre → surroundings
+0.9156  şehadet               testimony; testifying to Islam → index finger
+0.9153  çık-                  to go out, to move out, to leave → to go up (price), to rise (voice)
+0.9139  kapuz                 mountain pass, narrow ravine → thick forest, thicket, impassable forest
+0.9132  iffet                 virginity, innocence → honesty, decency
+0.9128  hefve                 mistake, error → sin
+0.9128  dehşetli              fearful, dreadful → very strong, intense
+0.9116  mülevves              dirty, untidy, stained → vile, disgusting, despicable
+0.9106  daire                 circle, round → apartment, flat
+0.9090  kadeh                 glass, whineglass, shotglass → flower cup
+0.9089  yatkın                to incline → inclined to smth; accustomed to smth;
+0.9086  sıkmak                to press, to squeeze, to tighten → to make depressed, bored; to bother, bore, annoy
+0.9085  kösemen               ram or he-goat, leader of the herd → brave person, daredevil
+0.9083  kuzu                  lamb → Boletus luteus (масленок настоящий); Boletus luridus (дубовик обыкновенный); Morchella (сморчок)
+0.9073  kop-                  to tear off, peel off → to begin instantly, out of the blue
+0.9059  boz-                  to spoil, to damage, to destroy → to change money
+0.9058  güt-                  to drive, to force to move on → to pasture, shepherd
+0.9028  bok                   faeces → slag, scoria
+0.9000  kaçık                 squint, tilty, oblique → insane
+0.8995  numara                number → trick, hocus-pocus
+0.8991  öteki                 other → the day before yesterday
+0.8983  kılıf                 cover, sheath, case, envelope, condom → vagina
+0.8974  yağlı                 greasy, oily, smeared with fat → profitable
+0.8963  sıvacı                plasterer, stucco worker → Eurasian nuthatch
+0.8962  pabend                fetters → obstacle
+0.8955  kalensöve             sharp-pointed hat of a craftsman → flower cup
+0.8953  hâzâ                  full, complete, finished → genuine, true
+0.8941  kestir-               causative of 'to cut', to make someone cut → to have a nap
+0.8941  oy                    opinion → vote
+0.8925  gedik                 crack, slit, hole → advantage, privilege
+0.8923  koç                   ram, stud ram → man of courage, fine fellow
+0.8908  halis                 pure, unblended, without a mixture → frank, open-hearted, honest
+0.8902  basıra                eyesight, vision, eye → clear-sighted, far-seeing, cautious, circumspect
+0.8900  misafir               guest → albugo, wall-eye
+0.8899  çak-                  to hammer in, to fasten, to nail down → savvy, to figure out (argot)
+0.8899  çek-                  to pull, to draw, to drag → to sign a cheque, note, bill etc
+0.8893  ari                   naked, bare → deprived of smth, free of smth
+0.8878  vetire                small road, trail, pathway → manner, way, method
+0.8878  zaaf                  weakness → inclination to smth
+0.8873  iştah                 appetite → desire, intention, wish
+0.8873  iştah                 appetite → desire, intention, wish
+0.8859  rasas                 lead, plumbum → tin (n.)
+0.8840  itibar                respect (n.) → relation, connection
+0.8816  halis                 pure, unblended, without a mixture → genuine, true
+0.8813  kaba                  rude, impolite, vulgar, primitive → buttock
+0.8785  eğil-                 to be inclined → inclination to smth; tendency
+0.8768  merak etmek           to worry, watch out, beware of, be afraid → to be interested in
+0.8743  keş                   dry curd; skim-milk cheese, skim cheese → stupid, idiotic, fool
+0.8742  sancak                flag, banner → administrative division in Ottoman Empire between vilayet and kaza
+0.8724  çarp-                 to beat, to hit, to clap → to steal, to filch
+0.8716  gedik                 crack, hole, slit, slot → defect
+0.8699  orta                  middle, centre → approximately; average
+0.8689  boz-                  to spoil, to damage, to destroy → to deflorate
+0.8653  ihtiyaç               need, necessity → need, poverty
+0.8647  say-                  to count, to calculate, to list → to respect, to honour
+0.8644  kıta                  part, fragment, area → continent
+0.8639  sarp                  steep, precipitous, abrupt → difficult, hard
+0.8629  hortum                trunk, proboscis (of elephant) → hose, fire-hose
+0.8611  sakla-                to protect, guard, keep, preserve → to hide (tr.)
+0.8606  kahpe                 whore, prostitute → traitorous, back-stabbing, mean
+0.8597  ağustos böceği        balm cricket → chatterbox, babbler
+0.8574  münasebet             relation, connection, communication → opportunity
+0.8573  levin                 colour, dye, face colour → kind (n.), sort, type
+0.8535  sıkıntısı olmak       to be in need, to be poor, needy, to suffer from difficulties → to feel desire to urinate
+0.8525  bağışla-              to give, to grant, to bestow → to forgive, to amnesty
+0.8510  miskin                pathetic, insignificant; wretched; feeble; weak → leprosy
+0.8510  miskin                pathetic, insignificant; wretched; feeble; weak → leprosy
+0.8483  semere                fruit (of a plant); crop  (obsolete?) → result, outcome
+0.8473  son                   end; last → result, outcome
+0.8466  hilaf                 objection, contradiction → lie (n.), untruth
+0.8465  pürüz                 rough edge, notch → obstacle, problem, difficulty
+0.8458  kale                  fort, castle, fortress, stronghold → rook (chess)
+0.8452  mail                  inclined, oblique → inclination to smth
+0.8420  hal                   state, situation, position → misfortune
+0.8418  diken                 thorn, prickle, awn → obstacle, impediment
+0.8414  terazi                scales, steelyard → Libra
+0.8411  cephe                 forehead, brow (obsolete) → side, property
+0.8398  bekle-                wait, expect, hope for → guard, keep watch
+0.8347  çarpıl-               to curve, to camber, to crook, to warp, to curl up, to kink → to be angry, to be offended
+0.8308  ara-                  look for, investigate → demand, ask for
+0.8280  kâmil                 solid, entire, full, whole → perfect, excellent
+0.8276  yakarış               request, entreaty → prayer
+0.8264  tüy                   wool, fur, fluff, down → wooly milkcap (Lactarius torminosus)
+0.8256  tenevvür              shine, sparkle, glitter, illumination → clarification
+0.8214  tutmak                to grasp, seize, catch, hold in hands → eclipse
+0.8158  saf                   pure, unblended, without a mixture → naive, open-hearted, simple-harted
+0.8144  uyandırmak            (раз)будить → to waken (fig.)
+0.8136  zırhlı                armoured, armour-clad → Cingulata, armadillo
+0.8128  piyaz                 kind of bean or onion salad → flattery, compliment
+0.8072  hal                   state, situation → tense (grammar)
+0.8027  değirmen              mill, windmill, watermill → watch, clock (argo)
+0.8013  huylu                 with a human temper, character → obstinate, stubborn (of an animal)
+
+================================================================================
+ХУДШИЕ ПЕРЕХОДЫ (score < 0.2)
+================================================================================
+

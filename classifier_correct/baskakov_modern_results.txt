@@ -1,0 +1,1654 @@
+word	meaning1	meaning2	score	is_good	interpretation
+çiğne-	to chew	to trample, to suppress, to defy, to infringe	0.9877	True	отличный
+çek-	to pull, to draw, to drag	to sign a cheque, note, bill etc	0.8899	True	отличный
+ayak	foot, leg	step	0.9972	True	отличный
+av	hunt and fishing	game	0.9986	True	отличный
+göz	eye	eye glasses	0.9999	True	отличный
+aç-	to open	to begin	0.9997	True	отличный
+çan	bell	bellflower	0.9996	True	отличный
+destek	support, prop, buttress	aid (figuratively)	0.4959	False	сомнительный
+batın	stomach, belly, womb	generation	0.9907	True	отличный
+ak	white	leukoma	0.9996	True	отличный
+çek-	to pull, to draw, to drag	to interpret	0.9953	True	отличный
+vermek	to give	to give in marriage	0.9993	True	отличный
+akap	heel	end, result, outcome	0.9668	True	отличный
+horoz	rooster	chanterelle	0.9990	True	отличный
+çek-	to pull, to draw, to drag	to last	0.9928	True	отличный
+çorba	soup, broth	mess, confusion	0.9814	True	отличный
+çök-	to settle, to sediment, to subside	to come (night, silence)	0.9518	True	отличный
+bul-	to find	to reach, to arrive	0.9989	True	отличный
+zayıf	weak, feeble	thin	0.9920	True	отличный
+piyade	soldier, (old) pedestrian	pawn	0.9870	True	отличный
+çatlak	broken, cracked; crack, split	mad	0.9468	True	отличный
+bul-	to find	to discover, to invent	0.9994	True	отличный
+bekle-	wait, expect, hope for	guard, keep watch	0.8398	True	отличный
+beyin	brain	intelligence, mind	0.9992	True	отличный
+ayak	foot, leg	step	0.9972	True	отличный
+arık	lean	barren, infertile	0.9975	True	отличный
+alevlen-	to catch fire, to ignite	to get agitated, irritated	0.9915	True	отличный
+ak-	to flow, to leak, to ooze	to creep, to slither (e.g. snake)	0.9319	True	отличный
+kes-	to cut	to block, to hinder	0.9964	True	отличный
+çöz-	untie, unravel, disentangle	solve (an equation), solve (a problem, cipher), decipher	0.6425	True	хороший
+bulanmak	to become muddy	to feel nausea	0.9963	True	отличный
+çık-	to go out, to move out, to leave	to go up (price), to rise (voice)	0.9153	True	отличный
+parmak	finger	spoke of wheel	0.9996	True	отличный
+baş	head	head (nail)	1.0000	True	отличный
+bağışla-	to give, to grant, to bestow	to forgive, to amnesty	0.8525	True	отличный
+cezmet-	to chop off, to clip	to take the final decision	0.9855	True	отличный
+andır-	to remind	to resemble smn	0.9879	True	отличный
+çiğne-	to chew	to ignore, to neglect	0.9982	True	отличный
+çarpıl-	to curve, to camber, to crook, to warp, to curl up, to kink	to be angry, to be offended	0.8347	True	отличный
+baş	head	beginning	0.9997	True	отличный
+cevher	mineral, gem	great potential	0.9924	True	отличный
+çok	a lot of	very	0.9707	True	отличный
+düş-	to fall	to fall out (rain, snow)	0.9988	True	отличный
+çek-	to pull, to draw, to drag	to spread, to smear	0.9680	True	отличный
+bak-	to look, to watch	to test	0.9997	True	отличный
+ekşi	sour	sad	0.9980	True	отличный
+çak-	to hammer in, to fasten, to nail down	savvy, to figure out (argot)	0.8899	True	отличный
+koyu	thick	dark, rich (colour)	0.9988	True	отличный
+horoz	rooster	cock (of a gun)	0.9995	True	отличный
+boğaz	throat, gorge	neck (vessel)	0.9992	True	отличный
+yay	arc	bow	0.9986	True	отличный
+ağır	heavy	expensive, valuable	0.9989	True	отличный
+çırp-	to beat, to hit, to clap	to cut off	0.9688	True	отличный
+bırak-	to throw, to lay, to put	to grow	0.9976	True	отличный
+cıbır	poor	poor, miserable	0.9908	True	отличный
+çek-	to pull, to draw	to grind	0.9980	True	отличный
+çakal	jackal	dodger, cunning fox, coon	0.9549	True	отличный
+kurt	wolf	cunning fox, dodger	0.9954	True	отличный
+budala	dolt, booby	crazy about smth	0.9613	True	отличный
+büyük	big, large, massive	great, mighty, important	0.9204	True	отличный
+masa	table	a department in a state institution	0.9777	True	отличный
+ayıp	shame, disgrace	genitalia	0.9744	True	отличный
+soğuk	cold	hostile	0.9952	True	отличный
+çek-	to pull, to draw, to drag	to draw a line	0.9938	True	отличный
+çiz-	to scratch	to draw, to draw a line	0.9973	True	отличный
+cereyan	current	current	0.9831	True	отличный
+altın	gold	Old Russian currency unit (3 copecks)	0.9769	True	отличный
+akap	heel	heel	0.9979	True	отличный
+boynuz	horn	cuckold	0.9996	True	отличный
+bacak	foot, leg	knave, jack	0.9948	True	отличный
+ana	mother	main, basic, principal	0.9913	True	отличный
+kavun	melon	water melon	0.9989	True	отличный
+adut	shoulder (upper part of the arm up to the elbow)	support	0.9956	True	отличный
+çel-	to cut sidewise	to talk out of, to reject	0.9577	True	отличный
+cenge	spark	firefly	0.9993	True	отличный
+boz-	to spoil, to damage, to destroy	to deflorate	0.8689	True	отличный
+kes-	to cut	to stop	0.9993	True	отличный
+kavurdak	meat dish	mess	0.9971	True	отличный
+düş-	to fall	to fall (snow, rain)	0.9993	True	отличный
+büyük	big, large	elder	0.9955	True	отличный
+horoz	rooster	bully	0.9994	True	отличный
+ağır	heavy	unpleasant	0.9991	True	отличный
+boz-	to spoil, to damage, to destroy	to change money	0.9059	True	отличный
+çal-	to beat, to hit, to knock	to steal, to snatch	0.9785	True	отличный
+bok	(vulgar) shit	filth, rubbish	0.9565	True	отличный
+baş	head	mountain top	0.9999	True	отличный
+ak-	to flow, to leak, to ooze	to fall (stars)	0.9842	True	отличный
+in-	to descend	to get off (a tram etc)	0.9924	True	отличный
+çimdikle-	to pinch, to nip off	to jeer, to snipe	0.9827	True	отличный
+arış	shaft	cubit (=length unit)	0.9966	True	отличный
+unut-	to forget	forget-me-not ( Myosotis palustris)	0.9791	True	отличный
+çak-	to hammer in, to nail down	to get ginny (argot)	0.9788	True	отличный
+ari	naked, bare	deprived of smth, free of smth	0.8893	True	отличный
+aç-	to open	to find out, to discover	0.9993	True	отличный
+süt	milk	milt	0.9997	True	отличный
+basıra	eyesight, vision, eye	clear-sighted, far-seeing, cautious, circumspect	0.8902	True	отличный
+ağustos böceği	balm cricket	chatterbox, babbler	0.8597	True	отличный
+geri	back	again	0.9985	True	отличный
+üzğü	stairs	stirrup	0.9986	True	отличный
+say-	to count, to calculate, to list	to respect, to honour	0.8647	True	отличный
+açık	light, clear	open	0.9969	True	отличный
+güveç	pot	skull	0.9998	True	отличный
+arpa	barley	sty	0.9974	True	отличный
+gün	sun	day	0.9997	True	отличный
+say-	to count, to calculate, to list	to take into account, to lay emphasis on smth	0.3328	False	плохой
+kurt	worm	wolf	0.9999	True	отличный
+kızıl	red	scarlet fever	0.9996	True	отличный
+sağ	correct	right (side)	0.9879	True	отличный
+mantar	mushroom	snout (of a pig)	0.9999	True	отличный
+boyun	neck	passover, saddle	0.9983	True	отличный
+dalak	spleen	honeycomb	0.9984	True	отличный
+kaybet-	to lose (an object)	to be defeated	0.9985	True	отличный
+kanat	wing	fin	0.9993	True	отличный
+bat-	to plunge, to sink	to go under (sun, stars)	0.9911	True	отличный
+düšün-	to think	to grieve, to sorrow	0.9990	True	отличный
+burun	nose	cape, mountain brow	0.9979	True	отличный
+dawar	cattle	possessions	0.9977	True	отличный
+mantar	mushroom	lie, deception, invention	0.9970	True	отличный
+koç	ram, stud ram	man of courage, fine fellow	0.8923	True	отличный
+muş	corner (dial.)	jaw (dial.)	0.9964	True	отличный
+değer	price, value	honour, respect	0.9392	True	отличный
+ayak	foot, leg	length unit	0.9990	True	отличный
+tatlı	sweet	sweet water	0.9998	True	отличный
+ev	house, home	to marry	0.9994	True	отличный
+ağır	heavy	slow	0.9993	True	отличный
+yol	road	Milky Way (lit. straw way)	0.9984	True	отличный
+badem	almond (fruit)	tonsil	1.0000	True	отличный
+at-	to throw	to shoot	0.9999	True	отличный
+bul-	to find	to think	0.9997	True	отличный
+tekne	trough	boat (to go out in the sea)	0.9996	True	отличный
+majmun	monkey	bear	0.9999	True	отличный
+çek-	to pull, to draw, to drag	to shrink	0.9925	True	отличный
+adam	person, man	servant	0.9872	True	отличный
+bağlan-	to be tied	to depend	0.9991	True	отличный
+bâm	roof	eyelid	0.9998	True	отличный
+aramak	seek, look for	examine, investigate	0.9616	True	отличный
+açık	open	frank, sincere	0.9944	True	отличный
+ağır	heavy	important, solemn	0.9986	True	отличный
+çağır-	to call, to invite	to call, to name	0.9656	True	отличный
+çalık	crooked, wry, curved; lop-sided	mad	0.9463	True	отличный
+Allah	God	first component of comounds, intensifies the meaning of the second component	0.9323	True	отличный
+bak-	to look, to watch	to depend	0.9991	True	отличный
+nazar	look, gaze	evil eye	0.9909	True	отличный
+çiroz	mackerel (Scomber scombrus)	lean; a very thin person	0.9878	True	отличный
+burk-	to turn, to twist, to roll	to dislocate	0.9872	True	отличный
+meyve	fruit	result	0.9996	True	отличный
+açıl-	to open	to amuse	0.9999	True	отличный
+çek-	to pull, to draw	to beat, to hit	0.9958	True	отличный
+çek-	to draw, to pull	to attract, to captivate	0.9912	True	отличный
+kiriş	bow string	tendon	0.9988	True	отличный
+bak-	look	wait (for)	0.9983	True	отличный
+yıldız	star	celebrity	0.9990	True	отличный
+gün	day	today	0.9993	True	отличный
+koç	ram	battering ram (lit. Ram's head)	0.9964	True	отличный
+at-	to throw	to lie	0.9999	True	отличный
+sert	hard	strong (taste)	0.9992	True	отличный
+bit-	to terminate, to run out	to be mad about smn	0.9267	True	отличный
+armut	pear (fruit)	idiot, dupe (argot)	0.9993	True	отличный
+bas-	to step on, to stand on	to attack (unexpectedly, by surprise)	0.9960	True	отличный
+dinle-	listen to, hear	obey	0.9889	True	отличный
+parmak	finger	an old Turkish length unit, ≈ 3 cm	0.9995	True	отличный
+ayak	foot, leg	tributary (river), gout	0.9967	True	отличный
+perva	fear	respect, esteem	0.9703	True	отличный
+kısa	short	short, brief	0.9959	True	отличный
+kurşun	lead	pencil	0.9990	True	отличный
+ağartı	whiteness	dairy (dialect)	0.9870	True	отличный
+ateş	fire	fever	0.9996	True	отличный
+çek-	to pull, to draw, to drag	to drink alcohol (argot)	0.9921	True	отличный
+çamurla-	to make dirty with mud	to blur, to besmear (smn)	0.9586	True	отличный
+yeraltı	underground	underground, clandestine	0.9533	True	отличный
+çene	jaw	chatterbox, babbler	0.9974	True	отличный
+cesim	big, huge	important	0.9960	True	отличный
+bitir-	to finish, to terminate, to complete	to finish off	0.9911	True	отличный
+düş-	to fall	to descend dramatically	0.9956	True	отличный
+âdet	custom, habit	menstrual flux	0.6434	True	хороший
+cırboğa	a species of hairy-footed jerboa	starveling (child)	0.9772	True	отличный
+çiçek	flower	cunning fox, dodger (colloq.)	0.9987	True	отличный
+çal-	to beat, to hit, to knock	to make a sound	0.9945	True	отличный
+sofra	dinner table	meal	0.9983	True	отличный
+bozmak	to spoil, to damage, to break	to defeat	0.9825	True	отличный
+top	ball	canon	0.9993	True	отличный
+cephe	forehead (obs.)	forefront (milit,)	0.9894	True	отличный
+perdahçı	burnisher	boaster, annoying chatterbox	0.9365	True	отличный
+uyandırmak	(раз)будить	to waken (fig.)	0.8144	True	отличный
+cıvı-	to become sticky, viscous	to get boring, obtrusive, impudent	0.9315	True	отличный
+cerap	[кожаная] сумка	ball sack (anat.)	0.9288	True	отличный
+düğme	button	button (switch)	0.9998	True	отличный
+açıl-	to open	to make big expenses, to spend much money	0.9979	True	отличный
+alakarga	jay	chatterbox	0.9957	True	отличный
+at-	to throw, to cast	to come, to begin	0.9922	True	отличный
+aşağı	bottom	common, coarse, bad	0.9955	True	отличный
+alçak	low	mean, despicable	0.9901	True	отличный
+cephe	forehead, brow (obsolete)	side, property	0.8411	True	отличный
+çal-	to beat, to hit, to knock	to resemble smn	0.9571	True	отличный
+çarp-	to beat, to hit, to clap	to steal, to filch	0.8724	True	отличный
+çevir-	to spin, to turn, to roll	to give orders, to rule	0.9958	True	отличный
+düş-	to fall	to indulge in smth	0.9961	True	отличный
+Cenevizli	Genoese	skilful, deft	0.7262	True	хороший
+çiğit	grain, seed (cotton, punpkin, melon etc)	freckle	0.9943	True	отличный
+salla-	to shake, to swing, to rock, to wobble	to slap in the face (argot)	0.9899	True	отличный
+çek-	to pull, to draw, to drag	to distil	0.9793	True	отличный
+biçimsiz	shapeless, amorphous	ugly	0.9950	True	отличный
+atmak	to throw	to burst, to crack	0.9991	True	отличный
+cavlak	naked, bare	bald	0.9953	True	отличный
+akap	heel	rear	0.9986	True	отличный
+çetin	hard (for cleaving)	stubborn, persistent (person)	0.9969	True	отличный
+sokmak	to jab, to stab	to bite (wasp, snake, ect)	0.9885	True	отличный
+bak-	look	take care of, look after, tend	0.9530	True	отличный
+badem	almond	bullet (argot)	0.9988	True	отличный
+cırlak	cricket	chatterbox, babbler, rattle box	0.7396	True	хороший
+çalkan-	to run high, to be rough, to surge (sea)	to get into a tizzy	0.9780	True	отличный
+çık-	to go out, to move out, to leave	to appear	0.9507	True	отличный
+çetin	hard (for sowing)	hard, difficult, challenging	0.9967	True	отличный
+kalp	heart	heart, soul (fig.)	0.9997	True	отличный
+gölge	shadow	protection	0.9996	True	отличный
+çire	brave, courageous	dexterous, skilful	0.9756	True	отличный
+odun	wood, log	blockhead	0.9981	True	отличный
+cambaz	acrobat, rope-walker	cunning fox, dodger	0.7476	True	хороший
+ağız	mouth	blade (knife); start (road)	0.9988	True	отличный
+ara-	look for, investigate	demand, ask for	0.8308	True	отличный
+Mısır	Egypt	corn, maize	0.9653	True	отличный
+çirkef	dirt, scum, slops	turd, shit (person)	0.9444	True	отличный
+düz	smooth, even, flat	straight	0.9578	True	отличный
+alın	forehead	front, front part	0.9951	True	отличный
+çep	left	off-pitch (note), false	0.9928	True	отличный
+kurşun	lead	bullet	0.9997	True	отличный
+kavra-	seize, grasp	understand, comprehend	0.9164	True	отличный
+git-	to leave	to die	0.9997	True	отличный
+çiğ	raw	yokelish (person); rude, impudent (actions)	0.9936	True	отличный
+çek-	to pull, to draw, to drag	to build, to construct (a wall)	0.9796	True	отличный
+ağız	mouth	idiom, dialect, argot	0.9957	True	отличный
+baş	head	corn head	0.9998	True	отличный
+aslan	lion	man of courage	0.9999	True	отличный
+çök-	to settle, to sediment, to subside	to grow old, weak	0.9556	True	отличный
+aydın	light, clear	clear (speech, handwriting)	0.9969	True	отличный
+çek-	to pull, to draw, to drag	to be similar	0.9966	True	отличный
+görmek	see	visit	0.9754	True	отличный
+aydın	light, clear	knowledgeable, intelligent	0.9981	True	отличный
+kuvvet	strength	army	0.9991	True	отличный
+zehirli	poisonous	sarcastic, caustic, malicious	0.9541	True	отличный
+hörgüç	hump (of camel)	hummock, hillock, knoll	0.9825	True	отличный
+ateş	fire	shooting (of weapons)	0.9987	True	отличный
+düşmek	to fall down	to become cheap	0.9983	True	отличный
+hatır	memory	respect (n.)	0.9844	True	отличный
+dövmek	to beat, hit	to felt	0.9939	True	отличный
+ciğer	lung	liver	0.9998	True	отличный
+uyuz	lousy, scabby	bad, low-quality	0.9228	True	отличный
+oğul	son	bee swarm	0.9964	True	отличный
+baba	father	ancestors (lit. our fathers)	0.9983	True	отличный
+baba	father	founder	0.9977	True	отличный
+baba	father	sheikh (title of the head of the Dervish community)	0.9964	True	отличный
+baba	father	leader of illegal arms trade, drug dealers, etc.	0.9907	True	отличный
+baba	father	pillar, rack (beam of roof rafters), bitt (one of paired vertical wooden or metal posts mounted either aboard a ship or on a wharf, pier or quay), earthen pillar (left to calculate the cubic capacity of excavated soil)	0.9863	True	отличный
+ata	father	grandfather	0.9989	True	отличный
+ede	uncle (father's brother)	father	0.9998	True	отличный
+ede	father	elder brother	0.9991	True	отличный
+ede	father	elder sister	0.9997	True	отличный
+dinsiz	atheist	cruel	0.9954	True	отличный
+ak	albumen, white of an egg	white of an eye	0.9797	True	отличный
+düş	dream (during sleep)	daydream (n.)	0.9987	True	отличный
+rüya	dream (during sleep)	daydream (n.)	0.9987	True	отличный
+tepe	crown of the head	hill	0.9967	True	отличный
+cam	glass (material)	window	0.9999	True	отличный
+çarpmak	to beat, hit	to strike (of lightning)	0.9984	True	отличный
+kalkmak	to go up	to stand up	0.9999	True	отличный
+çıkmak	to go out	to follow logically	0.9958	True	отличный
+izlemek	to follow	to act according to	0.9977	True	отличный
+izlemek	to follow	to watch, look after	0.9986	True	отличный
+izlemek	to go after smb.	to imitate	0.9949	True	отличный
+bakmak	to see/to look at	to care for, look after	0.9975	True	отличный
+adsız	nameless	ring finger	0.9959	True	отличный
+temel	foundation, basement	main	0.9351	True	отличный
+adam	man	person	0.9990	True	отличный
+dağar	clay pot with a wide opening	head (colloquial)	0.9954	True	отличный
+eflâk	sky	destiny	0.9983	True	отличный
+fil	elephant	bishop (chess)	0.9994	True	отличный
+Çingene çorbası	Gypsy soup	disorder, mess	0.9493	True	отличный
+haramzade	bastard, child born not in a marriage	bad person	0.9394	True	отличный
+pazar	market	Sunday	0.9948	True	отличный
+iğne	needle	stinger (of an insect)	1.0000	True	отличный
+kamış	reed	penis	0.9996	True	отличный
+gör-	to see/to look at	(postposition) according to	0.9907	True	отличный
+eğri	curved	wrong	0.9987	True	отличный
+eğri	curved	dishonest	0.9964	True	отличный
+kalkan	shield	plaice, Scophthalmus (fish)	0.9921	True	отличный
+dalgalan-	to wave (of water, hair)	to worry, be agitated	0.9984	True	отличный
+kızıl	red	(dialect) gold	0.9988	True	отличный
+demir	iron	anchor	0.9989	True	отличный
+turna	crane (Grus)	a  predatory fish (Esox lucius) that lives in freshwater	0.9958	True	отличный
+yabani	wild, untamed	timid, shy	0.9964	True	отличный
+küçük	little, small	little finger	0.9994	True	отличный
+vahşi	predator (animal)	uncivilized, uncultured; (metaphor) rude, disrespectful, unfit	0.9873	True	отличный
+tepe	top of the head	hill mound; hillock	0.9901	True	отличный
+göster-	to show, to point	index finger	0.9977	True	отличный
+şehadet	testimony; testifying to Islam	index finger	0.9156	True	отличный
+boğaz	throat	eater	0.9990	True	отличный
+boğaz	throat	food	0.9997	True	отличный
+boğuntu	suffocation	boring	0.9975	True	отличный
+bok	faeces	slag, scoria	0.9028	True	отличный
+borç	debt	duty, responsibility	0.9263	True	отличный
+boru	tube	trumpet	0.9994	True	отличный
+boru	tube, pipe	very bad	0.9950	True	отличный
+budala	fool	fanatic	0.9902	True	отличный
+bur-	to rotate (tr.)	to castrate, geld	0.9968	True	отличный
+bur-	to rotate (tr.)	to ache (of internal organs)	0.9999	True	отличный
+cıvık	sticky	annoying	0.9972	True	отличный
+cidal	battle	dispute, discussion	0.9925	True	отличный
+ciddi	serious, thoughful	important	0.9410	True	отличный
+cife	corpse, carrion	filth, muck, nasty	0.9183	True	отличный
+cilt	skin (of an animal)	volume (of books)	0.9998	True	отличный
+cin	cunning person, shuffler, trickster	(evil) spirit, a genie	0.6889	True	хороший
+cizvit	Jesuit	cunning person	0.7503	True	хороший
+cömert	generous with money	fertile (soil)	0.9702	True	отличный
+çapa	hoe	anchor	0.9907	True	отличный
+çap-	to ride fast (on the horse)	to attack	1.0000	True	отличный
+çark	wheel	the celestial sphere, sky	0.9993	True	отличный
+çekirdek	seed, stone (of a fruit)	nucleus (in physics)	0.9994	True	отличный
+çılgın	insane	very	0.9695	True	отличный
+çırala-	to light, to kindle (the fire)	to provoke, to to encourage the quarrel	0.9912	True	отличный
+çıtak	stranger, foreign	lier, boaster, sly (dialectal)	0.9453	True	отличный
+çift	couple	to copulate	0.9985	True	отличный
+çöp	straw	(argo) penis	0.9998	True	отличный
+çukur	pit, cave, hole, hollow	dimple (on chin, lip or cheek)	0.9171	True	отличный
+çuval	sack, bag	clumsy, awkward, laggard (person)	0.9916	True	отличный
+çürük	rotten	unreliable, unfounded, fragile	0.9685	True	отличный
+yol	road, way	law, rule, regulations	0.9771	True	отличный
+gel-	to approach, come near	to experience an orgasm	0.9995	True	отличный
+dağarcık	leather bag	(coll.) head	0.9943	True	отличный
+daire	circle, round	apartment, flat	0.9106	True	отличный
+ocak	fireplace	garden bed	0.9974	True	отличный
+kupa	cup	hearts (in cards)	0.9996	True	отличный
+sinek	fly (n.)	clubs (in cards)	0.9988	True	отличный
+yakarış	request, entreaty	prayer	0.8276	True	отличный
+tembel	lazy person	sloth (South American mammal)	0.9952	True	отличный
+papaz	clergyman, priest	king (a playing card)	0.9958	True	отличный
+çık-	to go out	to dislocate (of a joint)	0.9966	True	отличный
+dede	grandfather	word of address to old men in casual speech	0.9693	True	отличный
+dede	grandfather	each of the ancestors, starting from the grandfather, backwards.	0.9547	True	отличный
+nine	grandmother	<term of address to an old woman>	0.9964	True	отличный
+nine	grandmother	old woman	0.9997	True	отличный
+arı	bee	hornet	1.0000	True	отличный
+patlıcan	eggplant (Solanum melongena)	tomato (Solanum lycopersicum)	0.9993	True	отличный
+peygamber	prophet	mantis	0.9985	True	отличный
+karga	crow	jackdaw (Corvus monedula)	0.9997	True	отличный
+kurbağa	frog	breaststroke	0.9997	True	отличный
+bıldırcın	common quail	corn crake	0.9905	True	отличный
+kanat	wing	leaf (of door, window)	0.9998	True	отличный
+deve	camel	mantis	0.9998	True	отличный
+kilit	lock (n.)	keystone	0.9751	True	отличный
+uğur	luck	ladybird	0.9998	True	отличный
+alev	flame	firebug, Pyrrhocoris apterus	0.9891	True	отличный
+kokmak	to have smell; to have a bad smell; stink, reek	to show signs of, reek of, be redolent with	0.6617	True	хороший
+kokmak	to smell, have a smell	to have a bad smell; stink, reek	0.9889	True	отличный
+saymak	to calculate, count	computer	0.9752	True	отличный
+perde	curtain	cataract (of the eye)	0.9991	True	отличный
+yay	bow (weapon)	bow, fiddlestick	0.9994	True	отличный
+orta	middle, central	middle finger	0.9916	True	отличный
+al-	to take	to buy	0.9994	True	отличный
+ortanca	middle	middle finger	0.9977	True	отличный
+ay	moon	month	0.9999	True	отличный
+çık-	to go out	to have relationships (romantic or sexual)	0.9995	True	отличный
+soymak	to undress (tr.)	to rob	0.9988	True	отличный
+soymak	to undress (tr.)	to skin, flay	0.9928	True	отличный
+soymak	to skin, flay	to rob	0.9965	True	отличный
+karasevda	melancholy, depression	love	0.9912	True	отличный
+kemirmek	to gnaw	rodent	0.9994	True	отличный
+tavşan	hare (Lepus)	pacemaker (running)	0.9996	True	отличный
+ara-	to search, to look for	to make a telephone call	0.9951	True	отличный
+bağa	frog	tortoise, turtle	0.9993	True	отличный
+ana	mother	continent	0.9988	True	отличный
+kuyruk	tail	comet	0.9999	True	отличный
+namlu	blade (of a sword etc.)	barrel (of a gun)	0.9998	True	отличный
+deve	camel	ostrich	0.9997	True	отличный
+tırnak	nail (body part)	quotation mark	0.9997	True	отличный
+mayıs	May	cockchafer	0.9817	True	отличный
+aygır	stallion	hippopotamus	0.9968	True	отличный
+yatak	bed	bearing (mechanical device)	0.9998	True	отличный
+buğday	wheat	buckwheat	0.9976	True	отличный
+taşı-	to carry	to move, change residence	0.9968	True	отличный
+yer	place, location	instead of	0.9446	True	отличный
+dal	branch, twig	department, branch (e.g. of science)	0.9969	True	отличный
+dala-	to bite, insert teeth (of predators)	to burn (tr.)	0.9978	True	отличный
+dalga	wave	fraud, cheat (argo)	0.9968	True	отличный
+damar	blood vessel	trait	0.9998	True	отличный
+damla	drop (n.)	small amount	0.9788	True	отличный
+dar	narrow, close	difficult, restricted, in hard circumstances	0.9787	True	отличный
+bul-	to find	to turn (of age)	0.9996	True	отличный
+darbe	blow	coup d'état, putsch	0.9786	True	отличный
+davul	drum	buttock (argo)	0.9992	True	отличный
+dayı	uncle (mother's brother)	<term of address to a man>	0.9992	True	отличный
+dayı	uncle (mother's brother)	patron, protector	0.9988	True	отличный
+dayı	uncle (mother's brother)	police officer (argo)	0.9996	True	отличный
+daz	bald	unforested, treeless place	0.9920	True	отличный
+değirmen	mill, windmill, watermill	watch, clock (argo)	0.8027	True	отличный
+değmek	to touch	to like	0.9998	True	отличный
+dehşetli	fearful, dreadful	very strong, intense	0.9128	True	отличный
+bul-	to reach, to arrive	to turn (of age)	0.9967	True	отличный
+deli	mad	intensive, active, fast	0.9382	True	отличный
+delice	mad	wild, untamed (about plants or animals)	0.9877	True	отличный
+delik	opening, hole	prison (argo)	0.9953	True	отличный
+delir-	to be mad	to get angry	0.9997	True	отличный
+delv	bucket	Aquarius (constellation)	0.9993	True	отличный
+dem	blood	menstruation	0.9999	True	отличный
+demek	to say	to mean	0.9987	True	отличный
+demir	iron	fetters, shackles for the hands or legs	0.9913	True	отличный
+deniz	sea	many, much, a lot of	0.9971	True	отличный
+dere	non-perennial river, spruit. A river that dries up in summer.	ravine, valley	0.7424	True	хороший
+deri	skin (of a person or an animal)	film, rind (of a fruit)	0.9977	True	отличный
+derin	deep	earnest, serious	0.9977	True	отличный
+destek	a long heavy piece of wood or metal used in building houses, bridges etc	support (n.)	0.9551	True	отличный
+dil	tongue (body part)	clitoris	0.9999	True	отличный
+dızlak	naked, bare	bald	0.9953	True	отличный
+diken	thorn, prickle, awn	obstacle, impediment	0.8418	True	отличный
+diken	thorn	ruff (fish)	0.9996	True	отличный
+dil	tongue (body part)	speech	0.9995	True	отличный
+dil	tongue (body part)	captive	0.9997	True	отличный
+dil	tongue (body part)	spit of land (strip of land protruding into the sea)	0.9993	True	отличный
+dil	tongue (body part)	key (of a door)	0.9999	True	отличный
+dinel-	to stand up	to appear, emerge	0.9989	True	отличный
+dinel-	to stand up	to oppose, to be stubborn, to contradict	0.9987	True	отличный
+dinle-	to hear / to listen	to rest	0.9993	True	отличный
+dirsek	elbow	bend (of a river or a road)	0.9980	True	отличный
+diş	tooth	clove (of an orange or galic)	0.9998	True	отличный
+dişi	female animal	opening, hole; loop, eye, ring etc.	0.9893	True	отличный
+doğ-	to be born	to rise (of Moon, Sun)	0.9994	True	отличный
+doğru	straight	correct (adj.)	0.9921	True	отличный
+doğ-	to be born	to appear, emerge	0.9969	True	отличный
+doğru	straight	honest, just	0.9943	True	отличный
+dokun-	to touch	to harm, to damage	0.9995	True	отличный
+dokun-	to touch	to evoke (a feeling), to excite, to offend	0.9989	True	отличный
+dimağ	brain (cerebrum)	mind (n.)	0.9995	True	отличный
+dolap	cupboard, closet	trap, snare (n.)	0.9425	True	отличный
+doyur-	to feed	to bribe	0.9999	True	отличный
+dök-	to pour (liquid or grains)	to break out of rash on skin	0.9934	True	отличный
+dök-	to pour	to fail a group of persons on exam	0.9838	True	отличный
+dön-	to turn, rotate (intr.)	to become	0.9987	True	отличный
+dudak	lip	edge, border	0.9979	True	отличный
+duman	mist, fog	smoke	0.9980	True	отличный
+duman	smoke	hashish (argo)	0.9971	True	отличный
+sapan	sling (weapon)	slingshot	0.9999	True	отличный
+dur-	to stand still	to suit	0.9993	True	отличный
+duy-	to feel	to hear / to listen	0.9990	True	отличный
+düdük	flute, pipe, small horn, whistle flute	fool (argo)	0.9876	True	отличный
+düğme	button (on a dress)	nipple (of breast)	1.0000	True	отличный
+düğme	button (on a dress)	bud (of a flower)	0.9999	True	отличный
+dünen	yesterday	recently	0.9945	True	отличный
+dünya	world	people (pl.), everyone	0.9980	True	отличный
+dürt-	to prick slightly with a sharp object	to stimulate, push, induce	0.9796	True	отличный
+dürüşt	hard, solid	rude	0.9958	True	отличный
+düş-	to fall down	to meet accidentally, to come upon smth (e.g. book)	0.9917	True	отличный
+düş-	to fall down	to suit, to fit (in size, color etc)	0.9970	True	отличный
+efe	elder brother (dialectal form)	brave person	0.9866	True	отличный
+efrenci	european	hospital for sexually transmitted diseases	0.9463	True	отличный
+eğil-	to be inclined	inclination to smth; tendency	0.8785	True	отличный
+ek-	to sow	to drop, to lose (argo)	0.9966	True	отличный
+yazı	writing, script	side of a coin with the value written on it	0.6363	True	хороший
+el	hand	move (in card games)	0.9999	True	отличный
+emir	ruler, lord, chief, prince	european kingfisher (Alcedo atthis)	0.7584	True	хороший
+emmi	uncle (father's brother)	term of address to a man	0.9977	True	отличный
+emniyet	trust, confidence	safety	0.9695	True	отличный
+güven	trust, confidence	safety, security	0.9621	True	отличный
+ense	nape, back part of the neck or head	behind	0.9660	True	отличный
+er	man	soldier, private	0.9961	True	отличный
+er	man	husband (colloquial)	0.9993	True	отличный
+eri-	to melt, to thaw	to feel shy, embarrassed	0.9964	True	отличный
+eriş-	to reach	to ripen	0.9997	True	отличный
+erkek	man	male (animal)	0.9998	True	отличный
+eski	old (vs. new)	previous	0.9941	True	отличный
+es-	to blow (about wind)	to have strange ideas	0.9998	True	отличный
+eşek	donkey	fool	0.9995	True	отличный
+eşik	threshold	river rapids	0.9599	True	отличный
+eşele-	to dig, grub, scratch	to investigate	0.9919	True	отличный
+et	meat	fruit pulp	0.9978	True	отличный
+etek	hem (of a skirt); skirt	soft palate	0.9762	True	отличный
+etek	hem (of a skirt); skirt	mountain slope	0.9549	True	отличный
+et-	to do	to cost	0.9984	True	отличный
+et-	to do	to be, exist	0.9947	True	отличный
+evtar	tendons	strings (of a musical instrument)	0.9997	True	отличный
+ezgi	melody, tune	manner, way	0.9830	True	отличный
+fahiş	excessive, extra	whore	0.9395	True	отличный
+fakir	miserable, unhappy	poor, needy	0.9664	True	отличный
+fare	mouse	computer mouse	0.9997	True	отличный
+farmason	Freemason	cruel person	0.9521	True	отличный
+fels	scale, squama	money	0.9968	True	отличный
+feyezan	flood, overflow (of the river)	abundance	0.9839	True	отличный
+fıkırda-	to boil (intr.)	to giggle, to laugh	0.9989	True	отличный
+fırtına	storm	scandal	0.9977	True	отличный
+fırtına	storm	petrel (Procellaria)	0.9981	True	отличный
+fıtık	rupture, hernia	herniaria glabra	0.9686	True	отличный
+fitil	wick	drunk (argo)	0.9985	True	отличный
+frenk	foreigner, european person	syphilis	0.9810	True	отличный
+gagala-	to peck (of a bird)	to scold, reprimand, criticise	0.9980	True	отличный
+gagalaş-	to peck each other (of birds)	to kiss each other	0.9998	True	отличный
+galeyan	boiling	state of rage	0.9887	True	отличный
+galiz	thick, dense	vulgar, indecent, obscene	0.9650	True	отличный
+garip	stranger, foreign	strange	0.9840	True	отличный
+garip	stranger, foreign	miserable, unhappy	0.9812	True	отличный
+gâvur	Christian, non-muslim	cruel, merciless	0.9667	True	отличный
+gavvas	diver	hard-working, laborious	0.9926	True	отличный
+kurbağa	frog	diver	0.9997	True	отличный
+kurbağa	frog	Ranunculus (plant)	1.0000	True	отличный
+gazanfer	big lion	brave person	0.9996	True	отличный
+gebeş	short and fat person	stupid	0.9974	True	отличный
+geç-	to go through	to be in use (e.g. of money)	0.9959	True	отличный
+geda	poor; beggar	greedy	0.9779	True	отличный
+gedik	crack, hole, slit, slot	defect	0.8716	True	отличный
+gedik	crack, slit, hole	advantage, privilege	0.8925	True	отличный
+gelin	bride	daughter-in-law	0.9992	True	отличный
+gelin	bride	ladybird	0.9998	True	отличный
+gelin	bride	weasel (Mustella nivalis)	0.9986	True	отличный
+gel-	to come	bride	0.9981	True	отличный
+gelin	bride	field poppy (Papaver rhoeas); wild tulip	0.9915	True	отличный
+gel-	to come	to pretend (to be)	0.9972	True	отличный
+gel-	to come	to be located	0.9954	True	отличный
+gel-	to come	to seem	0.9968	True	отличный
+gel-	to come	to fit, suit	0.9842	True	отличный
+gel-	to come	to begin	0.9978	True	отличный
+gene	again	but, however	0.9936	True	отличный
+gerdan	neck; double chin	back of the head (of an animal corpse)	0.9919	True	отличный
+gergin	tensed, strained, pulled	tense, stressful	0.9437	True	отличный
+gılâf	sheath; casing, cover	vagina	0.9894	True	отличный
+gır	chatter, idle talk (argo)	false, wrong  (argo)	0.9431	True	отличный
+giran	hard, difficult	expensive	0.9815	True	отличный
+gir-	to enter	to begin (intr)	0.9990	True	отличный
+gir-	to enter	to turn (of age)	0.9994	True	отличный
+gir-	to enter	to become infected	0.9998	True	отличный
+git-	to go, walk	to suffice, be enough	0.9976	True	отличный
+giydir-	to dress someone (tr.)	to offend (tr.)	0.9941	True	отличный
+gocun-	to itch	to worry, be agitated	0.9968	True	отличный
+göbek	navel, belly button	centre	0.9835	True	отличный
+göbek	navel	generation (step in a family tree)	0.9993	True	отличный
+göçken	hare (Lepus)	marten	0.9961	True	отличный
+göçken	hare (Lepus)	ermine; stoat (Mustela erminea)	0.9973	True	отличный
+göbek	navel, belly button	big belly, tummy	0.9977	True	отличный
+göç-	to nomadize	to fall down, to be destroyed, to collapse	0.9513	True	отличный
+göç-	to nomadize	to die	0.9985	True	отличный
+gök	sky	blue	0.9995	True	отличный
+kuşak	belt	rainbow (lit. sky belt)	0.9953	True	отличный
+yol	road	Milky Way	0.9990	True	отличный
+gömlek	shirt	generation	0.9980	True	отличный
+göm-	to hide (tr.)	to bury	0.9998	True	отличный
+gönç	happy	rich	0.9988	True	отличный
+gönç	rich	thick of folliage of a tree	0.9923	True	отличный
+gör-	to see/to look at	mirror (dialectal)	0.9980	True	отличный
+gör-	to see/to look at	to have experience	0.9995	True	отличный
+gör-	to see	to understand	0.9999	True	отличный
+gör-	to see/to look at	to have opinion	0.9996	True	отличный
+gör-	to see	matchmaker	0.9997	True	отличный
+gör-	to see	sister-in-law	0.9998	True	отличный
+gör-	to see	fortune-teller	0.9995	True	отличный
+göster-	to show, indicate	to teach	0.9979	True	отличный
+göt	buttock, anus	courage	0.9971	True	отличный
+göt	buttocks, anus	fool, idiot	0.9932	True	отличный
+göt	bottom	buttock	0.9997	True	отличный
+göt	buttocks, anus	gay (functioning as a passive partner)	0.9728	True	отличный
+götür-	to take away, carry away	to endure	0.9976	True	отличный
+gövde	trunk (of a tree)	torso	0.9999	True	отличный
+göy-	to burn (intr.)	ripen (of fruits)	0.9991	True	отличный
+göy-	to burn (intr.)	grieving, suffering	0.9990	True	отличный
+göy-	to burn (tr.)	suntanned	0.9869	True	отличный
+göz	eye	look (n.)	0.9998	True	отличный
+göz	eye	opening, hole	0.9995	True	отличный
+göz	eye	evil eye	0.9999	True	отличный
+göz	eye	bud (on a twig)	1.0000	True	отличный
+göz	eye	spring, fountain	0.9991	True	отличный
+göz	eye	spy	0.9999	True	отличный
+gulâm	boy	slave	0.9994	True	отличный
+gücük	short (size); tailless	February (lit. short month)	0.9936	True	отличный
+güç	strong; force, power, energy	difficult	0.9413	True	отличный
+gül-	to laugh	to mock (at)	0.9982	True	отличный
+gül-	to laugh	to smile	0.9998	True	отличный
+gün	the Sun	South	0.9992	True	отличный
+günü	jealousy	envy	0.9946	True	отличный
+gürültü	noise	quarrel	0.9930	True	отличный
+güt-	to drive, to force to move on	to pasture, shepherd	0.9058	True	отличный
+güt-	to drive, to force to move on	to lead; to govern, control, rule	0.9239	True	отличный
+güvey	bridegroom	son-in-law	0.9953	True	отличный
+güzel	beautiful	good	0.9963	True	отличный
+güzellik	beauty	kindness, softness, tenderness	0.9924	True	отличный
+güz	autumn, fall	shadow side	0.9781	True	отличный
+hab	dream (during sleep)	fraud, cheat	0.9943	True	отличный
+hab	dream (in a sleep)	death (metaphorical)	0.9998	True	отличный
+tane	grain, seed	one piece (at counting)	0.9931	True	отличный
+habis	evil (adj.)	malignant (of tumor)	0.9887	True	отличный
+habip	friend	beloved	0.9988	True	отличный
+yol	road	Milky Way	0.9990	True	отличный
+hâd	sharp	acute (disease, condition)	0.9986	True	отличный
+hadeb	tall person	fool	0.9994	True	отличный
+hadim	eunuch	servant	0.9848	True	отличный
+hafif	light (of weight)	easy	0.9996	True	отличный
+hafif	light (of weight)	thoughtless, easygoing, lightheaded	0.9979	True	отличный
+hafif	light (of weight)	small amount, a bit	0.9950	True	отличный
+dur-	to stand still	state, situation	0.9930	True	отличный
+hal	state, situation, position	misfortune	0.8420	True	отличный
+hal	state, situation	tense (grammar)	0.8072	True	отличный
+halâvetli	sweet (taste)	pleasant, agreeble, pretty	0.9992	True	отличный
+hali	empty, hollow	deprived of, lacking, without	0.9521	True	отличный
+halis	pure, unblended, without a mixture	frank, open-hearted, honest	0.8908	True	отличный
+halis	pure, unblended, without a mixture	genuine, true	0.8816	True	отличный
+halt	mixture	nonsense	0.9939	True	отличный
+ham	raw	unripe (fruit)	0.9999	True	отличный
+ham	raw	impossible, non realistic, unfeasible	0.9844	True	отличный
+hamil	having a burden, carrying	pregnancy	0.9657	True	отличный
+hamur	dough	essence	0.9942	True	отличный
+hamuşı	silence	death	0.9953	True	отличный
+hamyâze	yawning	hostile, cold attitude	0.9599	True	отличный
+hane	room	house	0.9990	True	отличный
+hane	house	part	0.9811	True	отличный
+hanek	palate	conversation (dialectal)	0.9980	True	отличный
+hanım	lady, madam (respectful addess to a woman)	ladybird	0.9960	True	отличный
+hap	pill, tablet	a dose of opium (argo)	0.9746	True	отличный
+har	donkey	fool	0.9995	True	отличный
+har	donkey	bridge (of musical imstrument)	0.9997	True	отличный
+hararet	heat (n.)	thirst	0.9995	True	отличный
+hararet	heat	passion, hot-temper, affectionate	0.9894	True	отличный
+harcama-	to spend (money)	to kill (argo)	0.9990	True	отличный
+harşef	fish scale	artichoke	0.9909	True	отличный
+hasbî	free of charge, gratuitious	in vain	0.7658	True	хороший
+hassas	sensitive, accurate (instrument)	sensitive, touchy, resentful	0.9908	True	отличный
+hasta	ill, unhealthy	not having money (argo)	0.9529	True	отличный
+hasta	ill, sick	fan (sport)	0.9924	True	отличный
+hasut	jealous	envious	0.9937	True	отличный
+haşarat	worm	insect	1.0000	True	отличный
+haşarat	worm, insect	bad person	0.9976	True	отличный
+haşarat	worm, insect	bad person	0.9976	True	отличный
+haşep	trunk (of a tree)	wood, timber	0.9998	True	отличный
+haşiş	old dry weed	hashish	0.9929	True	отличный
+haşla-	to scald  with boiling water	to sting (of insects)	0.9987	True	отличный
+haşla-	to scald with boiling water	to burn (of frost)	0.9896	True	отличный
+haşla-	to scald with boiling water	to scold someone	0.9968	True	отличный
+haşla-	to scald	to incur losses	0.9959	True	отличный
+hatap	firewood	fool	0.9997	True	отличный
+hatun	woman, madam, lady	wife (colloquial)	0.9908	True	отличный
+hava	air	weather	0.9993	True	отличный
+hava	air, weather	melody, tune	0.9910	True	отличный
+hava	air, weather	wind	0.9995	True	отличный
+hava	air	environment	0.9989	True	отличный
+hava	weather, air	mood	0.9988	True	отличный
+hava	air, weather	in vain	0.9951	True	отличный
+havagazı	gas	nonsense	0.9975	True	отличный
+hava	air, weather	light-headed, frivolous	0.9855	True	отличный
+hava	air, weather	blue	0.9989	True	отличный
+havra	synagogue	noisy place	0.9901	True	отличный
+havsala	stomach; pelvis	wit, smart	0.9785	True	отличный
+havsala	stomach	pelvis	0.9996	True	отличный
+haydar	lion (Panthera leo)	brave person	0.9998	True	отличный
+hayvan	animal	rude, impolite person (rude)	0.9995	True	отличный
+hayvani	animal (adj.)	stupid	0.9980	True	отличный
+hâzâ	full, complete, finished	genuine, true	0.8953	True	отличный
+hazmet-	to digest (food)	to endure, to tolerate (e.g. the offence),	0.9969	True	отличный
+heba	dust	in vain	0.9977	True	отличный
+hefve	mistake, error	sin	0.9128	True	отличный
+helak	death, peril	tiredness, fatigue	0.9910	True	отличный
+hemen	immediately, this moment, right now	almost	0.7488	True	хороший
+hınzır	pig, swine, wild boar	bad person	0.9798	True	отличный
+domuz	pig (Sus scrofa)	bad person	0.9979	True	отличный
+hışır	hard rind of unripe melon or watermelon	inexperienced young man (argo)	0.9655	True	отличный
+hıyar	cucumber (Cucumis sativus)	fool	0.9996	True	отличный
+hicap	blush, pudency, shyness, shame	veil, head-covering	0.4527	False	сомнительный
+hilaf	objection, contradiction	lie (n.), untruth	0.8466	True	отличный
+hilb	nail (body part)	claw	0.9999	True	отличный
+Hindi	person from India	turkey (Meleagris gallopavo)	0.9857	True	отличный
+Hint	India	guinea pig (Cavia porcellus)	0.9914	True	отличный
+hizber	lion (Panthera leo)	brave person	0.9998	True	отличный
+hortum	trunk, proboscis (of elephant)	tornado, whirlwind	0.9177	True	отличный
+hortum	trunk, proboscis (of elephant)	hose, fire-hose	0.8629	True	отличный
+hulus	frankness, honesty, open-hearted speech	flattery, fawning, adulation	0.3534	False	плохой
+hun	blood	murder	0.9998	True	отличный
+hurda	useless thing, garbage, small things, scraps, junk	hashish (argo)	0.7164	True	хороший
+hurma	date (Phoenix dactylifera)	handsome young man, nice fellow, lovely person	0.9516	True	отличный
+huy	human temper, character	custom, habit	0.6879	True	хороший
+huylu	with a human temper, character	obstinate, stubborn (of an animal)	0.8013	True	отличный
+hücre	room, chamber, cell	cell (in biology)	0.9834	True	отличный
+hürmetli	respected, important	big (colloquial)	0.9382	True	отличный
+hüsün	beauty	kindness	0.9978	True	отличный
+ırk	blood vessel	race, ethnos	0.9977	True	отличный
+ısır-	to bite	nettle (Urtica)	0.9996	True	отличный
+ısır-	to bite	to scold, slander, criticize	0.9992	True	отличный
+ıslat-	to wet, moisten, soak	to beat someone (argo)	0.9939	True	отличный
+ıspanak	spinach (Spinacia oleracea)	fool	0.9992	True	отличный
+ışık	light (n.)	state, situation	0.9916	True	отличный
+ışıla-	to shine, glitter	to dawn (dialectal)	0.9989	True	отличный
+ibre	needle	sting of an insect	0.9999	True	отличный
+ibre	needle	needle of a conifer tree	0.9997	True	отличный
+iç-	to drink	to smoke (tobacco)	1.0000	True	отличный
+iç-	to drink	to consume alcoholic beverages	0.9996	True	отличный
+iffet	virginity, innocence	honesty, decency	0.9132	True	отличный
+ifrağ etmek	to cast (e.g. metal)	to defecate, to urinate	0.9962	True	отличный
+ifrit	evil spirit	bad person, monster	0.9963	True	отличный
+iğne	needle	sarcasm, barbed remark	0.9989	True	отличный
+ihtiyaç	need, necessity	need, poverty	0.8653	True	отличный
+illet	disease, illness	custom, habit	0.9673	True	отличный
+illet	disease, illness	cause, reason	0.9834	True	отличный
+imale etmek	to bend, bow (tr.)	to persuade into, incline (someone) to do smth.	0.9933	True	отличный
+inan-	to believe in	to trust	0.9995	True	отличный
+ince	thin (of an object)	fine, small	0.9920	True	отличный
+ince	thin (of an object)	keen (of senses, mind)	0.9987	True	отличный
+ince	thin (of an object)	high-pitched	0.9969	True	отличный
+ince	thin (of an object)	palatal (sound)	0.9991	True	отличный
+ince	thin (of an object)	lesbian	0.9993	True	отличный
+ince	thin (of an object)	tuberculosis (lit. thin disease)	0.9980	True	отличный
+ince	thin (of an object)	to investigate/examine	0.9970	True	отличный
+inci	pearl	lily-of-the-valley (Convallaria majalis)	0.9932	True	отличный
+inek	cow	whore, bitch (argo)	0.9998	True	отличный
+inek	cow	fool	0.9999	True	отличный
+in-	to go down	to strike, hit	0.9988	True	отличный
+in-	to go down	to stay (at a hotel, town)	0.9976	True	отличный
+iple-	to fasten, to rope	to respect, to pay attention	0.9860	True	отличный
+iri	big, huge	rude, impolite	0.9917	True	отличный
+iris	iris (anatomy)	blueflag (Iris)	0.9997	True	отличный
+irtihal etmek	to relocate to a new place	to die	0.9981	True	отличный
+is	soot	smut (plant disease)	0.9996	True	отличный
+isim	fame	name	0.9849	True	отличный
+isim	name	noun (grammar)	0.9986	True	отличный
+iskele	pier, landing stage, small harbour	kingfisher	0.9449	True	отличный
+iskelet	skeleton	basis, scheme, carcass, framework	0.9211	True	отличный
+iste-	to want	to need	0.9986	True	отличный
+iste-	to want	to ask, inquire	0.9975	True	отличный
+iste-	to search, to look for	to want	0.9989	True	отличный
+istim	steam, vapour	alcoholic drink	0.9991	True	отличный
+işâ	evening dusk, twilight	dinner, evening meal	0.9447	True	отличный
+Mısır	Egypt	turkey	0.9940	True	отличный
+Mısır	Egypt	turkey	0.9940	True	отличный
+Mısır	Egypt	guinea fowl	0.9851	True	отличный
+işle-	to work	to plough	0.9995	True	отличный
+işle-	to work	to abscess, to fester (of wound)	0.9984	True	отличный
+işleme-	to work	to pass (of time)	0.9993	True	отличный
+işleme-	to work	to pass (of time)	0.9993	True	отличный
+işleme-	to work	to mock (at)	0.9990	True	отличный
+iştah	appetite	desire, intention, wish	0.8873	True	отличный
+iştah	appetite	desire, intention, wish	0.8873	True	отличный
+it	dog	bad person	0.9998	True	отличный
+it	dog	dog-rose	0.9994	True	отличный
+it	dog	sty (on the eye)	0.9999	True	отличный
+itibar	respect (n.)	relation, connection	0.8840	True	отличный
+itik	sharp	rude, impolite, offending	0.9965	True	отличный
+ivicaç	curved	dishonest	0.9964	True	отличный
+iyi	good	ОК	0.4195	False	сомнительный
+iyi	good	healthy	0.9900	True	отличный
+iyi	good	kind, good-hearted	0.9620	True	отличный
+izin	permission	vacation	0.9848	True	отличный
+izmarit	sea bream (Spicara smaris)	cigarette butt, stub of the cigarette	0.9673	True	отличный
+kaba	big	rude, impolite	0.9984	True	отличный
+kaba	rude, impolite, vulgar, primitive	buttock	0.8813	True	отличный
+kabadayı	brave	best	0.9967	True	отличный
+kabak	pumpkin	vegetable marrow	0.9992	True	отличный
+kabak	vegetable marrow, pumpkin	fool	0.9926	True	отличный
+kabak	vegetable marrow	bald	0.9955	True	отличный
+kabar-	to swell; to blister; to be puffed out, to puff out; to increase; to expand; to become fluffy	to swagger, to act tough, to boast	0.6208	True	хороший
+kaç	how many?	when	0.9372	True	отличный
+kaçık	squint, tilty, oblique	insane	0.9000	True	отличный
+kaç-	to run	shy	0.9995	True	отличный
+kaç	to run	to abduct, to steal (bride)	0.9987	True	отличный
+kaç-	to run, run away	to disappear	0.9986	True	отличный
+kaç-	to run away, to run	to resemble, be alike	0.9954	True	отличный
+kaç-	to run, to run away	to get into	0.9981	True	отличный
+kadem	step	unit of length (39 cm)	0.9977	True	отличный
+kadeh	glass, whineglass, shotglass	flower cup	0.9090	True	отличный
+kadırga	galley	cachalot, whale	0.9915	True	отличный
+kadit	skeleton	lean, thin man	0.9978	True	отличный
+kafa	head	mind (n.)	0.9993	True	отличный
+kafes	cage	chest (body part)	0.9998	True	отличный
+kafes	cage	prison (argo)	0.9990	True	отличный
+kâfir	non-muslim	rascal, scoundrel	0.9673	True	отличный
+kağıt	paper	document (n.)	0.9960	True	отличный
+kahve	coffee	breakfast	0.9987	True	отличный
+kahve	coffee	brown	0.9985	True	отличный
+kahpe	whore, prostitute	traitorous, back-stabbing, mean	0.8606	True	отличный
+kaknem	lean	ugly, unpleasant	0.9987	True	отличный
+kalafatla-	to calk, caulk	to scold	0.9978	True	отличный
+kalay	tin (n.)	curse, bad langauge	0.9871	True	отличный
+kaldır-	to raise, lift (tr.)	to move away	0.9980	True	отличный
+kaldır-	to raise, lift (tr.)	to awaken, wake up	0.9983	True	отличный
+kaldır-	to raise, lift (tr.)	to endure, tolerate	0.9978	True	отличный
+kaldır-	to raise, lift (tr.)	to abolish, cancel	0.9866	True	отличный
+kaldır-	to raise, lift (tr.)	to abduct, to steal (girl)	0.9965	True	отличный
+kaldır-	to raise, lift (tr.)	to bury	0.9995	True	отличный
+kaldır-	to raise, lift (tr.)	to vomit	0.9995	True	отличный
+kaldır-	to raise, lift (tr.)	to steal (argo)	0.9980	True	отличный
+kale	fort, castle, fortress, stronghold	rook (chess)	0.8458	True	отличный
+kalem	pen (for writing)	chisel	0.9994	True	отличный
+kalem	pen (for writing)	kind, sort, type	0.9918	True	отличный
+kalensöve	sharp-pointed hat of a craftsman	flower cup	0.8955	True	отличный
+kalın	thick	dense, thick	0.9965	True	отличный
+kalın	thick	back vowels (linguistics)	0.9935	True	отличный
+kalın	thick	bass, low-pitched voice	0.9923	True	отличный
+kalın	thick	rich	0.9985	True	отличный
+kalkan	shield	thyroid gland	0.9989	True	отличный
+kalk-	to stand up	to wake up (intr.)	0.9998	True	отличный
+kalk-	to stand up	to revolt, rebel	0.9997	True	отличный
+kalk-	to stand up	to go away	0.9997	True	отличный
+kalk-	to stand up	to disappear	0.9997	True	отличный
+kal-	to remain, stay	to stop doing smth.	0.9867	True	отличный
+kaltak	saddle	whore	0.9996	True	отличный
+kama	wedge	knife	0.9998	True	отличный
+aslan	lion (Panthera leo)	motherwort	0.9999	True	отличный
+köpek	dog	shark	1.0000	True	отличный
+teke	goat	capricorn beetle (lit. horned goat)	0.9996	True	отличный
+teke	goat	shrimp, prawn (lit. sea goat)	0.9983	True	отличный
+ilkbahar	spring (season)	daisy (Bellis)	0.9999	True	отличный
+tahta	board, plank	bream (Abramis) (lit. board fish)	0.9715	True	отличный
+eşek	donkey	codfish	0.9998	True	отличный
+şimşek	lightning	meteorite	0.9988	True	отличный
+ağı	poison	hemlock (plant) (lit. poisonous weed)	0.9965	True	отличный
+gergedan	rhinoceros	narwhal (Monodon monoceros);	0.9823	True	отличный
+ağı	poison	oleander	0.9960	True	отличный
+kamçı	whip	flagellate (eukaryotic )	0.9979	True	отличный
+kamçıla-	to whip	to increase effect of something	0.9955	True	отличный
+kampana	bell	testicle (argo)	0.9995	True	отличный
+kamus	ocean	dictionary	0.9988	True	отличный
+kamyon	truck, lorry	whore	0.9947	True	отличный
+otobüs	bus	whore	0.9889	True	отличный
+kâmil	solid, entire, full, whole	perfect, excellent	0.8280	True	отличный
+kanat	wing	flank (military)	0.9997	True	отличный
+kanat	wing	outbuilding	0.9988	True	отличный
+kancık	bitch	bad woman, whore	0.9971	True	отличный
+kancık	female dog, bitch	whore	0.9954	True	отличный
+kandil	lamp	drunk	0.9999	True	отличный
+kapak	cover, lid	cover (of a book)	0.9959	True	отличный
+kapalı	closed	cloudy	0.9902	True	отличный
+kapa-	to shut, to close	to stop doing smth.	0.9528	True	отличный
+kapa-	to shut, to close	to switch off	0.9927	True	отличный
+kapan	trap, snare (n.)	trick, trap, deceit	0.9372	True	отличный
+kapat-	to shut, to close	mistress, paramour	0.9773	True	отличный
+kapı	door	place of employment, job	0.9986	True	отличный
+kapıl-	to be catched, grasped	to fall in love	0.9992	True	отличный
+kap-	to grasp, seize	to learn fast	0.9958	True	отличный
+kaput	overcoat, greatcoat, trench coat. Military coat.	condom	0.7894	True	хороший
+kapuz	mountain pass, narrow ravine	thick forest, thicket, impassable forest	0.9139	True	отличный
+kara	black	sad	0.9991	True	отличный
+kara	black	bad	0.9983	True	отличный
+kara	black	slanderer	0.9989	True	отличный
+karanlık	darkness	unclear	0.9889	True	отличный
+kara	black	land (vs. sea)	0.9990	True	отличный
+karı	woman	wife	0.9999	True	отличный
+karın	belly, stomach	mind (n.)	0.9964	True	отличный
+karıncalan-	to move (of  many ants)	to grow numb	0.9986	True	отличный
+karınca	ant	rust stains (on metal)	0.9944	True	отличный
+karışıklık	mixture	worriness, agitation; mess, confusion	0.9307	True	отличный
+karış-	to mix, stir	to confuse (with)	0.9980	True	отличный
+karışıklık	mixture	revolution, rebellion	0.9760	True	отличный
+karış-	to mix, stir	to flow into (of a river)	0.9974	True	отличный
+karış-	to mix, stir	to involve	0.9928	True	отличный
+saat	watch, clock	meter (device)	0.9904	True	отличный
+baş	head	a measurement unit for spherical object	0.9976	True	отличный
+ocak	stove, oven, fireplace, chimney	January	0.9416	True	отличный
+kuyruk	tail	horsetail, equisetum	0.9995	True	отличный
+ak	white	white of an eye	0.9997	True	отличный
+balık	fish	osprey (Pandion haliaёtus)	0.9987	True	отличный
+karip	located nearby	relative (n.)	0.9958	True	отличный
+karpuz	water-melon (Cucurbita citrullus)	spherical object	0.9829	True	отличный
+karşı	opposite	against	0.9853	True	отличный
+kâse	cup	buttock (argo)	0.9988	True	отличный
+kaş	eyebrow	front part	0.9985	True	отличный
+kaşalot	cachalot, sperm whale	fool (argo)	0.9875	True	отличный
+kat	layer	time (instanse)	0.9991	True	отличный
+katı	hard, solid	very (obsolete)	0.9977	True	отличный
+katı	hard, solid	severe	0.9956	True	отличный
+su	water	chickenpox	0.9999	True	отличный
+kepek	dandruff	bran	0.9981	True	отличный
+kırk	forty	myriapod	0.9943	True	отличный
+bitmek	to grow, to sprout	plant (biol.)	0.9981	True	отличный
+kargı	spear	reed	0.9964	True	отличный
+katır	mule	stubborn person	0.9993	True	отличный
+katlan-	to bend, bow (intr.)	to endure, obey, reconcile, put up	0.9792	True	отличный
+kat-	to add	to drive, to force to move on	0.9484	True	отличный
+kavi	firm, solid	reliable, trustworthy	0.9949	True	отличный
+kavis	arc	bow (weapon)	0.9997	True	отличный
+kayna-	to boil (intr.)	to ferment, yeast, to be in the process of fermenting	0.9868	True	отличный
+kayna-	to boil (intr.)	to be abundant with	0.9965	True	отличный
+kayna-	to boil (intr.)	to end, finish (argo)	0.9974	True	отличный
+kayna-	to boil (intr.)	excitement, uproar, agitation	0.9858	True	отличный
+kaypak	slippery	unreliable	0.9827	True	отличный
+kaypak	slippery	stolen	0.9807	True	отличный
+kaypa-	to slide	to move away	0.9994	True	отличный
+kayna-	to boil (intr.)	to weld	0.9997	True	отличный
+kaz	goose	fool	0.9996	True	отличный
+kaza	accident	destiny	0.9814	True	отличный
+kazak	the Cossacks (ethnic and social  group in Russia and Ukraine)	sweater, pullover	0.6143	True	хороший
+keçe	felt	to grow numb	0.9984	True	отличный
+kefal	Mugil cephalus	cigarette butt (argo)	0.9780	True	отличный
+keçi	she-goat	homosexual	0.9913	True	отличный
+keçi	she-goat	stubborn person	0.9969	True	отличный
+keçi	goat	champignon (Agaricus)	0.9996	True	отличный
+keis	glass, bowl	flower cup	0.9977	True	отличный
+kekremsi	tart (taste)	gloomy	0.9995	True	отличный
+keleş	bald	fool	0.9990	True	отличный
+kelle	head	classifier for spherical objects	0.9957	True	отличный
+kelle	head	ear, spike (of a grain plant)	0.9997	True	отличный
+keman	bow (weapon)	violine	0.9999	True	отличный
+şaşmak	to be confused	to be surprised	0.9969	True	отличный
+dudak ısırmak	to bite one's lip	to be surprised	0.9989	True	отличный
+kepçe	ladle	auricle	0.9997	True	отличный
+kemir-	to gnaw	to cause moral suffering	0.9995	True	отличный
+kenar	coast	edge, border	0.9712	True	отличный
+kes-	to cut	definite, certain, accurate, precise	0.9835	True	отличный
+keskin	sharp	steep	0.9979	True	отличный
+keskin	sharp	strong (of liquid or smell)	0.9995	True	отличный
+keskin	sharp	homosexual	0.9980	True	отличный
+burç	fortress	constellation, zodiac	0.9859	True	отличный
+kes-	to cut	to set, appoint, assign	0.9913	True	отличный
+kes-	to cut	to chat, chatter, talk (slang)	0.9974	True	отличный
+kestane	chestnut	prostate	0.9983	True	отличный
+kestir-	causative of 'to cut', to make someone cut	to estimate, predict, expect, conjecture, think	0.6801	True	хороший
+kestir-	causative of 'to cut', to make someone cut	to have a nap	0.8941	True	отличный
+kestir-	causative of 'to cut', to make someone cut	to ferment, yeast	0.7584	True	хороший
+keş	dry curd; skim-milk cheese, skim cheese	stupid, idiotic, fool	0.8743	True	отличный
+keyif	health	joy, pleasure	0.9974	True	отличный
+kıç	backside	buttock	0.9998	True	отличный
+kılıf	cover, sheath, case, envelope, condom	vagina	0.8983	True	отличный
+Kıptı	Copt	gypsy (colloquial)	0.9735	True	отличный
+kıran	edge, coast	mountain ridge, edge	0.9704	True	отличный
+kapak	cover, lid	knee-cap	0.9907	True	отличный
+oynamak	to play (intr.)	to play (theater, movie)	0.9993	True	отличный
+kırk	forty	to do the same thing many times	0.9846	True	отличный
+kelebek	butterfly	butterfly stroke	0.9998	True	отличный
+kırıl-	to break (intr.)	to come to end, to cease	0.9971	True	отличный
+kırıl-	to break (intr.)	to get tired	0.9997	True	отличный
+kırıl-	to break (intr.)	to get tired	0.9997	True	отличный
+kırıl-	to be broken, to break (intr.)	to flirt	0.9992	True	отличный
+çarpmak	to strike, bump, pound	to multiply	0.9710	True	отличный
+açmak	to open (tr.)	to switch on	0.9997	True	отличный
+kör	blind	caecum (blind gut)	0.9987	True	отличный
+kır-	to break (intr.)	lover (of a married woman)	0.9998	True	отличный
+kırlangıç	swallow (bird)	Trigla hirundo (fish of Triglidae family, sea robin)	0.9998	True	отличный
+kırmak	to break (tr.)	hybrid	0.9989	True	отличный
+kır-	to break (tr.)	to destroy, kill	0.9993	True	отличный
+kır-	to break (tr.)	to fold (cloth, material)	0.9976	True	отличный
+kır-	to break (tr.)	to offend (tr.)	0.9990	True	отличный
+kır-	to break (tr.)	to run away, to move away (secretly) (argo)	0.9931	True	отличный
+kırnak	female slave	beautiful girl	0.9974	True	отличный
+kırp-	to shear; shorten, cut	to blink eyes	0.9824	True	отличный
+kısık	shortened, narrow, compressed	ravine, gorge	0.7743	True	хороший
+kıs-	to squeeze	to diminish	0.9966	True	отличный
+kıskanç	jealous	envious	0.9937	True	отличный
+kısım	part	destiny; fortune, luck	0.9882	True	отличный
+kıta	part, fragment, area	continent	0.8644	True	отличный
+kıtır	popcorn	lies, nonsense (argo)	0.9966	True	отличный
+kıvır-	to curl, wind, bend, fold	to deceive, tell lies	0.9852	True	отличный
+kıymetli	expensive	important	0.9840	True	отличный
+kız	girl	daughter	0.9999	True	отличный
+kız	girl	queen (playing card)	0.9999	True	отличный
+kızgın	hot	angry	0.9992	True	отличный
+kızgın	hot	being in the state of estrus	0.9943	True	отличный
+kızıl	red	communist	0.9995	True	отличный
+kızıl	red	very	0.9988	True	отличный
+kibrit	sulfur	matches	0.9764	True	отличный
+kiriş	tendon, sinew	string (of a musical instrument)	0.9967	True	отличный
+kirlet-	to soil, make dirty	to disgrace, dishonor	0.9804	True	отличный
+kirlet-	to soil, make dirty	to disgrace, dishonor	0.9804	True	отличный
+koca	big	great	0.9985	True	отличный
+koç	ram	Aries	0.9996	True	отличный
+kof	empty, hollow	nonsense, meaningless	0.9926	True	отличный
+kokmuş	stinky, with a bad smell, rotten	lazy	0.9200	True	отличный
+koku	smell (n.)	perfume, scent	0.9984	True	отличный
+kol	arm	sleeve	0.9998	True	отличный
+kol	arm	branch (of a river)	0.9999	True	отличный
+kol	arm	handle, gripe, lever	0.9917	True	отличный
+kol	arm	branch, twig	0.9996	True	отличный
+kol	arm	flank (military)	0.9996	True	отличный
+kol	arm	department, part, segment	0.9583	True	отличный
+kol	arm	neck (of a musical instrument)	1.0000	True	отличный
+kolla-	to wait (for an opportunity)	to care for, look after	0.9967	True	отличный
+kolla-	to watch	to wait	0.9994	True	отличный
+koltuk	armpit	outskirts, periphery	0.9895	True	отличный
+kon-	to go down	to remain, stay	0.9981	True	отличный
+kontes	countess	teacher (school argo)	0.9641	True	отличный
+kop-	to tear off, peel off	to begin instantly, out of the blue	0.9073	True	отличный
+kop-	to tear apart	to cut off relationships	0.9980	True	отличный
+kop-	to tear off, peel off	to ache	0.9979	True	отличный
+koş-	to run	to use	0.9998	True	отличный
+kotes	coop, a small building for housing poultry	prison (argo)	0.9621	True	отличный
+kova	bucket	homosexual	0.9975	True	отличный
+kova	bucket	Aquarius (constellation)	0.9993	True	отличный
+kov-	to drive, to force to move on	to fire (from job)	0.9597	True	отличный
+koy-	to put	to appoint (to a position)	0.9961	True	отличный
+koy-	to put	to set	0.9979	True	отличный
+koy-	to put	to evoke (a feeling)	0.9983	True	отличный
+koy-	to put	to give name to someone	0.9987	True	отличный
+koy-	to put	to leave	0.9973	True	отличный
+koyu	dense, thick (substance)	very	0.9907	True	отличный
+koyun	sheep	fool	0.9997	True	отличный
+kök	root (of a plant)	root of tooth	0.9999	True	отличный
+kök	root (of a plant)	root (arithmetic)	0.9996	True	отличный
+kök	root (of a plant)	origin	0.9998	True	отличный
+kök	root (of a plant)	basis, foundation	0.9955	True	отличный
+kök	root (of a plant)	root (of a word)	0.9998	True	отличный
+yüzük	finger-ring	ring finger	0.9990	True	отличный
+kamçı	whip	flagellum	0.9981	True	отличный
+okumak	to read	to learn, study	0.9991	True	отличный
+okumak	to sing; to chant, recite	to read	0.9908	True	отличный
+çil keklik	partridge	willow ptarmigan	0.9866	True	отличный
+son	end	placenta	0.9958	True	отличный
+bulaş-	to get dirty, soiled	to become infected	0.9980	True	отличный
+yengeç	crab	Cancer (constellation)	0.9998	True	отличный
+örs	anvil (of a blacksmith)	anvil bone	0.9982	True	отличный
+üzengi	stirrup	stapes	0.9928	True	отличный
+başak	ear, spike (of a grain plant)	Virgo	0.9979	True	отличный
+başak	ear, spike (of a grain plant)	arrowhead	0.9983	True	отличный
+yılan	snake	erysipelas	0.9986	True	отличный
+mürekkep	ink	cuttlefish	0.9998	True	отличный
+şakrak	noise	common bullfinch	0.9936	True	отличный
+zaman	time	tense (grammar)	0.9977	True	отличный
+acemi	novice	stranger	0.9790	True	отличный
+çekmek	to pull, to draw	to endure	0.9987	True	отличный
+abla	elder sister	term of address to a woman older than you	0.9955	True	отличный
+yıldız	star	starfish	0.9999	True	отличный
+kurbağacık	little frog	tumor located  under the tongue	0.9997	True	отличный
+akrep	scorpion	hour hand	0.9861	True	отличный
+ibre	needle (sewing)	needle, a measurement indicator	0.9999	True	отличный
+bebek	baby	pupil (of an eye)	0.9999	True	отличный
+kaş	eyebrow	(dialectal) cliff	0.9976	True	отличный
+kulak	ear	gills	0.9999	True	отличный
+sırt	back (body part)	top, upper part	0.9998	True	отличный
+çanak	bowl, earthenware pot, a container used to hold, mix or present food	flower cup	0.9703	True	отличный
+elma	apple	Jerusalem artichoke	0.9975	True	отличный
+kazık	strong wooden or iron shaft, pointed at one end, driven into the ground for support, for tying a tether to or as a marker; a stake, pole or post	Pole Star	0.9479	True	отличный
+köpek	dog	bad person	0.9998	True	отличный
+dil	tongue (body part)	plaice (fish). Platessa platessa	0.9987	True	отличный
+köprü	bridge	bridge (of musical imstrument)	0.9998	True	отличный
+köprü	bridge	clavicle	0.9997	True	отличный
+köpürmek	to foam	to get angry	0.9996	True	отличный
+kör	blind	blunt	0.9991	True	отличный
+kör	blind	dim (of light)	0.9992	True	отличный
+körüklemek	to blow up the fire with bellows	to provoke	0.9944	True	отличный
+kösemen	ram or he-goat, leader of the herd	brave person, daredevil	0.9085	True	отличный
+köşe	corner	angle	0.9967	True	отличный
+köşe	angle	diagonal	0.9906	True	отличный
+kredi	trust, respect	credit (financial)	0.9628	True	отличный
+kudurmak	to be infected with rabies	to get angry	0.9942	True	отличный
+kulak	ear	earwig (Forficula auricularia)	0.9998	True	отличный
+kulak	ear	tuning peg	0.9997	True	отличный
+kulak	ear	handle, gripe	0.9982	True	отличный
+kurt	wolf	experienced person, expert,	0.9978	True	отличный
+kuru	dry	lean	0.9917	True	отличный
+kuru	dry	empty	0.9965	True	отличный
+kuşak	belt	generation	0.9978	True	отличный
+kuş burnu	beak; bird's nose	dog-rose	0.9883	True	отличный
+kuşkanadı	wing	diphtheria	0.9998	True	отличный
+kuvvet	strength	power (mathematics)	0.9992	True	отличный
+kuyruk	tail	queue	0.9992	True	отличный
+kuyruk	tail	sacrum (bone)	1.0000	True	отличный
+kuş	bird	(euphemistic) penis (mainly childish or humorous)	0.9999	True	отличный
+kuyruk	tail	scorpion	1.0000	True	отличный
+kuzu	lamb	milk-tooth, deciduous tooth	0.9977	True	отличный
+kuzu	lamb	champignon (Agaricus campester)	0.9993	True	отличный
+kuzu	lamb	meekness, gentleness, submissiveness	0.9939	True	отличный
+kuzu	lamb	Boletus luteus (масленок настоящий); Boletus luridus (дубовик обыкновенный); Morchella (сморчок)	0.9083	True	отличный
+küçük	little, small	younger	0.9984	True	отличный
+küçük	little, small	child	0.9994	True	отличный
+ayı	bear (Ursus)	Little Dipper (Ursa Minor)	0.9985	True	отличный
+külâh	a kind of old pointed hat of a conic form	fraud, cheat	0.6866	True	хороший
+kürek	spade, shovel	oar	0.9965	True	отличный
+kütük	trunk (of a tree), log, stub	barrel (of a gun)	0.9985	True	отличный
+lağım	mine (underground tunnel)	mine (explosive device)	0.9991	True	отличный
+lahim	meat	fruit pulp	0.9978	True	отличный
+lahin	melody, tune	dialect	0.9911	True	отличный
+lâzımlık	necessity, necessary	toilet	0.9639	True	отличный
+leğen	big basin, bowl	pelvis	0.9979	True	отличный
+lehimlemek	to solder	to copulate	0.9984	True	отличный
+leke	spot, stain	disgrace	0.9842	True	отличный
+lep	lip	edge, border, (river)bank	0.9923	True	отличный
+levin	colour, dye, face colour	kind (n.), sort, type	0.8573	True	отличный
+levz	almond (Amugdalus communis)	tonsil	0.9994	True	отличный
+tatlı	sweet (taste)	tasty	0.9999	True	отличный
+lezzet	taste; sweetness	pleasure	0.9956	True	отличный
+lezzetli	tasty (not necessarily sweet!)	pleasant	0.9984	True	отличный
+liken	lichen	lichen (medicine)	0.9996	True	отличный
+lisan	tongue (body part)	language	0.9998	True	отличный
+lübbi	in the form of a heart	essential, main	0.9809	True	отличный
+mağben	armpit	groin	0.9998	True	отличный
+mağmum	dark (of weather)	gloomy, depressed	0.9957	True	отличный
+mağrip	sunset	West	0.9964	True	отличный
+mah	moon	month	0.9999	True	отличный
+mahz	pure, unblended, without a mixture	genuine, true, obvious	0.7798	True	хороший
+mail	inclined, oblique	inclination to smth	0.8452	True	отличный
+mail	inclined, oblique	similar	0.9748	True	отличный
+makam	place	authorities	0.9978	True	отличный
+makas	scissors	claw (of a crustacean)	0.9991	True	отличный
+maktu	cut off, dissected	definite, certain, final	0.7239	True	хороший
+mal	cattle	property, possessions	0.9974	True	отличный
+mana	meaning, sense	dream (during sleep)	0.9940	True	отличный
+manevi	spiritual, nonmaterial	adopted (child)	0.9692	True	отличный
+kurt	wolf	puffball (lycoperdon)	0.9988	True	отличный
+sinek	fly (n.)	fly agaric (Amanita)	0.9995	True	отличный
+yer	earth, soil	truffle  (Tuber)	0.9996	True	отличный
+mantar	mushroom	cork	0.9997	True	отличный
+mantar	mushroom	lie (n.), untruth	0.9994	True	отличный
+marangoz	woodman, carpenter, cabinet-maker	sawfish (Pristis)	0.7250	True	хороший
+testere	handsaw	sawfish (Pristis)	0.9956	True	отличный
+mektep	school	brothel	0.9964	True	отличный
+meme	female breast	udder	0.9998	True	отличный
+meme	female breast	earlobe, earlap	0.9976	True	отличный
+merak etmek	to worry, watch out, beware of, be afraid	to be interested in	0.8768	True	отличный
+mercimek	lentil	lens	0.9979	True	отличный
+merkez	middle, centre	institution	0.9798	True	отличный
+mert	man (male)	brave person	0.9998	True	отличный
+meydan	square (in a town)	opportunity	0.9967	True	отличный
+mide	stomach	aesthetic perception	0.9974	True	отличный
+mikrop	germ	bad person, evil person, bastard	0.9868	True	отличный
+millet	people, nation	people (pl.)	0.9877	True	отличный
+minare	minaret of the mosque	tall person	0.9969	True	отличный
+miskin	pathetic, insignificant; wretched; feeble; weak	leprosy	0.8510	True	отличный
+miskin	pathetic, insignificant; wretched; feeble; weak	leprosy	0.8510	True	отличный
+mizan	scales, weighing machine	Libra	0.9634	True	отличный
+misafir	guest	albugo, wall-eye	0.8900	True	отличный
+muarrâ	naked, bare	deprived of, lacking	0.9674	True	отличный
+muarrâ	naked, bare	pure, purified, clean	0.9719	True	отличный
+muğlak	closed	vague, ambigous	0.9410	True	отличный
+muh	brain (cerebrum)	bone marrow	0.9999	True	отличный
+muhabbet kuşu	friendship, love	Budgerigar (Melopsittacus undulatus)	0.9288	True	отличный
+muhadder	closed, covered	honourable, decent, honest (of women in Ottoman times)	0.9699	True	отличный
+muhtî	wrong, mistaken	sinful	0.9719	True	отличный
+muşmula	medlar (Mespilus germanica)	old man	0.9936	True	отличный
+mübarek	saint; blessed	strange	0.9726	True	отличный
+mücerret	naked, bare	unmarried, single, bachelor	0.9645	True	отличный
+mülâyim	soft (adj.)	tender, mild, soft-tempered	0.9823	True	отличный
+mülevves	dirty, untidy, stained	vile, disgusting, despicable	0.9116	True	отличный
+münasebet	relation, connection, communication	opportunity	0.8574	True	отличный
+müntin	stinky	infectious	0.9984	True	отличный
+müslüman	believer	honest, just	0.9928	True	отличный
+müthiş	fearful, dreadful	very	0.9267	True	отличный
+nâf	navel (obsolete)	middle, centre	0.9790	True	отличный
+nâkes	bad (ethically), vile, mean	greedy	0.9388	True	отличный
+nakıs	defect, fault, deficient, lacking; incomplete	minus, negative number	0.3944	False	плохой
+nakil	transportation	translation	0.9919	True	отличный
+nazmetmek	to bring to order	to write poems	0.9981	True	отличный
+nefes	breathing	instant, moment	0.9918	True	отличный
+dem	breathing	instant, moment	0.9918	True	отличный
+nefes	breathing	incantation, spell (to spell in case of disease)	0.9984	True	отличный
+nemek	salty	tasty	0.9990	True	отличный
+nemle	ant	goosebumps	0.9911	True	отличный
+neşe	joy, good spirits, happiness	slightly drunk	0.9605	True	отличный
+niş	thorn	sting (n.)	0.9983	True	отличный
+nişan	sign, designation	betrothal, engagement	0.6186	True	хороший
+nişan	sign, designation	shooting target	0.9374	True	отличный
+niyaz	request	prayer	0.9692	True	отличный
+numara	number	trick, hocus-pocus	0.8995	True	отличный
+nurani	light, bright, glittering	respected, venerable	0.9530	True	отличный
+ocak	fireplace, stove	home, family	0.9877	True	отличный
+ocak	fireplace, hearth, stove	centre	0.7590	True	хороший
+oğlak	baby goat	Capricorn	0.9997	True	отличный
+oğlan	boy	servant	0.9988	True	отличный
+oğul	son	jack (playing card)	0.9983	True	отличный
+ok	arrow	pointer (on a dial)	0.9971	True	отличный
+oklukirpi	porcupine (Hystrix)	hedgehog (Еrinaceus)	0.9934	True	отличный
+ok	arrow	porcupine	0.9993	True	отличный
+olgun	ripen	mature	0.9941	True	отличный
+olmak	to be, exist	to become	0.9935	True	отличный
+olmak	to be, exist	may, to be possible	0.9842	True	отличный
+olmak	to be, exist	to be situated	0.9578	True	отличный
+omurga	spine, backbone	keel	0.9986	True	отличный
+omuz	shoulder	partner (in crime), pal, companion (in something bad)	0.9978	True	отличный
+omuz	shoulder	luff (of a ship)	0.9988	True	отличный
+od	(archaic) fire	focus (geometry, optics)	0.9741	True	отличный
+oğul	son	fetus	0.9964	True	отличный
+oğul	son	womb, uterus	0.9947	True	отличный
+oğul	son	melissa (lat. Melissa)	0.9745	True	отличный
+okka	meaure of weight (1.283 kg)	important	0.9853	True	отличный
+orta	middle, centre	approximately; average	0.8699	True	отличный
+orta	middle, centre	surroundings	0.9162	True	отличный
+ot	grass	narcotic	0.9995	True	отличный
+ot	grass	poison	0.9999	True	отличный
+oturmak	to sit	to inhabit, live	0.9988	True	отличный
+oturmak	to sit	to fit, suit	0.9982	True	отличный
+oy	opinion	vote	0.8941	True	отличный
+oynamak	to play (intr.)	frivolous, flirty, light-headed, non-serious	0.9872	True	отличный
+oynamak	to play (intr.)	joint, articulation (of bones)	0.9985	True	отличный
+oynamak	to play (intr.)	to dance	0.9998	True	отличный
+oynamak	to play (intr.)	to neglect, not to take seriously	0.9898	True	отличный
+oynamak	to play (intr.)	to move slightly  (intr.), to wiggle, to sway, to fluctuate	0.9949	True	отличный
+oynaşmak	to play with each other	to flirt, to be in relationships	0.9981	True	отличный
+oynamak	to play (intr.)	to play joke (at someone)	0.9998	True	отличный
+oynamak	to play (intr.)	to deceive	0.9997	True	отличный
+öbür	other	next	0.9249	True	отличный
+öd	bile, gall	to fear, be afraid	0.9947	True	отличный
+ödeşme	payback, reckoning, payment	to revenge, payback	0.7428	True	хороший
+ödemek	to pay	award	0.9984	True	отличный
+öğrenmek	to find out, to learn something from somebody	to learn, study	0.9801	True	отличный
+öğrenmek	to get accustomed	to learn, study	0.9979	True	отличный
+ökçe	heel (of a foot)	heel (of a shoe)	0.9999	True	отличный
+ökse	glue used to catch birds	seductive woman	0.9806	True	отличный
+öksülemek	to light, to kindle (the fire)	to provoke	0.9995	True	отличный
+öksürük	cough	foalfoot (Tussilago farfara)	0.9898	True	отличный
+taban	foot	foalfoot (Tussilago farfara)	0.9998	True	отличный
+öküz	bull, ox	dim-witted and clumsy person	0.9655	True	отличный
+öküz	bull	hornbill (Bucerotidae)	0.9995	True	отличный
+ölçek	unit of weight for granular materials (6.42 kg)	scale, scope	0.5755	True	сомнительный
+ölçmek	to measure	to think	0.9992	True	отличный
+öldürmek	to kill	to waste	0.9991	True	отличный
+öldürmek	to kill	to exhaust	0.9986	True	отличный
+atmak	to throw	waste, trash	0.9978	True	отличный
+ömür	life	pleasure	0.9992	True	отличный
+ön	front part	future	0.9986	True	отличный
+ön	in front of	before	0.9886	True	отличный
+öpüşmek	to kiss each other	to collide, run into (e.g. of cars)	0.9964	True	отличный
+ördek	duck	bedpan	0.9999	True	отличный
+örmek	to braid, plait, weave	brickwork, laying of bricks	0.7131	True	хороший
+örselemek	to crumple	to make someone weak	0.9996	True	отличный
+örtmek	to cover	to conceal, hide	0.9962	True	отличный
+örmek	to braid, plait, weave	spider	0.9958	True	отличный
+örümcek	spider	Lanius (bird)	0.9999	True	отличный
+öteki	other	the day before yesterday	0.8991	True	отличный
+ötmek	to sing (of birds)	to chat, to have idle talk	0.9992	True	отличный
+övütmek	to grind	to talk a lot, to talk nonsense	0.9988	True	отличный
+özge	stranger, foreign	other	0.9580	True	отличный
+pabend	fetters	obstacle	0.8962	True	отличный
+pabuç	shoe	foot (of a hill or a column)	0.9961	True	отличный
+paçoz	grey mullet (mugil cephalus)	whore, prostitute, slut	0.9862	True	отличный
+pak	clean (adj.)	honest, descent, innocent	0.9905	True	отличный
+parlak	glittering, shining	excellent	0.9846	True	отличный
+parlak	shining, glittering, bright	famous	0.9804	True	отличный
+parlamak	to shine, glitter	light, bright, clear	0.9949	True	отличный
+parlamak	to shine, glitter	to get angry	0.9997	True	отличный
+patlamak	to burst	to get angry	0.9997	True	отличный
+patlamak	to burst	to begin (intr.), to start unexpectedly	0.9974	True	отличный
+pek	hard, solid	severe, harsh	0.9959	True	отличный
+pek	hard, solid, firm	very, rather	0.9361	True	отличный
+pençe	paw (of an animal)	sole (of shoe)	0.9999	True	отличный
+perçinlemek	to rivet	to fuck someone	0.9995	True	отличный
+perçinlemek	to rivet	to strengthen, to fasten, to affirm	0.9866	True	отличный
+perdahlamak	to polish, to make shine	to boast (argo)	0.9906	True	отличный
+peri	(evil) spirit, fairy	epilepsy (lit. disease of peri)	0.9912	True	отличный
+pervane	moth; night butterfly	Ocean sunfish (Mola Mola) (lit. moth fish)	0.9938	True	отличный
+pervane	moth, night butterfly	propeller (of boat engine)	0.9992	True	отличный
+pazar	Sunday	Monday	0.9956	True	отличный
+cuma	Friday	Saturday	0.9673	True	отличный
+ay	moon	ocean sunfish (Mola mola)	0.9999	True	отличный
+güneş	sun	ocean sunfish (Mola mola)	0.9998	True	отличный
+leş	animal carcass, carrion	(figuratively, derogatory) an unlikable or obnoxious person	0.9262	True	отличный
+pis	dirt, dirty	bad	0.9940	True	отличный
+pis	dirty	lusty	0.9988	True	отличный
+bir	one	the same	0.9678	True	отличный
+muhabbet	chatter, idle talk	parrot	0.9780	True	отличный
+baş	head	capital city	0.9993	True	отличный
+darı	millet	(colloquial) maize	0.9955	True	отличный
+kazık	stake, pole or post	tetanus (disease)	0.9989	True	отличный
+pişirmek	to cook (prepare food)	to learn well	0.9996	True	отличный
+pire	flea	plantain (Plantago)	0.9988	True	отличный
+pire	flea	suspicious	0.9980	True	отличный
+piyaz	kind of bean or onion salad	flattery, compliment	0.8128	True	отличный
+pusat	instrument, tool	weapon, armour	0.9961	True	отличный
+pürüz	rough edge, notch	obstacle, problem, difficulty	0.8465	True	отличный
+rabıtalı	properly arranged, systematic, in order	serious and morally upright, decent (person)	0.6393	True	хороший
+rahmet	mercy, compassion, benediction	rain	0.9569	True	отличный
+rakam	figure, number	quantity	0.9689	True	отличный
+rasas	lead, plumbum	tin (n.)	0.8859	True	отличный
+rast	correct, right	right (vs. left)	0.9875	True	отличный
+rast	correct, right	right (vs. left)	0.9875	True	отличный
+refik	companion, partner, fellow	husband	0.9820	True	отличный
+renk	colour	turn, course	0.9892	True	отличный
+rihlet	relocation, moving to another place	death	0.9801	True	отличный
+rişte	thread	relation, connection	0.9899	True	отличный
+ru	face (poetic)	surface	0.9942	True	отличный
+ruh	soul, spirit	essence, spirit (of a volatile substance); extract, concentrated solution.	0.9519	True	отличный
+ruhsar(e)	face	cheek	0.9993	True	отличный
+ruşen	light, bright, gleaming	obvious, clear	0.9503	True	отличный
+yıldız	star	(nautical) North; North wind	0.9979	True	отличный
+acı	bitter	pain	0.9994	True	отличный
+saat	hour	watch, clock	0.9670	True	отличный
+saban	plough, ard	vomer (bone)	0.9962	True	отличный
+teyze	aunt (mother's sister)	term of address to a woman	0.9993	True	отличный
+sada	sound	echo	0.9879	True	отличный
+sada	voice, sound	vowel	0.9726	True	отличный
+sada	voice	sound	0.9935	True	отличный
+ses	voice	sound	0.9935	True	отличный
+sada	voice	sound	0.9935	True	отличный
+ses	voice	sound	0.9935	True	отличный
+çiçek	flower	smallpox	0.9999	True	отличный
+sade	simple	only	0.9733	True	отличный
+sadefe	shell (of mollusc)	auricle	0.9999	True	отличный
+sade	simple, uncomplicated	pure, without additions or admixtures	0.7225	True	хороший
+saf	pure, unblended, without a mixture	naive, open-hearted, simple-harted	0.8158	True	отличный
+sağ	alive	healthy	0.9994	True	отличный
+sağ	healthy	right (vs. left)	0.9992	True	отличный
+sağlam	healthy	intact	0.9969	True	отличный
+sağlam	firm, durable	healthy	0.9932	True	отличный
+sağlam	healthy	certainly, for sure	0.9806	True	отличный
+sağmak	to milk	to extort money from smb (argo)	0.9966	True	отличный
+saha	field	area (of knowledge/activity)	0.9938	True	отличный
+alan	field	area (of knowledge/activity)	0.9938	True	отличный
+sahip	owner	having a certain quality	0.9622	True	отличный
+sahip	owner	having a certain quality	0.9622	True	отличный
+sail	the one who ask questions	beggar	0.9688	True	отличный
+sak	shin	stem (of a plant)	0.9998	True	отличный
+sakil	heavy (of weight)	boring	0.9996	True	отличный
+sakla-	to protect, guard, keep, preserve	to hide (tr.)	0.8611	True	отличный
+saklamak	to protect	to keep, preserve, retain	0.9942	True	отличный
+saksı	flower pot	head (argo)	0.9996	True	отличный
+salata	salad	cucumber	0.9996	True	отличный
+sallamak	to sway, to wave, to swing	to masturbate	0.9966	True	отличный
+sallanmak	to sway	to walk, wander	0.9974	True	отличный
+salyangoz	snail	cochlea	0.9999	True	отличный
+saman	straw	Milky Way	0.9994	True	отличный
+sancak	flag, banner	administrative division in Ottoman Empire between vilayet and kaza	0.8742	True	отличный
+sandalye	seat, chair	post of employment	0.9844	True	отличный
+sapmak	to lose one's way, to go in wrong direction	to make a mistake, be wrong	0.9353	True	отличный
+sarı	yellow	blonde	0.9997	True	отличный
+sarı	yellow	Oriolus oriolus	0.9921	True	отличный
+sarı	yellow	Oriolus oriolus	0.9921	True	отличный
+sarı	yellow	wasp	0.9997	True	отличный
+sarp	steep, precipitous, abrupt	difficult, hard	0.8639	True	отличный
+sarsmak	to shake	to astonish	0.9995	True	отличный
+satmak	to sell	to pretend to be somebody, to pretend to have some quality	0.9685	True	отличный
+satmak	to sell	to betray	0.9994	True	отличный
+saye	shadow	protection, patronage	0.9984	True	отличный
+saymak	to calculate, count	to have opinion	0.9913	True	отличный
+sayvan	tent, baldachin	umbel	0.9362	True	отличный
+sebük	light (of weight)	quick	0.9997	True	отличный
+sebük	light (of weight)	frivolous, non serious	0.9965	True	отличный
+seçmek	to choose	to differ, make distinction	0.9921	True	отличный
+sedef	pearl	psoriasis	0.9996	True	отличный
+sedef	pearl	rue ( Ruta graveolens)	0.9840	True	отличный
+sefer	road, travel, route	time (instance)	0.9246	True	отличный
+sehhar	witcher, magician	charming	0.9836	True	отличный
+selam	peace	greeting	0.9972	True	отличный
+selim	healthy	intact	0.9969	True	отличный
+semer	saddle	buttocks	0.9996	True	отличный
+semer	saddle	anticline (geological term)	0.9987	True	отличный
+semere	fruit (of a plant); crop  (obsolete?)	result, outcome	0.8483	True	отличный
+ser	head	chief, boss	0.9996	True	отличный
+baş	head	chief, boss	0.9996	True	отличный
+seretan	type, genus of the family Cancridae	Cancer (constellation)	0.9851	True	отличный
+sert	hard, solid	severe, harsh	0.9959	True	отличный
+sert	hard, solid, firm	difficult, harsh, severe (of nature objects or circumstances)	0.9771	True	отличный
+ses	voice	vowel	0.9798	True	отличный
+ses	voice	consonant	0.9780	True	отличный
+sevmek	to love	to make love, copulate	0.9995	True	отличный
+sıçan	mouse	rat	0.9996	True	отличный
+sıçan	mouse	arsenic	0.9994	True	отличный
+sıçmak	to defecate	to spoil	0.9984	True	отличный
+sığır	bull	common starling (Sturnus vulgaris)	0.9975	True	отличный
+sığır	bull	motherwort	0.9996	True	отличный
+sıkı	narrow, close	hardship, difficulties	0.9917	True	отличный
+bıyıklı	moustached	barbel	0.9954	True	отличный
+http://www.nisanyansozluk.com/?k=t%C3%BCmen&x=0&y=0	ten thousand	a large number or quantity	0.9412	True	отличный
+sık	frequent, often	thick (of a growth, hair)	0.9931	True	отличный
+sıkıntısı olmak	to be in need, to be poor, needy, to suffer from difficulties	to feel desire to urinate	0.8535	True	отличный
+sıklet	weight; heavy (of weight);	sadness, melancholy; boredom	0.9527	True	отличный
+sıkmak	to press	to demand, to require	0.9918	True	отличный
+sıkmak	to squeeze	to shoot	0.9998	True	отличный
+sıkmak	to press, to squeeze, to tighten	to make depressed, bored; to bother, bore, annoy	0.9086	True	отличный
+sındırmak	to break (tr.)	to defeat, win	0.9995	True	отличный
+sıra	line	queue	0.9933	True	отличный
+sıra	line, row	opportunity	0.9880	True	отличный
+sıra	line, row	school desk; bench, bank	0.6054	True	хороший
+sırt	back (body part)	mountain ridge	0.9999	True	отличный
+sıvacı	plasterer, stucco worker	Eurasian nuthatch	0.8963	True	отличный
+sihir	magic, spell	charm, loveliness	0.9871	True	отличный
+silmek	to wipe	to destroy, delete	0.9990	True	отличный
+sinir	nerve	to be nervous	0.9998	True	отличный
+sinüs	cavity, hollow	sinus (math.)	0.9906	True	отличный
+soğan	onion	bulb (of plant)	0.9999	True	отличный
+sokak	street	whore	0.9993	True	отличный
+sokur	one-eyed	mole (Talpa)	0.9983	True	отличный
+sol	left	left (political)	0.9990	True	отличный
+son	end, last	after	0.9399	True	отличный
+son	end; last	result, outcome	0.8473	True	отличный
+soru	question	problem, difficulty, issue	0.9435	True	отличный
+sormak	to ask, inquire	responsibility	0.9778	True	отличный
+soymak	to skin (an animal); to peel off (the film of the fruit)	to undress (tr.)	0.9714	True	отличный
+sönmek	to extinguish	to calm down	0.9986	True	отличный
+söylemek	to say	to sing	0.9996	True	отличный
+söz	word	rumour	0.9977	True	отличный
+söz	word	promise (n.)	0.9870	True	отличный
+söz	word	contract, treaty	0.9540	True	отличный
+şah	monarch	king (chess)	0.9984	True	отличный
+su	water	sap (of a plant)	0.9998	True	отличный
+su	water	broth	0.9997	True	отличный
+su	water	juice	0.9998	True	отличный
+su	water	vain, in vain	0.9986	True	отличный
+su	water	approximately	0.9972	True	отличный
+sulamak	to water, to give water	to water (plants)	0.9987	True	отличный
+sulp	spine, backbone	offspring, generation	0.9881	True	отличный
+samur	sable	otter (Lutra lutra)	0.9972	True	отличный
+sürmek	to drive, force to move on	to drive (the car)	0.9881	True	отличный
+sürmek	to drive, force to move on	to plough	0.9780	True	отличный
+vezir	vizier	queen (chess)	0.9849	True	отличный
+süt	milk	milky juice of the plant; latex	0.9974	True	отличный
+şalgam	turnip	fool	0.9989	True	отличный
+şans	happiness, luck	opportunity	0.9831	True	отличный
+şapka	hat	mushroom cap	0.9982	True	отличный
+şebeke	net, mesh	retina	0.9861	True	отличный
+şeftali	peach	kiss	0.9980	True	отличный
+şeker	sugar	dear, darling	0.9995	True	отличный
+şemsiye	umbrella	parachute	0.9978	True	отличный
+şemsiye	umbrella	umbel	0.9983	True	отличный
+şirin	sweet (taste)	dear, darling, lovely	0.9995	True	отличный
+taban	foot	floor	0.9999	True	отличный
+taban	foot	sole (of shoe)	1.0000	True	отличный
+taban	foot	bottom	1.0000	True	отличный
+tabıl	drum	tympanum (of ear)	0.9998	True	отличный
+tabiat	nature	human temper, character	0.9980	True	отличный
+talih	destiny, fatum	happiness, luck	0.9560	True	отличный
+tane	grain, seed	rash, eruption	0.9960	True	отличный
+tanımak	to know (someone)	to respect, recognize, obey	0.9989	True	отличный
+tarak	comb	gills	0.9991	True	отличный
+tarak	comb	scallop (Pecten iacolaens)	0.9934	True	отличный
+tarih	date	history	0.9977	True	отличный
+tarik	way, path	manner, way, method	0.9747	True	отличный
+tartı	scales, weighing machine	Libra	0.9634	True	отличный
+tarla	field	Eurasian skylark	0.9973	True	отличный
+at	horse	knight (chess)	0.9999	True	отличный
+tartmak	to pull and to push	to weigh (tr.)	0.9980	True	отличный
+tartmak	to weigh (tr.)	to think, consider	0.9988	True	отличный
+taş	stone (piece of rock)	playing piece (in checkers or domino)	0.9999	True	отличный
+taş	stone (piece of rock)	testicle	1.0000	True	отличный
+taşak	testicle	brave	0.9995	True	отличный
+taşmak	to overflow	to lose one's patience, to get angry, to be overhelmed with feelings	0.9831	True	отличный
+taş	stone (piece of rock)	Boletus edulis	0.9996	True	отличный
+pamuk	cotton	asbestos	0.9893	True	отличный
+taş	stone (piece of rock)	kerosene	0.9997	True	отличный
+taş	stone (piece of rock)	cruel, severe, heartless	0.9997	True	отличный
+tat	taste (n.)	pleasure, enjoyment	0.9930	True	отличный
+tat	stranger (mainly a nickname for Iranians and Arabs)	Tat	0.9475	True	отличный
+Tatar	Tatar (ethnic group)	mosquito (Phlebotomus)	0.9970	True	отличный
+tatlı	sweet (taste)	pleasant	0.9999	True	отличный
+tatlı	sweet (taste)	pleasant	0.9999	True	отличный
+tatmak	to taste (tr.)	to have experience	0.9996	True	отличный
+tavlamak	to heat up	to deceive	0.9996	True	отличный
+tavşan	hare (Lepus)	clover	0.9998	True	отличный
+tavşan	hare (Lepus)	coward	0.9992	True	отличный
+tavşan	blood	purple	0.9998	True	отличный
+tavlamak	to heat up	to deceive	0.9996	True	отличный
+tavşan	hare (Lepus)	Cyclamen	0.9959	True	отличный
+tecrübe	test, experiment	experience	0.9800	True	отличный
+tedfin etmek	to dig and place into the ground	to bury	0.9984	True	отличный
+tek	one, single	odd (of numbers)	0.9962	True	отличный
+teker	circle	wheel	0.9996	True	отличный
+tekerlenmek	to roll; to tumble; to fly head over heels; to turn over;	to die (rude, argo)	0.9414	True	отличный
+tekne	wooden trough	basin (geographical depression ), syncline	0.9800	True	отличный
+tel	hair (single hair)	thread, fiber	0.9992	True	отличный
+tel	thread	wire (n.)	0.9920	True	отличный
+tel	thread	string (of a musical instrument)	0.9993	True	отличный
+temiz	clean (adj.)	descent, innocent	0.9908	True	отличный
+temiz	clean (adj.)	pure	0.9852	True	отличный
+temriye	rock moss, lichen	pimple, blister, lichen	0.9787	True	отличный
+teneffüs	breathing	school break between classes	0.9917	True	отличный
+tel	hair (single hair)	thread, fiber	0.9992	True	отличный
+tenevvür	shine, sparkle, glitter, illumination	clarification	0.8256	True	отличный
+temiz	clean (adj.)	pure	0.9852	True	отличный
+tepelemek	to beat	to defeat, win	0.9988	True	отличный
+terazi	scales, steelyard	Libra	0.8414	True	отличный
+terbiye	education	reins	0.9285	True	отличный
+tereyağ	butter	fool	0.9995	True	отличный
+terlemek	to sweat	to sprout (of moustaches, beard)	0.9993	True	отличный
+terlemek	to sweat	to get tired	0.9998	True	отличный
+köstebek	mole (Talpa)	spy	0.9991	True	отличный
+tespih	prayer beads	wood-louse (Oniscus murarius)	0.9624	True	отличный
+tığlamak	to stab, pierce (with a sharp pointed object like a needle)	to feel acute pain (of a wound)	0.9985	True	отличный
+tıraş etmek	to shave	to deceive (argo)g	0.9984	True	отличный
+tırıl	naked, bare	lacking money, poor	0.9867	True	отличный
+tırnak	nail (body part)	hoof	1.0000	True	отличный
+tırnak	nail (body part)	claw	0.9999	True	отличный
+tırtıl	caterpillar	caterpillar track	0.9993	True	отличный
+tırtıl	caterpillar	catkin	0.9978	True	отличный
+tilki	fox (Vulpes vulpes)	cunning person	0.9980	True	отличный
+timsah	crocodile	Egyptian plover (Pluvianus aegyptius)	0.9848	True	отличный
+tirendaz	archer	expert, master	0.9888	True	отличный
+titrek	trembling	aspen	0.9902	True	отличный
+titremek	to tremble, shiver	to fear, be afraid	0.9934	True	отличный
+tohum	grain, seed	sperm	0.9998	True	отличный
+tomalan	boil, abscess, swelling	truffle	0.9245	True	отличный
+tomurcuk	bud (on a twig)	bud (of a flower)	1.0000	True	отличный
+yağ	butter	vegetable oil	0.9974	True	отличный
+toparlanmak	to gather, collect	to gain self-control, mentally focus, concentrate	0.9735	True	отличный
+toprak	earth, soil	country, land	0.9947	True	отличный
+topuk	heel (of a foot)	heel (of a shoe)	0.9999	True	отличный
+torba	sack, bag	scrotum	0.9990	True	отличный
+toz	dust	powder	0.9997	True	отличный
+tulumcuk	sack, bag	cochlea	0.9989	True	отличный
+turna	crane (Grus)	ibis (Threskiornithidae)	0.9955	True	отличный
+turna	crane (Grus)	Ranunculus	0.9977	True	отличный
+tutmak	to hold (in hands)	to keep, preserve, retain	0.9970	True	отличный
+tutmak	to hold (in hands)	to arrest	1.0000	True	отличный
+tutmak	to grasp, catch, hold in hands	to be catched by passion,  be madly in love; passion, desire	0.9334	True	отличный
+tutmak	to grasp, seize, catch, hold in hands	eclipse	0.8214	True	отличный
+tutmak	to hold (in hands)	to have opinion	0.9999	True	отличный
+tutmak	to hold (in hands)	to adhere, support	0.9988	True	отличный
+tutmak	to grasp, seize	epilepsy	0.9890	True	отличный
+tutmak	to grasp, seize	seizure (of a disease)	0.9867	True	отличный
+tutmak	to grasp, seize, catch, hold in hands	to start (of a pain)	0.9893	True	отличный
+tutmak	to grasp, seize, catch, hold in hands	to be married, to have a wife	0.9505	True	отличный
+tutmak	to hold (in hands)	to use	0.9999	True	отличный
+tutmak	to grasp, seize	to suffice, be enough	0.9719	True	отличный
+tutuşmak	to grasp each other	to catch fire	0.9994	True	отличный
+tuvalet	toilet	dress (feminine)	0.9994	True	отличный
+ara	space between two things	time between two things	0.5939	True	сомнительный
+at	horse	seahorse (Hippocampus)	0.9995	True	отличный
+tütmek	to emit smoke	tobacco (Nicotiana tabacum)	0.9989	True	отличный
+tüylenmek	to grow down feathers or hair	to become rich	0.9966	True	отличный
+tülemek	to shed feathers	to lose wealth, to go bankrupt	0.9887	True	отличный
+tüy	wool, fur, fluff, down	wooly milkcap (Lactarius torminosus)	0.8264	True	отличный
+ucube	wonder, rarity, strange thing	monster (abnormal creature)	0.9728	True	отличный
+uç	edge, border	blade	0.9974	True	отличный
+ufak	little, small	unimportant, slight	0.9916	True	отличный
+ukde	knot	obstacle	0.9977	True	отличный
+ukde	knot	relation, connection	0.9942	True	отличный
+ukde	knot	nerve node, ganglion	0.9987	True	отличный
+umumi	common, shared	whore	0.9941	True	отличный
+uskumru	mackerel, scomber	gigolo (argo)	0.9254	True	отличный
+usta	lord, master	expert	0.9671	True	отличный
+uşak	teenager, guy	servant	0.9676	True	отличный
+uyanık	awake	vigilant	0.9950	True	отличный
+uyanık	awake	active, agile	0.9912	True	отличный
+uyanık	awake	smart, intelligent	0.9992	True	отличный
+uyanmak	to wake up (intr.)	to appear again (after pause)	0.9970	True	отличный
+uyku	state of sleeping, sleep	pancreas	0.9901	True	отличный
+uyumak	to sleep	to be inactive, motionless	0.9962	True	отличный
+uyumak	to fall asleep	to grow numb	0.9994	True	отличный
+uyuz	scab	field scabious (Knautia arvensis)	0.9381	True	отличный
+uzak	far away	unlikely	0.9892	True	отличный
+uzun	long (size)	far away	0.9994	True	отличный
+uzamak	to be long (of size)	to continue for long time	0.9992	True	отличный
+uzay	space	space, universe	0.9973	True	отличный
+üç	three	red clover (Trifolium arvense)	0.9637	True	отличный
+üfürük	puff, exhaled breath	incantation, spell (for healing)	0.9672	True	отличный
+ün	sound, voice	fame, reputation	0.9896	True	отличный
+ünlemek	to shout, call, proclaim	to sing	0.9905	True	отличный
+ün	voice, sound	vowel	0.9726	True	отличный
+üst	top, upper part	clothes	0.9972	True	отличный
+üst	top, upper part	chief, boss	0.9975	True	отличный
+üye	body part	member	0.9989	True	отличный
+üzer (+Possessive affixes)	top, upper surface	clothes	0.9957	True	отличный
+yol	road	manner, way, method	0.9909	True	отличный
+vadi	valley	manner, way, method	0.9839	True	отличный
+vahşi	wild, untamed	shy	0.9954	True	отличный
+vasat	middle, centre	waist	0.9901	True	отличный
+yüz	face	surface	0.9961	True	отличный
+vecih	face, image	surface	0.9778	True	отличный
+vecih	face, image	manner, way, method	0.9190	True	отличный
+verem	tuberculosis	tumor	0.9978	True	отличный
+vergi	gift, donation	talent	0.9440	True	отличный
+yol	road	manner, way, method	0.9909	True	отличный
+veter	bow-string	hypotenuse	0.9279	True	отличный
+veter	bow-string	chord (geometry)	0.9949	True	отличный
+veter	bow-string	tendon	0.9959	True	отличный
+veter	string (of a musical instrument)	bow-string	0.9975	True	отличный
+vetire	small road, trail, pathway	manner, way, method	0.8878	True	отличный
+vezin	weight	rhythm, meter	0.9834	True	отличный
+vurmak (+Dat., Acc.)	to strike, hit	to kill	0.9993	True	отличный
+vurmak	to beat, hit	stress, accent (linguistics)	0.9838	True	отличный
+vurmak	to strike, hit, beat	to drink (slang)	0.9896	True	отличный
+vurmak	to strike, hit	to wound (tr.)	0.9984	True	отличный
+vurmak	to strike, hit, beat	to pretend	0.9861	True	отличный
+vurmak	to strike, hit, beat	to multiply	0.9832	True	отличный
+vurmak	to strike, hit	to sound	0.9977	True	отличный
+vurmak	to strike, hit, beat	to penetrate, get into	0.9585	True	отличный
+vurmak	to strike, hit, beat	to prick, pierce, stick into	0.9511	True	отличный
+vurmak	to strike, hit, beat	to go in a certain direction	0.9452	True	отличный
+vurmak	to strike, hit	to copulate	0.9961	True	отличный
+vurmak	to strike, hit	to tell lies (slang)	0.9978	True	отличный
+yaban	desert (n.)	stranger, foreign	0.9790	True	отличный
+vezin	weight	rhythm, meter	0.9834	True	отличный
+yağ	fat (n.), oil	catfish	0.9981	True	отличный
+ince	thin (of an object)	front vowels (linguistics)	0.9939	True	отличный
+emmek	to suck	lamprey (Petromyzontidae)	0.9949	True	отличный
+şehadet	testimony; (Islam) shahada	index finger	0.9890	True	отличный
+kahraman	hero	protagonist	0.9981	True	отличный
+yarak	(archaic) weapon	(vulgar) penis	0.9976	True	отличный
+yağlamak	to smear with fat, butter	to flatter	0.9823	True	отличный
+yağlı	greasy, oily, smeared with fat	profitable	0.8974	True	отличный
+yağmur	rain	many, multiple	0.9984	True	отличный
+yaka	edge, side	collar	0.9980	True	отличный
+yakalanmak	to be caught, arrested	to fall ill	0.9981	True	отличный
+yakın	near	similar	0.9985	True	отличный
+yakın	near	soon	0.9980	True	отличный
+yakmak	to burn (tr.)	to destroy; to hurt; to offend; to cause pain	0.9982	True	отличный
+yaldızlı	gilded	fake, false	0.9334	True	отличный
+yalnız	by oneself, alone	only	0.9594	True	отличный
+yaman	bad	brave	0.9891	True	отличный
+yaman	bad, evil	very, of high degree	0.9568	True	отличный
+yan	flank (body part)	side (n.)	0.9949	True	отличный
+yan	flank (body part)	flank (military)	0.9984	True	отличный
+ateş	fire	fever	0.9996	True	отличный
+yangın	big fire, conflagration	fever	0.9772	True	отличный
+yansı	reflection (in the mirror, water)	reflex (biology)	0.9998	True	отличный
+yanmak	to burn (intr.)	to destroy, annihilate	0.9981	True	отличный
+yapışkan	sticky	annoying	0.9972	True	отличный
+yapmak	to do, act	to make, create	0.9683	True	отличный
+yapmak	to do, act	to be	0.9896	True	отличный
+yaprak	leaf	sheet of paper	0.9999	True	отличный
+yara	wound (n.)	opening, hole	0.9861	True	отличный
+yatak	bed	river-bed	0.9995	True	отличный
+yatkın	to incline	inclined to smth; accustomed to smth;	0.9089	True	отличный
+yatmak	to lie (posture)	to be imprisoned	0.9992	True	отличный
+yavaş	quiet (vs. loud)	slow (adj.)	0.9876	True	отличный
+yay	bow (weapon)	spring (mechanical device)	1.0000	True	отличный
+yay	bow (weapon)	Sagittarius	0.9998	True	отличный
+yedi	seven	Big Dipper (Ursa Major)	0.9802	True	отличный
+yel	wind	rheumatism	0.9999	True	отличный
+yemek	to eat	to corrode	0.9999	True	отличный
+yemek	to eat	to destroy, annihilate	0.9996	True	отличный
+yeni	new	recently	0.9955	True	отличный
+yer	ground, surface of Earth, earth (vs. sky)	place	0.9636	True	отличный
+yer	ground, surface of Earth	floor (vs. ceiling)	0.9988	True	отличный
+yer	ground, surface of Earth	floor (vs. ceiling)	0.9988	True	отличный
+yer	ground, surface of Earth	Earth (planet)	0.9983	True	отличный
+eşek	donkey	wood-louse	0.9976	True	отличный
+sıçan	mouse	mole (Talpa Europaea)	0.9992	True	отличный
+yeşil	green	unripe (fruit)	0.9999	True	отличный
+yılan	snake	treacherous, wicked	0.9991	True	отличный
+yılan	snake	Salvia pratensis	0.9984	True	отличный
+yılan	snake	eel (Anguilla anguilla)	0.9997	True	отличный
+yılan	snake	Ophiuchus (Constellation)	0.9993	True	отличный
+yıldız	star	firefly (Lampyris)	0.9994	True	отличный
+yıldız	star	dahlia (flower)	0.9999	True	отличный
+yıldız	star	firefly	0.9991	True	отличный
+yol	road	stripe	0.9992	True	отличный
+yol	road	comrade, companion, friend, fellow	0.9901	True	отличный
+yol	road	to send	0.9998	True	отличный
+yolmak	to pluck (bird), to pluck hairs, to pinch out hairs	to steal (everything)	0.9840	True	отличный
+yön	direction	chief, boss	0.9968	True	отличный
+yumurta	egg	spawn, roe	0.9974	True	отличный
+yumurta	egg	ovary	1.0000	True	отличный
+yumuşak	soft (adj.)	tender (adj.)	0.9655	True	отличный
+yurt	country, land	dwelling, house, yurt, dormitory, shelter	0.7717	True	хороший
+yutmak	to swallow	to restrain, control one’s feelings	0.9993	True	отличный
+yutmak	to swallow	to win (in a game)	0.9999	True	отличный
+yutmak	to swallow	to learn smth thoroughly and completely	0.9985	True	отличный
+yüklü	with load, with cargo	pregnant	0.9845	True	отличный
+yüksek	high (size)	loud	0.9999	True	отличный
+yüksek	high (location), high (size)	of high rank	0.9970	True	отличный
+yüksek	high (location)	high (size), tall	0.9998	True	отличный
+yüksek	high (location), high (size)	high-pitched	0.9936	True	отличный
+yüksek	high (location), high (size)	expensive	0.9952	True	отличный
+yüksük	tailor's thimble	foxglove (Digitalis purpurea)	0.9195	True	отличный
+yüksük	tailor's thimble	flower cup	0.9856	True	отличный
+yürek	heart	seat of emotions	0.9997	True	отличный
+yürek	heart	brave	0.9999	True	отличный
+yürümek	to go, walk	to be in use, to be valid	0.9942	True	отличный
+yürümek	to go, walk	to die	0.9998	True	отличный
+yüz	face	front part of the building	0.9953	True	отличный
+yüzmek	to swim	fin	0.9983	True	отличный
+zaaf	weakness	inclination to smth	0.8878	True	отличный
+zağ	crow (Corvus соrone)	rook (Corvus frugilegus)	0.9996	True	отличный
+zamir	essence, core	pronoun	0.9597	True	отличный
+zaptetmek	to capture, restrain, hold down	to understand	0.9953	True	отличный
+zaviye	corner	angle	0.9967	True	отличный
+zıl	shadow (astronomy)	protection, patronage	0.9963	True	отличный
+zıkkım	poison	oleander (Nerium oleander)	0.9960	True	отличный
+zımbalamak	to drill, to make holes, to perforate	to copulate (argo)	0.9776	True	отличный
+zırhlı	armoured, armour-clad	Cingulata, armadillo	0.8136	True	отличный
+zıyk	narrow, close	gloomy, depression	0.9937	True	отличный
+çoban	herder, shepherd	Venus	0.9898	True	отличный
+almak	to take	to occupy, conquest (territory)	0.9955	True	отличный
+hacı	hajji, a Muslim who has performed the Hajj	(slang) a casual way to address one's friend; homie, bro	0.4643	False	сомнительный
+turna	crane (Grus)	geranium (Geranium Robertianum)	0.9936	True	отличный
+kâmil	entire, whole	hashish, opium	0.9483	True	отличный
+chain	series of interconnected rings or links usually made of metal	(weaving) the warp threads of a web.	0.3904	False	плохой
+acı	bitter	sad	0.9972	True	отличный
+abi	elder brother	term of address to an older man	0.9899	True	отличный
+eşek	donkey	leapfrog	0.9981	True	отличный
